@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+program=$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)
+export PYTHONDONTWRITEBYTECODE=1
+export OPENBLAS_NUM_THREADS=1
+export PYTHONPATH="$program/reference"
+if [ "$#" -ne 2 ]; then
+    printf '%s\n' 'OFPR E_ROOT' >&2
+    exit 1
+fi
+exec python3 -m ofpr_reference.cli "$1" "$2" --config "$program/../docs/grading_config.json"

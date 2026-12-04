@@ -1,0 +1,38 @@
+schema_version = "1.3"
+artifacts = ["/app/offerplan"]
+
+[metadata]
+author_name = "Scale AI"
+author_email = "tbench@scale.com"
+difficulty = "hard"
+category = "Operations"
+subcategory = "Marketing"
+tags = ["marketing"]
+expert_time_estimate_hours = 20
+difficulty_explanation = '''The task requires turning historical campaign evidence into a feasible offer plan that earns near-optimal incremental household profit and reports calibrated uncertainty. A program can run correctly and produce valid, feasible outputs while still making marketing decisions that fall short of the profit target. It combines marketing experimentation, profit accounting, and constrained allocation at a scale of up to two million customers per retailer. Retail marketing and CRM teams use this analysis to decide where to spend campaign budgets and whether incentives generate enough additional profit to justify their cost. The data are synthetic and model realistic retail operations, including randomized campaigns, households records, transactions, and operational limits.'''
+solution_explanation = '''The reference planner validates the inputs, resolves customer identities, and reconstructs 12-week household profit from orders, returns, redemptions, and dispatch costs. It uses the recorded randomization probabilities to estimate how much profit each offer could add over sending nothing, accounting for interactions between offers sent to the same household. It then selects household actions jointly under the budget and business constraints, grouping equivalent profiles to handle the largest retailers. Finally, it apportions profit across the selected offers, carries uncertainty into the total and cell forecasts, and writes the three reconciled output files. The verifier independently checks feasibility, profit against certified benchmarks, interval coverage and width, and correct execution and recovery.'''
+verification_explanation = '''The verifiers run the submitted planner offline on 24 hidden retailers under the stated time, CPU, and memory limits. They check the three required files for each retailer, independently verify offer eligibility and all business constraints, and require each plan to earn at least 97% of its certified incremental profit benchmark. Across all retailer totals and used cells, they check that the forecast intervals cover 86% to 94% of the true values and average no more than 1.5 times the reference width for the same plans. Separate tests check rejection diagnostics, safe cleanup, recovery, input preservation, and byte-identical results on repeat runs.'''
+relevant_experience = '''I have 5 years' experience in retail marketing analytics, including evaluating randomized campaigns, measuring incremental profit, and planning customer offers under budget and operational constraints.'''
+
+[agent]
+timeout_sec = 28800.0
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 9000.0
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 4
+memory_mb = 8000
+storage_mb = 10240
+workdir = "/app"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 4
+memory_mb = 8000
+storage_mb = 10240
+workdir = "/tests"
