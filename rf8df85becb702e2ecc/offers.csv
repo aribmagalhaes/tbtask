@@ -1,0 +1,5 @@
+offer_id,offer_type,face_value,rate,cap,points,liability_per_point,breakage,reserve_cents,min_tenure_days,excluded_categories,excluded_offers
+o001,coupon,3.95,,,,,,48,20,,o002
+o002,coupon,,0.13,7.95,,,,60,30,,
+o003,points_boost,,,,426,0.02,0.33,74,40,,
+o004,free_shipping,,,,,,,86,50,,
