@@ -1,0 +1,16 @@
+{
+    "job_name": "offer-planner-repair-nop",
+    "jobs_dir": "verification-reports/jobs/insights-offer-planner-repair-20261202T101052Z/oracle-nop/nop",
+    "n_concurrent_trials": 1,
+    "agents": [
+        {
+            "name": "nop",
+            "model_name": ""
+        }
+    ],
+    "tasks": [
+        {
+            "path": "/home/sandbox/tasks/offer-planner-repair"
+        }
+    ]
+}

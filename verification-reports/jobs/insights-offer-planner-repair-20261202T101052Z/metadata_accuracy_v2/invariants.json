@@ -1,0 +1,3661 @@
+{
+  "tool": "metadata_invariants",
+  "version": 3,
+  "generated_at": "2026-12-02T10:11:10+00:00",
+  "task_dir": "/home/sandbox/tasks/offer-planner-repair",
+  "task_root": "/home/sandbox",
+  "findings": [
+    {
+      "id": "F1",
+      "shard": "meta",
+      "rule": "INV-SUFFIX",
+      "severity": "error",
+      "owner": "metadata_accuracy_v2",
+      "message": "instruction.md does not end with the canonical suffix sentence",
+      "evidence": [
+        "instruction.md (last paragraph)"
+      ]
+    },
+    {
+      "id": "F2",
+      "shard": "meta",
+      "rule": "INV-ARTIFACT",
+      "severity": "error",
+      "owner": "artifact_boundary_integrity",
+      "message": "tests/ reference /app/docs, which is not a declared artifact and not baked into tests/Dockerfile",
+      "evidence": [
+        "tests/private/verifier/isolate.py:93",
+        "task.toml artifacts"
+      ]
+    },
+    {
+      "id": "F3",
+      "shard": "meta",
+      "rule": "INV-ARTIFACT",
+      "severity": "error",
+      "owner": "artifact_boundary_integrity",
+      "message": "tests/ reference /app/no-input, which is not a declared artifact and not baked into tests/Dockerfile",
+      "evidence": [
+        "tests/private/review/rejection_cases.py:346",
+        "task.toml artifacts"
+      ]
+    },
+    {
+      "id": "F4",
+      "shard": "meta",
+      "rule": "INV-ARTIFACT",
+      "severity": "error",
+      "owner": "artifact_boundary_integrity",
+      "message": "tests/ reference /app/results, which is not a declared artifact and not baked into tests/Dockerfile",
+      "evidence": [
+        "tests/private/verifier/isolate.py:69",
+        "tests/private/verifier/isolate.py:100",
+        "tests/private/verifier/isolate.py:101",
+        "task.toml artifacts"
+      ]
+    },
+    {
+      "id": "F5",
+      "shard": "meta",
+      "rule": "INV-ARTIFACT",
+      "severity": "error",
+      "owner": "artifact_boundary_integrity",
+      "message": "tests/ reference /app/results/probe, which is not a declared artifact and not baked into tests/Dockerfile",
+      "evidence": [
+        "tests/private/review/runtime_checks.py:39",
+        "task.toml artifacts"
+      ]
+    },
+    {
+      "id": "F6",
+      "shard": "meta",
+      "rule": "INV-ARTIFACT",
+      "severity": "error",
+      "owner": "artifact_boundary_integrity",
+      "message": "tests/ reference /app/retailers, which is not a declared artifact and not baked into tests/Dockerfile",
+      "evidence": [
+        "tests/private/review/rejection_cases.py:18",
+        "tests/private/review/rejection_cases.py:343",
+        "tests/private/verifier/isolate.py:69",
+        "tests/private/verifier/isolate.py:94",
+        "tests/private/verifier/isolate.py:100",
+        "task.toml artifacts"
+      ]
+    },
+    {
+      "id": "F7",
+      "shard": "meta",
+      "rule": "INV-ARTIFACT",
+      "severity": "error",
+      "owner": "artifact_boundary_integrity",
+      "message": "tests/ reference /app/retailers/input, which is not a declared artifact and not baked into tests/Dockerfile",
+      "evidence": [
+        "tests/private/review/runtime_checks.py:33",
+        "tests/private/review/runtime_checks.py:39",
+        "task.toml artifacts"
+      ]
+    },
+    {
+      "id": "F8",
+      "shard": "meta",
+      "rule": "INV-CATEGORY",
+      "severity": "error",
+      "owner": "run-ci-checks",
+      "message": "category 'business' is not one of the seven canonical values",
+      "evidence": [
+        "task.toml [metadata].category"
+      ]
+    },
+    {
+      "id": "F9",
+      "shard": "meta",
+      "rule": "INV-CATEGORY",
+      "severity": "error",
+      "owner": "run-ci-checks",
+      "message": "subcategory is empty",
+      "evidence": [
+        "task.toml [metadata].subcategory"
+      ]
+    },
+    {
+      "id": "F10",
+      "shard": "meta",
+      "rule": "INV-AUTHOR",
+      "severity": "warning",
+      "owner": "run-coder-cleanup",
+      "message": "author_name is None; the team convention is 'Scale AI'",
+      "evidence": [
+        "task.toml [metadata].author_name"
+      ]
+    },
+    {
+      "id": "F11",
+      "shard": "meta",
+      "rule": "INV-AUTHOR",
+      "severity": "warning",
+      "owner": "run-coder-cleanup",
+      "message": "author_email is None; the team convention is 'tbench@scale.com'",
+      "evidence": [
+        "task.toml [metadata].author_email"
+      ]
+    },
+    {
+      "id": "F12",
+      "shard": "meta",
+      "rule": "INV-AUTHOR",
+      "severity": "warning",
+      "owner": "run-coder-cleanup",
+      "message": "author_organization is None; the team convention is 'Scale AI'",
+      "evidence": [
+        "task.toml [metadata].author_organization"
+      ]
+    }
+  ],
+  "candidates": {
+    "counts": [
+      {
+        "where": "task.toml:16 [solution_explanation]",
+        "shard": "meta",
+        "claim": "three reconciled output files",
+        "value": 3,
+        "noun": "files"
+      },
+      {
+        "where": "task.toml:17 [verification_explanation]",
+        "shard": "meta",
+        "claim": "three required files",
+        "value": 3,
+        "noun": "files"
+      },
+      {
+        "where": "instruction.md:9",
+        "shard": "meta",
+        "claim": "three output files",
+        "value": 3,
+        "noun": "files"
+      },
+      {
+        "where": "instruction.md:19",
+        "shard": "meta",
+        "claim": "two fractional digits",
+        "value": 2,
+        "noun": "digits"
+      },
+      {
+        "where": "tests/private/README.md:1",
+        "shard": "tests",
+        "claim": "400 files",
+        "value": 400,
+        "noun": "files"
+      },
+      {
+        "where": "tests/private/b06/README.md:1",
+        "shard": "tests",
+        "claim": "zero seed",
+        "value": 0,
+        "noun": "seed"
+      },
+      {
+        "where": "tests/private/b06/review/native_world.py:283",
+        "shard": "tests",
+        "claim": "three settled sales rows",
+        "value": 3,
+        "noun": "rows"
+      },
+      {
+        "where": "tests/public-docs/file_format.md:1",
+        "shard": "tests",
+        "claim": "01 Files",
+        "value": 1,
+        "noun": "files"
+      },
+      {
+        "where": "tests/public-docs/file_format.md:1",
+        "shard": "tests",
+        "claim": "64 characters",
+        "value": 64,
+        "noun": "characters"
+      },
+      {
+        "where": "tests/public-docs/file_format.md:1",
+        "shard": "tests",
+        "claim": "ten digits",
+        "value": 10,
+        "noun": "digits"
+      },
+      {
+        "where": "tests/public-docs/file_format.md:1",
+        "shard": "tests",
+        "claim": "02 Retailer policy files",
+        "value": 2,
+        "noun": "files"
+      },
+      {
+        "where": "tests/public-docs/grading.md:1",
+        "shard": "tests",
+        "claim": "zero candidate",
+        "value": 0,
+        "noun": "candidate"
+      },
+      {
+        "where": "tests/public-docs/output_format.md:1",
+        "shard": "tests",
+        "claim": "two digits",
+        "value": 2,
+        "noun": "digits"
+      },
+      {
+        "where": "tests/public-docs/output_format.md:1",
+        "shard": "tests",
+        "claim": "two fractional digits",
+        "value": 2,
+        "noun": "digits"
+      },
+      {
+        "where": "tests/public-docs/output_format.md:1",
+        "shard": "tests",
+        "claim": "three files",
+        "value": 3,
+        "noun": "files"
+      },
+      {
+        "where": "tests/public-docs/test_design.md:1",
+        "shard": "tests",
+        "claim": "1 Test",
+        "value": 1,
+        "noun": "test"
+      },
+      {
+        "where": "tests/public-docs/test_design.md:1",
+        "shard": "tests",
+        "claim": "02 Assignment records",
+        "value": 2,
+        "noun": "records"
+      }
+    ],
+    "numbers_with_units": [
+      {
+        "where": "task.toml:17 [verification_explanation]",
+        "shard": "meta",
+        "claim": "97%",
+        "value": 97,
+        "unit": "%",
+        "same_value_in_code": [
+          "tests/private/b06/review/native_world.py:206",
+          "tests/private/b06/review/pack_k.py:71",
+          "tests/private/b06/review/production.py:198",
+          "tests/private/b06/review/scale_world.py:399",
+          "tests/private/generator_patch/scale_world.py:399"
+        ]
+      },
+      {
+        "where": "task.toml:17 [verification_explanation]",
+        "shard": "meta",
+        "claim": "86%",
+        "value": 86,
+        "unit": "%",
+        "same_value_in_code": []
+      },
+      {
+        "where": "task.toml:17 [verification_explanation]",
+        "shard": "meta",
+        "claim": "94%",
+        "value": 94,
+        "unit": "%",
+        "same_value_in_code": []
+      },
+      {
+        "where": "instruction.md:21",
+        "shard": "meta",
+        "claim": "97%",
+        "value": 97,
+        "unit": "%",
+        "same_value_in_code": [
+          "tests/private/b06/review/native_world.py:206",
+          "tests/private/b06/review/pack_k.py:71",
+          "tests/private/b06/review/production.py:198",
+          "tests/private/b06/review/scale_world.py:399",
+          "tests/private/generator_patch/scale_world.py:399"
+        ]
+      },
+      {
+        "where": "instruction.md:21",
+        "shard": "meta",
+        "claim": "90%",
+        "value": 90,
+        "unit": "%",
+        "same_value_in_code": [
+          "tests/private/b06/ofpr_generator/domain.py:236"
+        ]
+      },
+      {
+        "where": "instruction.md:21",
+        "shard": "meta",
+        "claim": "86%",
+        "value": 86,
+        "unit": "%",
+        "same_value_in_code": []
+      },
+      {
+        "where": "instruction.md:21",
+        "shard": "meta",
+        "claim": "94%",
+        "value": 94,
+        "unit": "%",
+        "same_value_in_code": []
+      },
+      {
+        "where": "instruction.md:21",
+        "shard": "meta",
+        "claim": "600 seconds",
+        "value": 600,
+        "unit": "seconds",
+        "same_value_in_code": [
+          "tests/private/b06/ofpr_generator/domain.py:233",
+          "tests/private/b06/review/native_world.py:260",
+          "tests/private/b06/review/pack_checks.py:101"
+        ]
+      },
+      {
+        "where": "instruction.md:21",
+        "shard": "meta",
+        "claim": "8 GB",
+        "value": 8,
+        "unit": "GB",
+        "same_value_in_code": [
+          "solution/ofpr_reference/bundles.py:125",
+          "solution/ofpr_reference/bundles.py:125",
+          "solution/ofpr_reference/native.py:184",
+          "tests/private/b06/ofpr_b03/cases.py:76",
+          "tests/private/b06/ofpr_b03/evidence.py:29",
+          "tests/private/b06/ofpr_generator/campaigns.py:89"
+        ]
+      },
+      {
+        "where": "tests/private/README.md:1",
+        "shard": "tests",
+        "claim": "20 ms",
+        "value": 20,
+        "unit": "ms",
+        "same_value_in_code": [
+          "solution/ofpr_reference/ledger.py:26",
+          "tests/private/b06/ofpr_generator/domain.py:51",
+          "tests/private/b06/ofpr_generator/domain.py:187",
+          "tests/private/b06/ofpr_generator/domain.py:183",
+          "tests/private/b06/ofpr_generator/files.py:139",
+          "tests/private/b06/ofpr_reference/ledger.py:26"
+        ]
+      },
+      {
+        "where": "tests/private/README.md:1",
+        "shard": "tests",
+        "claim": "97%",
+        "value": 97,
+        "unit": "%",
+        "same_value_in_code": [
+          "tests/private/b06/review/native_world.py:206",
+          "tests/private/b06/review/pack_k.py:71",
+          "tests/private/b06/review/production.py:198",
+          "tests/private/b06/review/scale_world.py:399",
+          "tests/private/generator_patch/scale_world.py:399"
+        ]
+      }
+    ],
+    "unmatched_paths": [],
+    "measured": {
+      "test_functions": 0,
+      "pytest_collect": {
+        "collected": null,
+        "reason": "pytest is not installed for this interpreter"
+      },
+      "list_constants_in_tests": [
+        {
+          "name": "PACKS",
+          "length": 8,
+          "where": "tests/private/b06/ofpr_b03/cases.py:9"
+        },
+        {
+          "name": "HABITS",
+          "length": 9,
+          "where": "tests/private/b06/ofpr_b03/shortcuts.py:13"
+        },
+        {
+          "name": "CHANNELS",
+          "length": 3,
+          "where": "tests/private/b06/ofpr_generator/domain.py:10"
+        },
+        {
+          "name": "LIFECYCLE",
+          "length": 6,
+          "where": "tests/private/b06/ofpr_generator/model.py:15"
+        },
+        {
+          "name": "OUTPUTS",
+          "length": 3,
+          "where": "tests/private/b06/ofpr_reference/cli.py:15"
+        },
+        {
+          "name": "CHANNELS",
+          "length": 3,
+          "where": "tests/private/b06/ofpr_reference/ledger.py:13"
+        },
+        {
+          "name": "OUTPUTS",
+          "length": 3,
+          "where": "tests/private/reference_patch/cli.py:17"
+        },
+        {
+          "name": "CHANNELS",
+          "length": 3,
+          "where": "tests/private/reference_patch/ledger.py:13"
+        },
+        {
+          "name": "ORDER",
+          "length": 6,
+          "where": "tests/private/reference_patch/validation.py:17"
+        },
+        {
+          "name": "MANAGED",
+          "length": 3,
+          "where": "tests/private/review/rejection_cases.py:17"
+        },
+        {
+          "name": "WRONG",
+          "length": 20,
+          "where": "tests/private/review/wrong.py:21"
+        },
+        {
+          "name": "FIELDS",
+          "length": 3,
+          "where": "tests/private/verifier/scoring.py:23"
+        },
+        {
+          "name": "OUTPUTS",
+          "length": 3,
+          "where": "tests/private/verifier/scoring.py:24"
+        }
+      ],
+      "config": {
+        "agent_timeout_sec": 28800.0,
+        "verifier_timeout_sec": 9000.0,
+        "cpus": 4,
+        "memory_mb": 8000,
+        "network_mode": "no-network",
+        "artifacts": [
+          "/app/offerplan"
+        ],
+        "expert_time_estimate_hours": 20,
+        "env_pins": {
+          "numpy": {
+            "version": "2.3.5",
+            "where": "environment/Dockerfile:3"
+          }
+        },
+        "test_pins": {
+          "numpy": {
+            "version": "2.3.5",
+            "where": "tests/Dockerfile:3"
+          }
+        }
+      }
+    }
+  },
+  "run_evidence": {
+    "trials_found": 0,
+    "oracle": null,
+    "last_changes": {
+      "solution": "2026-12-02T09:30:08.120000+00:00",
+      "environment": "2026-11-29T00:00:00+00:00",
+      "tests": "2026-12-02T09:36:24.352000+00:00",
+      "task.toml": "2026-12-02T10:10:00.480000+00:00"
+    },
+    "trials": []
+  },
+  "leak_scan": {
+    "golden_literals": 2,
+    "fragments": 14,
+    "logs_scanned": 0,
+    "hits": [],
+    "clean_probes": [],
+    "note": "a clean probe is a run whose submission shares no golden fragment: golden text in its output is a leak, and a clean probe with zero fragments is evidence that the path does not leak. Fragments that also appear in the submitted file may be the agent's own text quoted back and are not counted in not_in_submission; any hit with not_in_submission > 0, or with submission_checked false, needs a look; hits older_than_current_tests come from a superseded verifier and only matter if the same code path still exists"
+  },
+  "duplicates": [
+    {
+      "file": "environment/app/docs/file_format.md",
+      "same_as": "tests/public-docs/file_format.md",
+      "surfaces": 1
+    },
+    {
+      "file": "environment/app/docs/grading.md",
+      "same_as": "tests/public-docs/grading.md",
+      "surfaces": 1
+    },
+    {
+      "file": "environment/app/docs/output_format.md",
+      "same_as": "tests/public-docs/output_format.md",
+      "surfaces": 1
+    },
+    {
+      "file": "environment/app/docs/plan_rules.md",
+      "same_as": "tests/public-docs/plan_rules.md",
+      "surfaces": 1
+    },
+    {
+      "file": "environment/app/docs/profit_rules.md",
+      "same_as": "tests/public-docs/profit_rules.md",
+      "surfaces": 1
+    },
+    {
+      "file": "environment/app/docs/test_design.md",
+      "same_as": "tests/public-docs/test_design.md",
+      "surfaces": 1
+    },
+    {
+      "file": "environment/app/docs/time_rules.md",
+      "same_as": "tests/public-docs/time_rules.md",
+      "surfaces": 1
+    },
+    {
+      "file": "tests/private/b06/ofpr_reference/__init__.py",
+      "same_as": "solution/ofpr_reference/__init__.py",
+      "surfaces": 1
+    },
+    {
+      "file": "tests/private/b06/ofpr_reference/bundles.py",
+      "same_as": "solution/ofpr_reference/bundles.py",
+      "surfaces": 3
+    },
+    {
+      "file": "tests/private/reference_patch/cli.py",
+      "same_as": "solution/ofpr_reference/cli.py",
+      "surfaces": 1
+    },
+    {
+      "file": "tests/private/reference_patch/ledger.py",
+      "same_as": "solution/ofpr_reference/ledger.py",
+      "surfaces": 2
+    },
+    {
+      "file": "tests/private/b06/ofpr_reference/planning.py",
+      "same_as": "solution/ofpr_reference/planning.py",
+      "surfaces": 3
+    },
+    {
+      "file": "tests/private/b06/ofpr_reference/scale.py",
+      "same_as": "solution/ofpr_reference/scale.py",
+      "surfaces": 4
+    },
+    {
+      "file": "tests/private/reference_patch/validation.py",
+      "same_as": "solution/ofpr_reference/validation.py",
+      "surfaces": 3
+    }
+  ],
+  "shards": {
+    "meta": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S14",
+      "S15",
+      "S16",
+      "S17"
+    ],
+    "solution": [
+      "S25",
+      "S26",
+      "S27",
+      "S28",
+      "S29",
+      "S30",
+      "S31",
+      "S32",
+      "S33",
+      "S34",
+      "S35",
+      "S36",
+      "S37",
+      "S38",
+      "S39",
+      "S40",
+      "S41",
+      "S42",
+      "S43",
+      "S44",
+      "S45",
+      "S46",
+      "S47",
+      "S48",
+      "S49",
+      "S50",
+      "S51"
+    ],
+    "tests": [
+      "S52",
+      "S53",
+      "S54",
+      "S55",
+      "S56",
+      "S57",
+      "S58",
+      "S59",
+      "S60",
+      "S61",
+      "S62",
+      "S63",
+      "S64",
+      "S65",
+      "S66",
+      "S67",
+      "S68",
+      "S69",
+      "S70",
+      "S71",
+      "S72",
+      "S73",
+      "S74",
+      "S75",
+      "S76",
+      "S77",
+      "S78",
+      "S79",
+      "S80",
+      "S81",
+      "S82",
+      "S83",
+      "S84",
+      "S85",
+      "S86",
+      "S87",
+      "S88",
+      "S89",
+      "S90",
+      "S91",
+      "S92",
+      "S93",
+      "S94",
+      "S95",
+      "S96",
+      "S97",
+      "S98",
+      "S99",
+      "S100",
+      "S101",
+      "S102",
+      "S103",
+      "S104",
+      "S105",
+      "S106",
+      "S107",
+      "S108",
+      "S109",
+      "S110",
+      "S111",
+      "S112",
+      "S113",
+      "S114",
+      "S119",
+      "S120",
+      "S121",
+      "S122",
+      "S123",
+      "S124",
+      "S125",
+      "S126",
+      "S127",
+      "S128",
+      "S136",
+      "S137",
+      "S138",
+      "S139",
+      "S140",
+      "S141",
+      "S142",
+      "S143",
+      "S144",
+      "S145",
+      "S146",
+      "S147",
+      "S148",
+      "S149",
+      "S150",
+      "S151",
+      "S152",
+      "S153",
+      "S154",
+      "S161",
+      "S162",
+      "S163",
+      "S164",
+      "S165",
+      "S166",
+      "S167",
+      "S168",
+      "S169",
+      "S170",
+      "S171",
+      "S172",
+      "S173",
+      "S174",
+      "S175",
+      "S176",
+      "S177",
+      "S178",
+      "S179",
+      "S180",
+      "S181",
+      "S182",
+      "S183",
+      "S184",
+      "S185",
+      "S186",
+      "S187",
+      "S188",
+      "S189",
+      "S190",
+      "S191",
+      "S192"
+    ]
+  },
+  "surfaces": [
+    {
+      "id": "S1",
+      "shard": "meta",
+      "file": "task.toml",
+      "line": 11,
+      "kind": "metadata",
+      "key": "difficulty",
+      "chars": 4,
+      "text": "hard"
+    },
+    {
+      "id": "S2",
+      "shard": "meta",
+      "file": "task.toml",
+      "line": 12,
+      "kind": "metadata",
+      "key": "category",
+      "chars": 8,
+      "text": "business"
+    },
+    {
+      "id": "S3",
+      "shard": "meta",
+      "file": "task.toml",
+      "line": 13,
+      "kind": "metadata",
+      "key": "tags",
+      "chars": 9,
+      "text": "marketing"
+    },
+    {
+      "id": "S4",
+      "shard": "meta",
+      "file": "task.toml",
+      "line": 15,
+      "kind": "metadata",
+      "key": "difficulty_explanation",
+      "chars": 775,
+      "text": "The task requires turning historical campaign evidence into a feasible offer plan that earns near-optimal incremental household profit and reports calibrated uncertainty. A program can run correctly and produce valid, feasible outputs while still making marketing decisions that fall short of the profit target. It combines marketing experimentation, profit accounting, and constrained allocation at a scale of up to two million customers per retailer. Retail marketing and CRM teams use this analysis to decide where to spend campaign budgets and whether incentives generate enough additional profit to justify their cost. The data are synthetic and model realistic retail operations, including randomized campaigns, households records, transactions, and operational limits."
+    },
+    {
+      "id": "S5",
+      "shard": "meta",
+      "file": "task.toml",
+      "line": 16,
+      "kind": "metadata",
+      "key": "solution_explanation",
+      "chars": 816,
+      "text": "The reference planner validates the inputs, resolves customer identities, and reconstructs 12-week household profit from orders, returns, redemptions, and dispatch costs. It uses the recorded randomization probabilities to estimate how much profit each offer could add over sending nothing, accounting for interactions between offers sent to the same household. It then selects household actions jointly under the budget and business constraints, grouping equivalent profiles to handle the largest retailers. Finally, it apportions profit across the selected offers, carries uncertainty into the total and cell forecasts, and writes the three reconciled output files. The verifier independently checks feasibility, profit against certified benchmarks, interval coverage and width, and correct execution and recovery."
+    },
+    {
+      "id": "S6",
+      "shard": "meta",
+      "file": "task.toml",
+      "line": 17,
+      "kind": "metadata",
+      "key": "verification_explanation",
+      "chars": 655,
+      "text": "The verifiers run the submitted planner offline on 24 hidden retailers under the stated time, CPU, and memory limits. They check the three required files for each retailer, independently verify offer eligibility and all business constraints, and require each plan to earn at least 97% of its certified incremental profit benchmark. Across all retailer totals and used cells, they check that the forecast intervals cover 86% to 94% of the true values and average no more than 1.5 times the reference width for the same plans. Separate tests check rejection diagnostics, safe cleanup, recovery, input preservation, and byte-identical results on repeat runs."
+    },
+    {
+      "id": "S7",
+      "shard": "meta",
+      "file": "task.toml",
+      "line": 18,
+      "kind": "metadata",
+      "key": "relevant_experience",
+      "chars": 201,
+      "text": "I have 5 years' experience in retail marketing analytics, including evaluating randomized campaigns, measuring incremental profit, and planning customer offers under budget and operational constraints."
+    },
+    {
+      "id": "S8",
+      "shard": "meta",
+      "file": "instruction.md",
+      "line": 1,
+      "kind": "instruction",
+      "key": "",
+      "chars": 37,
+      "text": "# Incrementality Offer Planner Repair"
+    },
+    {
+      "id": "S9",
+      "shard": "meta",
+      "file": "instruction.md",
+      "line": 3,
+      "kind": "instruction",
+      "key": "",
+      "chars": 154,
+      "text": "Repair or replace the retailer offer planner in `/app/offerplan`. Its executable must accept an input directory and a results directory. Use this command."
+    },
+    {
+      "id": "S10",
+      "shard": "meta",
+      "file": "instruction.md",
+      "line": 5,
+      "kind": "instruction",
+      "key": "",
+      "chars": 68,
+      "text": "```text\n/app/offerplan/bin/offerplan /app/retailers /app/results\n```"
+    },
+    {
+      "id": "S11",
+      "shard": "meta",
+      "file": "instruction.md",
+      "line": 9,
+      "kind": "instruction",
+      "key": "",
+      "chars": 1020,
+      "text": "Each retailer provides past randomized marketing tests and a new customer list. The tests cover the customer profiles, offers, channels, seasons, household memberships, and contact conditions needed for the new list. Select one eligible offer and channel per customer, or send nothing. The channels are email, push, and post. The objective is expected incremental household profit over the corresponding 12-week observation windows, relative to sending no new offers. Existing contacts and bookings belong to both states. Profit is margin after adjustments and returns, less eligible redemption costs and dispatch charges, in the retailer's home currency. A dispatch can incur a charge even if unopened. The dates and windows follow the documented delivery rules, including regional postal delays. A retailer with no sends still requires all three output files. The business limits cover planned cost, channel capacity, contact frequency, regional shares, discount sends to at-risk customers, and household restrictions."
+    },
+    {
+      "id": "S12",
+      "shard": "meta",
+      "file": "instruction.md",
+      "line": 11,
+      "kind": "instruction",
+      "key": "",
+      "chars": 239,
+      "text": "The documents in `/app/docs` define the input schemas, randomized test records, monetary accounting, time and window rules, permitted decisions, output formats, and grading. Use them as the contract for every retailer and every invocation."
+    },
+    {
+      "id": "S13",
+      "shard": "meta",
+      "file": "instruction.md",
+      "line": 13,
+      "kind": "instruction",
+      "key": "",
+      "chars": 51,
+      "text": "Write these files in `/app/results/<retailer_id>/`."
+    },
+    {
+      "id": "S14",
+      "shard": "meta",
+      "file": "instruction.md",
+      "line": 15,
+      "kind": "instruction",
+      "key": "",
+      "chars": 680,
+      "text": "- `plan.csv`, with columns `customer_id,offer_id,channel`. Include exactly one row per new-list customer in ascending customer ID order. Use `none` in both action fields when sending nothing.\n- `forecast.json`, one object with `expected_profit`, `lower_90`, `upper_90`, `planned_cost`, `channel_capacity_used`, and `region_share`. The channel object gives integer counts for email, push, and post. Each mailing region maps to an object with integer `numerator` and `denominator` as defined in the output rules.\n- `cells.csv`, with columns `region_id,offer_id,expected_profit,lower_90,upper_90`. Include exactly the used mailing-region and offer pairs, sorted by region then offer."
+    },
+    {
+      "id": "S15",
+      "shard": "meta",
+      "file": "instruction.md",
+      "line": 19,
+      "kind": "instruction",
+      "key": "",
+      "chars": 364,
+      "text": "Use UTF-8 and LF, with the headers listed above. Publish money as decimal numbers with exactly two fractional digits. The published cell point estimates must sum to the published total. Follow the specified exit status, diagnostics, cleanup, and recovery rules. Leave input files intact. Repeated invocations on the same inputs must produce identical output bytes."
+    },
+    {
+      "id": "S16",
+      "shard": "meta",
+      "file": "instruction.md",
+      "line": 21,
+      "kind": "instruction",
+      "key": "",
+      "chars": 499,
+      "text": "The verifier checks feasibility and exact constraint counts on every graded retailer. Each plan must earn at least 97% of its certified benchmark. Pooled 90% intervals for totals and used cells must cover between 86% and 94% of their true values, inclusive. Mean interval width must be at most 1.5 times the reference width for the same submitted allocations. The combined valid invocation has 3,600 seconds, four CPUs, and 8 GB of memory. The execution uses Python, its standard library, and NumPy."
+    },
+    {
+      "id": "S17",
+      "shard": "meta",
+      "file": "instruction.md",
+      "line": 23,
+      "kind": "instruction",
+      "key": "",
+      "chars": 110,
+      "text": "If /app is unavailable, attach your outputs in a zip file with a direct working independent downloadable link."
+    },
+    {
+      "id": "S18",
+      "shard": "meta",
+      "file": "environment/app/docs/file_format.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 16558,
+      "text": "# OFPR-1 Input Format and Validation\n\n## IN-01 Files and scalar types\n\nThe input root contains one or more retailer directories. Each retailer contains retailer.json, customers.csv, newlist.csv, offers.csv, limits.json, calendar.csv, merges.csv, suppress.csv, scheduled.csv, contacts.csv and campaigns/. The campaigns directory contains one or more campaign directories. Each campaign contains design.json, assign.csv, sends.csv, opens.csv, redemptions.csv, orders.csv and returns.csv. IDs of retailers and campaigns are their directory names. All these entries are required, including CSV files with no records. No other entries are part of this input format. Input directories and files are real directories and regular files. Symbolic links within the input root are invalid.\n\nText is UTF-8 and may begin with one UTF-8 BOM. CSV uses comma-separated fields, double quotes and doubled quotes inside quoted fields. Reject unclosed quotes, quotes in an unquoted field, embedded line breaks, repeated headers, blank records, unknown or missing columns, and rows with the wrong field count. Headers may be in any order. LF and CRLF record endings are accepted, and the final line ending is optional. JSON files have one object, exact key names as specified, no duplicate member names, and no nonfinite numbers or trailing content. JSON stored inside a CSV field follows the same JSON syntax rules, including rejection of duplicate member names and extra content.\n\nAn ID is a case-sensitive ASCII word of 1 to 64 characters. It begins with an ASCII digit or letter and may also contain period, underscore and hyphen thereafter. The token none is reserved for plan output. All ID comparisons use ascending ASCII byte order. Values are not trimmed. A currency code is three uppercase ASCII letters. Dates and local and UTC instants follow TM-01. An integer contains base-ten digits with an optional minus sign where negative values are allowed. A CSV Boolean is 0 or 1. JSON Booleans are true or false only where required. A decimal is a finite base-ten number with digits before the optional decimal point and at least one after it. A minus sign is permitted only if the field accepts negative values. Grouped thousands are accepted only in the quoted amount field of orders.csv from a store marked grouped_amounts. The first group has one to three digits, and every subsequent group has three. No ordinary CSV numeric field uses exponents. JSON numeric fields use finite JSON number syntax and their exact decimal values. Empty CSV fields represent missing data and are allowed only where declared. An ID list is a pipe-separated list of distinct IDs. An empty list field denotes an empty set. A fraction is a JSON pair of integers [p,q] with 0 <= p <= q and q > 0. Monetary inputs in currency units and shares use these exact parsed values.\n\n## IN-02 Retailer policy files\n\nretailer.json has the following exact keys.\n\n| Key | Value |\n|---|---|\n| format_version | Integer equal to contract_version in grading_config.json. |\n| home_currency | Currency code. |\n| category_ids | Nonempty array of distinct category IDs. |\n| observed_through_utc | Last fully observed UTC instant for campaign outcome ledgers. It precedes launch. |\n| regions | Nonempty object keyed by mailing or billing region ID. Each value has timezone (an installed IANA zone ID), currency (currency code), postal_days (integer from 3 through 5), and send_cost (object with email, push and post mapped to nonnegative decimal amounts in that region's currency). |\n| stores | Nonempty object keyed by store ID. Each value has region_id, timezone, date_format (iso or day_first), grouped_amounts (JSON Boolean), shipping_threshold and shipping_charge (nonnegative decimal amounts in the currency of its region). |\n\nlimits.json has the following exact keys.\n\n| Key | Value |\n|---|---|\n| budget_cents | Nonnegative integer in home cents. |\n| postal_capacity | Nonnegative integer in pieces. |\n| push_daily_capacity | Nonnegative integer in ",
+      "duplicate_of": "S186"
+    },
+    {
+      "id": "S19",
+      "shard": "meta",
+      "file": "environment/app/docs/grading.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 3926,
+      "text": "# OFPR-1 Grading\n\n## GR-01 Authority and execution\n\nThese seven documents and grading_config.json define the execution, inputs, outputs and scoring. The command, public limits and numeric acceptance constants in the configuration apply wherever referenced in the contract. The legacy code is non-authoritative. Grading runs the submitted command offline using Python with its standard library and NumPy. The agent session time and verifier time are separate from the single graded valid invocation time. The CPU limit caps concurrent execution capacity. The memory limit is in bytes and covers the candidate process tree. Input files are read-only. The same public contract applies to visible and unseen retailers.\n\nFor automated grading, `/app/offerplan` and `/app/offerplan/bin` must be real directories. The launcher at `/app/offerplan/bin/offerplan` must be a regular executable file. None of these three paths may be a symbolic link.\n\nThe full valid invocation receives all hidden retailers at once. The grader also checks rejection and recovery on short separate invocations with the same command and resource ceilings. Success requires every layout, feasibility, profit, interval, runtime and rejection gate specified here. Agent workspace Internet availability is distinct from offline grading.\n\n## GR-02 Valid plans and the profit threshold\n\nFor each retailer check the published outputs against the input roster and plan rules before evaluating profit. Check planned cost, channel usage and share fractions against exact independent counts. The grader computes the true expected incremental home-currency value V under PR-03 for the submitted plan. For that retailer the benchmark L is the value of a certified feasible plan. A valid certificate has L > 0 and proves an upper bound U on the true optimum with (U - L) / L no greater than benchmark_gap_ceiling. Each submitted plan must satisfy V >= plan_floor times L. The comparison includes equality and uses unrounded values. A violation on any retailer fails the plan gate.\n\n## GR-03 Forecast coverage and width\n\nTake one total interval per hidden retailer, plus each cell interval corresponding to a used cell in the submitted plan. Include every such interval once with equal weight. There are no unused-cell observations. An all-none plan still contributes its total interval. Assess the exact expected value of the same total or cell under PR-03. A hit is a true value greater than or equal to the lower endpoint and less than or equal to the upper endpoint, using the reported endpoints without re-rounding truth. Divide the number of hits by the number of assessed intervals. Require the result to be at least coverage_floor and at most coverage_ceiling.\n\nWidth is upper minus lower in home cents. For each assessed interval the private reference forecast uses the same observed retailer, the same submitted plan, the same total or used cell, and the same endpoint precision. Compare the candidate and reference sums of widths over the identical interval set. Require the candidate sum to be no greater than width_multiplier_ceiling times the reference sum. This is equivalent to comparing mean widths. A zero reference sum permits only a zero candidate sum. Make both comparisons with exact cross-products. Forecast point estimates and interval endpoints must obey OU-03 as published. Coverage and width gates apply to the pooled set. Per-retailer hit and width values can be reported as diagnostics.\n\n## GR-04 Required behavior and manual delivery\n\nThe graded files must be present at the designated paths within the graded run. Invalid invocations are judged by the specified status, diagnostic and reserved output behavior. Repeated identical valid invocations must produce identical output bytes. Manual delivery outside grading does not change these requirements. Automated grading uses the designated paths and does not retrieve attachments or links.",
+      "duplicate_of": "S187"
+    },
+    {
+      "id": "S20",
+      "shard": "meta",
+      "file": "environment/app/docs/output_format.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 5178,
+      "text": "# OFPR-1 Output Format and Publication\n\n## OU-01 Invocation and roots\n\nThe designated invocation uses executable, inputs and results in grading_config.json in that order. The executable takes exactly two absolute directory path arguments after its name. Both root paths start with a single slash. Except for the root slash itself, their components are nonempty and contain neither a component equal to . or .. nor a trailing slash. No existing component can be a symlink. Neither root can contain the other, and they cannot be the same. The input root must exist and be readable. An existing result root must be a real writable directory. An absent result root must have an existing real writable immediate parent. Reject invalid or overlapping roots with E_ROOT before making changes. Inputs must remain byte-identical. Each retailer's result directory is the immediate child of the result root named by that input retailer's directory ID.\n\n## OU-02 Plan and published constraint values\n\nWrite UTF-8 without BOM, use LF, and terminate each output with LF. Plan and cell CSVs have one header with the exact columns in the listed order. CSV row order uses the ID ordering in IN-01. CSV fields have no surrounding whitespace. IDs are published exactly as given in the required source.\n\n| File | Fields and rows |\n|---|---|\n| plan.csv | customer_id,offer_id,channel. Exactly one row per new-list customer, sorted by original customer_id. An unselected row has none in both action fields. For a send use the catalog offer ID and the channel token. |\n| cells.csv | region_id,offer_id,expected_profit,lower_90,upper_90. One row per used mailing-region and offer pair, sorted by region_id then offer_id. A used cell has at least one send. With no sends write the header only. |\n| forecast.json | One JSON object with exactly expected_profit, lower_90, upper_90, planned_cost, channel_capacity_used and region_share. channel_capacity_used maps email, push and post to their integer planned send counts. region_share maps every defined region ID to an object with integer numerator and denominator. |\n\nFor region_share use the mailing-region send count as numerator and the total plan send count as denominator, without reduction. When there are no sends use numerator 0 and denominator 1 for every region. Planned cost is the exact cents value from PL-03. JSON key order and insignificant JSON whitespace are immaterial to validation. Each submission must produce byte-identical output on repeated identical invocations.\n\n## OU-03 Forecast precision and reconciliation\n\nSerialize monetary fields as base-ten numbers with a decimal point and exactly two digits after it, without thousands separators, explicit plus sign, exponent forms or negative zero. The integer part is either 0 or begins with a nonzero digit after any minus sign. CSV monetary values are unquoted tokens. JSON monetary values are numeric tokens, including the two fractional digits. Interval endpoints are inclusive. Each reported expected_profit must lie between its lower_90 and upper_90. All total and cell endpoints are on the home-currency scale.\n\nUse half-even cent rounding for each cell point and each endpoint. Publish the total expected_profit as the exact sum of the published cell point estimates in cents. Endpoints of different cells are not additive. An all-none plan has zero planned cost, zero send counts, no cells, and all three total forecast values equal to zero.\n\n## OU-04 Publication, failures and recovery\n\nA successful run exits zero and publishes the complete set of three files per current input retailer. Replace designated file names safely within their retailer directories. A pre-existing symlink at a designated file name is replaced as a link entry without following it. Preserve unrelated names, including files in results for retailer IDs outside the current input roster. Do not require a fourth file or leave a partially staged result in the result root.\n\nThe managed cleanup roster comprises all syn",
+      "duplicate_of": "S188"
+    },
+    {
+      "id": "S21",
+      "shard": "meta",
+      "file": "environment/app/docs/plan_rules.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 3184,
+      "text": "# OFPR-1 Plan Rules\n\n## PL-01 Plan actions and identity\n\nA plan has one decision for every original newlist.csv customer_id. Send that customer one catalog offer through one channel, or send nothing. The channel set is email, push and post. Resolve every customer identity through the entire merge chain before checking feasibility. Historical records that resolve to that identity belong to the same customer. Use current mailing region, household, flags, profile and opt-ins from the launch-date snapshot for plan decisions. Use the original new-list identifier for publication.\n\n## PL-02 Eligibility and suppression\n\nThe customer must be opted in to the selected channel, have known tenure at least the offer's min_tenure_days, and have no positive category share in any of the offer's excluded_categories. An unknown category-share map cannot establish eligibility if the offer has an excluded category. A marketing redemption of the same offer type in the exclusion interval in TM-04 makes the offer ineligible. Both legitimate and leaked marketing redemptions count for this historical eligibility test, regardless of trial assignment. Staff redemptions do not count. Any suppress.csv record for the canonical customer dated on or before the UTC launch date suppresses all sends. The abuse flag removes a household member from historical experiment outcomes as specified in EX-03. It is distinct from suppression.\n\n## PL-03 Budget, capacity and bookings\n\nUse integer cents. For a send, add reserve_cents from offers.csv to the mailing region's channel cost converted to home currency at dispatch and rounded once to home cents under PR-04. Post uses one unit of postal capacity per planned postal send, with at most one planned postal send per canonical household. Push uses one unit of total push capacity per planned push send. Total push capacity is push_daily_capacity times push_days. Email has no channel count ceiling beyond the other constraints. Count every distinct booked contact_id in scheduled.csv for that canonical customer within the contact period. A selected customer must be able to add one send without exceeding contact_cap. An existing booking count above the cap bars a new send to that customer. Scheduled sends are not counted toward the new plan's budget, capacities, shares or offer exclusions. They remain part of the campaign background for profit.\n\n## PL-04 Quotas, protection and exclusions\n\nFor each mailing region let n be its count of planned sends and N the total across the plan. For a published regional minimum p/q require q times n to be at least p times N. Let D be the total planned coupon and points-boost sends, and A the subset of those sends to customers with at_risk equal to 1. For the published vulnerability maximum p/q require q times A to be at most p times D. A zero denominator satisfies the respective inequality with zero numerator. Within one household, two sends cannot select a pair of conflicting offer IDs. Exclusion is symmetric even if only one catalog record lists the other. A catalog offer cannot list itself. The cost ceiling is inclusive. The empty plan is feasible and can leave all budget and capacity unused.",
+      "duplicate_of": "S189"
+    },
+    {
+      "id": "S22",
+      "shard": "meta",
+      "file": "environment/app/docs/profit_rules.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 5960,
+      "text": "# OFPR-1 Profit Rules\n\n## PR-01 Orders and margin\n\nOrder identity is (store_id, order_id) within a retailer. A line is identified within that order by line_id. Collapse repeated records of the same line revision across batches and campaign exports when their values agree after parsing and merge resolution. batch_id does not change order event identity. Keep a single event per line and revision. Each line begins with sale revision 0. Revisions increase by one in order of strictly increasing changed_at_utc. A later edit reverses the preceding line amounts and replaces them with the new amount. A void reverses the preceding line and closes its revision history. Line category, canonical customer and order instant are invariant while the line is present. All lines of an order have the same canonical customer and order instant. The original sale changed_at_utc equals that instant.\n\nUse every recorded edit and void through observed_through_utc, including those recorded after the return lag, to obtain final line status. The return lag applies only to returns. Base margin is final live line amount multiplied by the last margin rate effective on the store's local order date. Include orders whose original purchase instant is in the assigned window. Deduct the entire margin of a returned live line when that return falls within the allowed lag in TM-04. A return of a line subsequently voided creates no additional margin reversal. A recorded return can occur after the experiment observation window. Do not add revenue for void revisions or count it again in another batch.\n\n## PR-02 Redemptions and sends\n\nA marketing redemption identifies an offer, a code and an order, and has its own event identity. Count each included redemption event once, at its order's purchase instant for window inclusion and its order month for FX. A named marketing or leaked redemption is included in historical outcomes only if the redeemer belongs to its origin campaign's included roster under EX-03. An unnamed marketing redemption is an independent observed charge in its customer's outcome. Staff redemptions never enter this ledger. Calculate a coupon against the order's live basket at redemption, before returns. A fixed coupon costs face_value. A percentage coupon costs the lesser of rate times the basket and cap. A points boost costs points times liability_per_point times (1 minus breakage), with breakage expressed as the unredeemed share. A free-shipping offer costs the order store's shipping_charge when the basket is below its shipping_threshold and zero otherwise. A return does not reverse redeemed cost. A later order void reverses margin and leaves previously incurred marketing redemption costs in place. Staff redemptions are outside this offer ledger.\n\nEach distinct actual send costs the regional channel amount as of its dispatch, regardless of delivery or opening. In a historical channel comparison, include actual sends whose own effective delivery falls in the observation window and whose recipients belong to the evaluated non-excluded outcome population. Effective delivery follows TM-03 for each send's own channel and mailing region. Include the comparator campaign's send at its effective delivery even if it has no open or redemption. A booking without a corresponding historical send has no historical send cost. Apply EX-03 to redemption evidence and assignment membership.\n\n## PR-03 Incremental household profit\n\nFor a new plan, compare the expected net profit of the household with the chosen set of sends against its expected net profit with no new sends. Prior contacts and existing bookings form the same background in both states. Include net margin and the applicable marketing and dispatch costs. Each selected action dispatches one offer through its selected channel at launch, whether or not it reaches or is opened by the recipient. These dispatches anchor the outcome by TM-03. When multiple new actions affect one member's outcome, household profit is eva",
+      "duplicate_of": "S190"
+    },
+    {
+      "id": "S23",
+      "shard": "meta",
+      "file": "environment/app/docs/test_design.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 4182,
+      "text": "# OFPR-1 Test Design\n\n## EX-01 Arms, membership and units\n\nOnly a row in assign.csv confers experiment membership. Use the design's control_arm_id. Arms and assignment probabilities are defined per campaign. The unit is the customer or household specified by the design. The historical snapshot is the exact calendar date specified by that design, using merged identities and the household on that snapshot. For a household assignment, the member nominated in the assignment is the intended recipient of a treatment offer and channel. All non-excluded household members contribute to that household's outcome. For a customer assignment, the assigned customer is the nominated recipient. Non-excluded members of that customer's historical household contribute to the household outcome when it is used to evaluate effects on the household. Their inclusion in that outcome does not assign them a campaign arm. A customer can appear in multiple assignments across campaigns.\n\n## EX-02 Assignment records, holdouts and outcomes\n\nWithin each campaign and unit the arm is randomized by the recorded stratum and the latest probability block effective on the UTC assignment date. A probability block lists all arms. Each has positive probability and the probabilities total exactly one. The assignment is recorded before or at the dispatch anchor. The randomized treatment is dispatching the specified offer through the assigned channel, compared with the named holdout. Every treatment assignment has a recorded dispatch attempt. Successful delivery or opening is not required. Unopened, undelivered and nonredeemed assignments still belong to their recorded arms. Churn and zero-order histories do not remove an assignment. Evaluate campaign-linked redemption membership using the included roster in EX-03. Open-tracking gaps in design.json are periods of missing observations. They do not imply a send or delivery failure.\n\n## EX-03 Other contacts, leakage and exclusions\n\nA customer who joined after allocation is outside the experiment roster. Abuse-flagged customers on the historical snapshot do not contribute to the experiment, and an abuse-flagged nominated recipient excludes the assignment from the experiment. The included roster of a customer-randomized campaign is its assigned non-abuse customers. For a household-randomized campaign it is the non-abuse members, on the design snapshot date, of its assigned households whose recipients are not excluded. Named redemptions by someone outside the origin campaign's included roster are outside historical offer-cost evidence under PR-02. A staff code is excluded regardless of membership. Sharing a code never changes the original assignment. contacts.csv records additional dispatches with the same event identity model as sends.csv, including contacts to holdouts. Do not relabel the assigned arm using these observations. Retailer-wide events can affect both arms and calendar periods. Their net purchase outcomes are observed in the ledgers.\n\n## EX-04 Scope of the evidence and estimand\n\nCustomer response to channel and offer depends on their recorded profile, household membership and exposure, existing contacts, time of year, and prior offer exposure. Campaign-contact histories are available through the relevant lookback and marked observation period. A contact that actually happened can affect an overlapping campaign even when it was assigned by another design. Random draws across independent campaign designs are independent conditional on the recorded assignment information. Assignment, actual send, opening, redemption and purchase are distinct events.\n\nNew-campaign profiles fall within the joint experimental support needed for the new offer, channel, season and relevant household and contact conditions. Past tests cover all seasons represented by the retailer. The same conditional response law applies to observed experiments and the new campaign. Conditional means are estimated from finite observed experiments. Scoring ",
+      "duplicate_of": "S191"
+    },
+    {
+      "id": "S24",
+      "shard": "meta",
+      "file": "environment/app/docs/time_rules.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 3814,
+      "text": "# OFPR-1 Time Rules\n\n## TM-01 Dates and instants\n\nA calendar date is a valid Gregorian date in YYYY-MM-DD. A UTC timestamp is YYYY-MM-DDTHH:MM:SSZ at whole-second precision. Hours run from 00 through 23 and seconds from 00 through 59. A local order timestamp has the same time component without Z. Its date is YYYY-MM-DD for a store declared iso, and DD/MM/YYYY for a store declared day_first. The order carries an integer UTC offset in minutes. Convert the local timestamp to UTC using that offset and require the UTC instant to map back through the store's IANA time zone to the same local timestamp and offset. A nonexistent local timestamp or an offset inconsistent with the zone is invalid. A repeated local time is valid with either of the zone's matching offsets, which identify distinct instants. Use the IANA time-zone data installed in the task environment.\n\n## TM-02 Calendar, campaign and week boundaries\n\nFor an observed instant, obtain a store's local date in the store zone and a mailing region's local date in that region's zone. Use the store's order date for margin and order-related exchange rates. Use a dispatch's mailing-region date for send cost exchange rates. Graded intervals include their start and exclude their end.\n\nThe season of a local date is given by the calendar row for the preceding or same Sunday. The new campaign's stated season is in the launch row. The launch date begins at 00:00:00 UTC and sets the campaign as-of instant. An ordinary reporting week starts on Monday in the reporting region. The reporting week convention never changes the season lookup. A contact-cap reporting period starts at launch and lasts the stated number of consecutive 24-hour days. All planned dispatches are costed at launch. Push capacity is an aggregate over its stated number of days.\n\n## TM-03 Observation and arrival\n\nEach historical assignment records a UTC dispatch anchor for its nominated recipient. In the comparison for an offer and channel, the treated and control observations both use that assignment's anchor and that comparison's channel. Under household randomization use the nominated recipient's historical mailing region to determine delivery and one common observation window for all members. Under customer randomization the nominated recipient is the assigned customer. Actual open, redemption and purchase times never change the anchor.\n\nEmail and push start on the anchor instant. To obtain a postal start, convert the anchor to the recipient's mailing-region local time, add that region's integer postal_days to the local calendar date, and retain the local clock time. If the resulting time is repeated, take the earlier UTC instant. If it does not exist, advance by the positive offset jump across the gap and interpret the resulting local time. The end is the start plus the number of weeks in grading_config.json, each week consisting of seven 24-hour days. The new campaign uses the launch instant as the dispatch anchor.\n\n## TM-04 Histories and late events\n\nPrior-contact histories use the 28 days before an anchor. The same-type redemption exclusion uses the 30 days before launch. These durations use 24-hour days and exclude their right endpoints. Events at the same instant are distinguished by their declared record keys. A revision is effective at its changed_at_utc, including that instant. A returned line qualifies from the order instant through the maximum return lag, including both endpoints. Observation of a return can occur after a profit window closes. Historical ledgers extend at least through the last permitted return for each historical profit window. They contain the complete sale, edit and void histories for the included orders through observed_through_utc. Edits and voids use that observation cutoff independently of the return lag.",
+      "duplicate_of": "S192"
+    },
+    {
+      "id": "S25",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/__init__.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 67,
+      "text": "Reference estimator and planner using observed randomized outcomes."
+    },
+    {
+      "id": "S26",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/bundles.py",
+      "line": 65,
+      "kind": "comment",
+      "key": "",
+      "chars": 64,
+      "text": "A duplicate nominated recipient needs a different causal design."
+    },
+    {
+      "id": "S27",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/bundles.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 59,
+      "text": "Observed joint treatments in aligned household experiments."
+    },
+    {
+      "id": "S28",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/bundles.py",
+      "line": 25,
+      "kind": "docstring",
+      "key": "Bundles",
+      "chars": 73,
+      "text": "Fit each observed assignment bundle against its matched holdout ensemble.",
+      "function": {
+        "body": [
+          24,
+          160
+        ],
+        "returns": [
+          "91: tuple(sorted(records, key=lambda who: profile_key(records[who])))",
+          "106: tuple(profile_key(records[who]) for who in roles), tuple(seasons), tuple(relative_contacts)",
+          "160: result",
+          "90: None"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S29",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/cli.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 71,
+      "text": "Run the statistical reference through the task's native file interface."
+    },
+    {
+      "id": "S30",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/estimation.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 71,
+      "text": "Propensity-weighted household estimates and refitted uncertainty draws."
+    },
+    {
+      "id": "S31",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/estimation.py",
+      "line": 63,
+      "kind": "docstring",
+      "key": "attribute",
+      "chars": 70,
+      "text": "Apply the same subset attribution to fitted points and refitted draws.",
+      "function": {
+        "body": [
+          62,
+          79
+        ],
+        "returns": [
+          "79: keys",
+          "66: {}"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S32",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/estimation.py",
+      "line": 83,
+      "kind": "docstring",
+      "key": "attribute_sampled",
+      "chars": 887,
+      "text": "Approximate per-contact Shapley attribution by permutation sampling.\n\nattribute() needs every subset of a household's selected actions (2**n\ncalls through joint_fn), which only stays tractable for small n. This\ninstead samples n_samples random insertion orders and averages each\ncontact's marginal contribution (joint_fn(prefix+contact)-joint_fn(prefix))\nover those orders: the standard unbiased Monte Carlo estimator of the\nsame Shapley value attribute() computes exactly, in O(n_samples*n) calls\nto joint_fn rather than O(2**n). The fixed seed keeps repeated\ninvocations on the same inputs byte-identical. joint_fn is order-\nindependent for a given subset (bundles.fit() sorts internally, and the\nmulti-action fallback in Retailer.joint() sums symmetrically over the\nactions it is given), so subsets may be grouped by index set and cached\nby frozenset without tracking insertion order.",
+      "function": {
+        "body": [
+          82,
+          122
+        ],
+        "returns": [
+          "122: full_fit,sums",
+          "101: full_fit,{}"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S33",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/estimation.py",
+      "line": 126,
+      "kind": "docstring",
+      "key": "forecast",
+      "chars": 316,
+      "text": "entries: one (full_fit, household_cells, n_actions) tuple per household,\nfrom either attribute() (exact, small households) or attribute_sampled()\n(approximate, large households) -- both yield the same\n{(region,offer): [value, draws]} shape, so forecast() sums them identically\nregardless of which path produced them.",
+      "function": {
+        "body": [
+          125,
+          149
+        ],
+        "returns": [
+          "149: interval(total_point/100,total_draws,count),rows",
+          "145: middle,round(middle-multiplier*scale*100),round(middle+multiplier*scale*100),scale"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S34",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/ledger.py",
+      "line": 146,
+      "kind": "comment",
+      "key": "",
+      "chars": 80,
+      "text": "During a positive jump the pre-transition offset yields the later UTC candidate."
+    },
+    {
+      "id": "S35",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/ledger.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 74,
+      "text": "Read observed histories and reconstruct contractual, unrounded cash flows."
+    },
+    {
+      "id": "S36",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/native.py",
+      "line": 21,
+      "kind": "comment",
+      "key": "",
+      "chars": 427,
+      "text": "Above this many selected actions in one household, exact Shapley attribution\n(2**n joint() calls) switches to permutation-sampled attribution (O(n) calls\nper sample) to keep a single invocation within its time budget. 14 selected\nactions in one household is already far beyond anything the documented\nbusiness rules (postal/push/household caps) make plausible, so every\nrealistic household takes the unchanged exact path below."
+    },
+    {
+      "id": "S37",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/native.py",
+      "line": 169,
+      "kind": "comment",
+      "key": "",
+      "chars": 134,
+      "text": "Keep weighted tail support while using a narrower neighborhood in\nregion, calendar, purchasing history, household and contact context."
+    },
+    {
+      "id": "S38",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/native.py",
+      "line": 279,
+      "kind": "comment",
+      "key": "",
+      "chars": 138,
+      "text": "Average response across insertion orders to use estimated additional\ncontacts once per household without treating repeated members as IID."
+    },
+    {
+      "id": "S39",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/native.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 55,
+      "text": "Fit and apply the reference to native retailer folders."
+    },
+    {
+      "id": "S40",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/native.py",
+      "line": 77,
+      "kind": "docstring",
+      "key": "Histories",
+      "chars": 71,
+      "text": "Build comparable exposure features for historical and planned contacts.",
+      "function": {
+        "body": [
+          76,
+          110
+        ],
+        "returns": [
+          "110: key,previous"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "solution/ofpr_reference/native.py:217"
+        ]
+      }
+    },
+    {
+      "id": "S41",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/native.py",
+      "line": 332,
+      "kind": "docstring",
+      "key": "predict",
+      "chars": 69,
+      "text": "Reference forecast on a fixed feasible plan for the width comparator.",
+      "function": {
+        "body": [
+          331,
+          349
+        ],
+        "returns": [
+          "349: chosen,forecast(entries,self.interval_multiplier)"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "solution/ofpr_reference/native.py:329"
+        ]
+      }
+    },
+    {
+      "id": "S42",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/planning.py",
+      "line": 63,
+      "kind": "comment",
+      "key": "",
+      "chars": 131,
+      "text": "Capacity counts are integer. A replacement is accepted only when it\ndecreases the total weighted violation, which prevents cycling."
+    },
+    {
+      "id": "S43",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/planning.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 66,
+      "text": "Optimize integer household options and retain only feasible plans."
+    },
+    {
+      "id": "S44",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/planning.py",
+      "line": 47,
+      "kind": "docstring",
+      "key": "relaxed",
+      "chars": 71,
+      "text": "Price shared caps, repair violated rows, then improve feasible choices.",
+      "function": {
+        "body": [
+          46,
+          106
+        ],
+        "returns": [
+          "106: tuple(int(x) for x in winner-starts), best_score",
+          "90: selected",
+          "80: starts.copy()",
+          "75: starts.copy()"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "solution/ofpr_reference/planning.py:114"
+        ]
+      }
+    },
+    {
+      "id": "S45",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/scale.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 70,
+      "text": "Stream repeated observed household profiles through counted decisions."
+    },
+    {
+      "id": "S46",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/scale.py",
+      "line": 26,
+      "kind": "docstring",
+      "key": "read_cohorts",
+      "chars": 72,
+      "text": "Compress a strictly ordered population whose prior records are disjoint.",
+      "function": {
+        "body": [
+          25,
+          72
+        ],
+        "returns": [
+          "72: ledger,groups",
+          "29: None",
+          "37: None",
+          "65: None"
+        ],
+        "raises": [
+          "ValueError"
+        ],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S47",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/scale.py",
+      "line": 76,
+      "kind": "docstring",
+      "key": "efficient_options",
+      "chars": 72,
+      "text": "Remove choices dominated in cost within identical side-constraint usage.",
+      "function": {
+        "body": [
+          75,
+          87
+        ],
+        "returns": [
+          "87: keep"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "solution/ofpr_reference/scale.py:138"
+        ]
+      }
+    },
+    {
+      "id": "S48",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/scale.py",
+      "line": 91,
+      "kind": "docstring",
+      "key": "priced_start",
+      "chars": 62,
+      "text": "Try feasible incumbents along the two channel capacity prices.",
+      "function": {
+        "body": [
+          90,
+          109
+        ],
+        "returns": [
+          "109: tuple(int(part[winner]) for part in parts),float(values[winner])",
+          "107: (0,)*len(tables),0.0"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "solution/ofpr_reference/scale.py:141"
+        ]
+      }
+    },
+    {
+      "id": "S49",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/validation.py",
+      "line": 296,
+      "kind": "comment",
+      "key": "",
+      "chars": 137,
+      "text": "Merge terminals are needed for streaming canonical identities. Scan the\nentire layout even when a dependent check cannot yet be resolved."
+    },
+    {
+      "id": "S50",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/validation.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 74,
+      "text": "Deterministic syntax, scalar, key and relationship checks before planning."
+    },
+    {
+      "id": "S51",
+      "shard": "solution",
+      "file": "solution/ofpr_reference/validation.py",
+      "line": 269,
+      "kind": "docstring",
+      "key": "stage",
+      "chars": 76,
+      "text": "Return all detected classes; unresolved prerequisites skip dependent checks.",
+      "function": {
+        "body": [
+          268,
+          416
+        ],
+        "returns": [
+          "416: errors",
+          "396: errors",
+          "279: {\"E_LAYOUT\"}"
+        ],
+        "raises": [
+          "LayoutError"
+        ],
+        "catches": [
+          "AttributeError",
+          "Error",
+          "JSONDecodeError",
+          "KeyConflict",
+          "KeyError",
+          "LayoutError",
+          "OSError",
+          "ParseError",
+          "TypeError",
+          "UnicodeError",
+          "ValueError",
+          "ZoneInfoNotFoundError"
+        ],
+        "callers": []
+      }
+    },
+    {
+      "id": "S52",
+      "shard": "tests",
+      "file": "tests/private/README.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 4308,
+      "text": "# OFPR-1 Batch 7 Protected Verifier\n\nThis checkpoint contains the private verifier, the frozen Batch 6 source, and the measured qualification evidence. Keep it outside the candidate workspace. The public prompt archive uses its original bytes.\n\n## Run\n\nUse a Linux host with Python and NumPy, Bubblewrap with user and PID namespaces, and libseccomp. The local run used these facilities directly. The executable, inputs and output are mounted at the paths declared in the public configuration. Candidate code and input data are mounted read-only. The candidate gets a private PID namespace, a minimal read-only runtime, and a writable result mount and temporary directory. The launcher blocks network socket creation, clears inherited environment variables and closes unneeded descriptors.\n\nThe launcher applies the four-core affinity and the published wall limits. It samples aggregate resident memory across the candidate process tree at approximately 20 ms intervals and kills the isolated process tree on a measured breach. The local host did not expose a delegated cgroup. A score is reset to zero before execution and written atomically after evaluation. Private receipts belong on the verifier side.\n\n```sh\nsha256sum -c MANIFEST.sha256\n(cd b06 && sha256sum -c MANIFEST.sha256)\n./run_verifier.sh \\\n  --candidate /absolute/staged/app \\\n  --docs /absolute/public/app/docs \\\n  --reward /absolute/verifier/reward.txt \\\n  --private-receipt /absolute/verifier/receipt.json\n```\n\nThe staged application supplies `offerplan/bin/offerplan`. The verifier mounts the public rule documents from `--docs`. An optional `--input-cache` must match the protected input digests. With no cache, the verifier regenerates the whole suite from the finite Batch 6 roster. Install the reviewer reference into an app tree containing the frozen config with `reference_patch/install.sh`.\n\n## Admission and scoring\n\nThe complete valid invocation is followed by independent output validation and exact private scoring. Checks cover every plan row, published monetary tokens, constraint counts, cell reconciliation, the 97% per-retailer profit gate, and inclusive pooled interval coverage. The width comparator re-estimates intervals for the submitted allocation, including allocations that differ from the reference plan. A valid score also requires the separate rejection and recovery invocations.\n\nThe expanded validator found four negative historical order amounts in a Pack V retailer. The narrow generator overlay raises the lead-order margin baseline by 650 home cents for every Pack V assignment. The adjustment is common to treatment and holdout and leaves each profit estimand unchanged. Only the 24 Pack V order files changed. The verified hashes of the other 2,400 files match the upstream roster, and the corrected Pack V launcher outputs are byte-identical to the upstream reference outputs. The earlier generator and manifest remain under `b06/` for provenance. For corrected regeneration use the provided launcher or import `production` with `generator_patch` ahead of `b06/review` on the module path.\n\n## Qualification evidence\n\nThe same exact scorer evaluates the legacy output, 20 single-assumption challenger portfolios, and six reference ablations. Challenger accounting assumptions also affect their forecasts when the same accounting error would change the estimate of the submitted plan. The witness receipt identifies feasible but materially underperforming allocations separately from bad output, infeasibility, and interval failures. For interval-only effects, attribution means replacing one pack in an otherwise qualified suite and recomputing its full pooled gate. The ablation receipt states which packs each altered executable actually ran. The untested packs keep their qualified baseline for that contrast.\n\nThe legacy attempt on Pack X terminated during launch in this host. Seven other pack failures were scored independently. The resource receipt separately records real process-tree kill "
+    },
+    {
+      "id": "S53",
+      "shard": "tests",
+      "file": "tests/private/b06/README.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 4812,
+      "text": "# OFPR-1 Batch 6 Production Retailers\n\nThis is a private authoring checkpoint. Keep the seeds, generator, certificates, reference and measured receipts in the reviewer materials. The byte-verified public bundle is the Batch 4 prompt ZIP.\n\nThe production manifest contains exactly three retailers per pack and a fixed record for each retailer. The seed for the Pack K one-cent pair is shared deliberately. Its two inputs differ only in the budget cell of `limits.json`. The authoring search for that pair uses a fixed 32-seed range. The separate slack case uses a fixed 16-seed range. Regeneration reads the explicit manifest and performs zero seed searches. Retailer and launch customer identifiers use private keyed identifiers so they do not expose the seed.\n\nThe first paired-household roster covered 96 of 100 intervals and exceeded the reference ceiling. The next calibrated roster covered 87 of 101 and missed the floor. The final calibration uses both rejected rosters and excludes Pack K and Pack X from calibration. The admission screen retains these structural packs and checks up to four predeclared fresh blocks for the other six packs. It checks the exact profit floor and tests that aggregate coverage remains inside the gate for the retained intervals after endpoint rounding. Only the first admissible block proceeds. The sealed roster is then scored on the actual installed launcher with no screening or seed replacement, and every private input file must regenerate identically. The reviewer receipts retain all rejected gate measurements.\n\nThe three Pack V new lists have 1,200 customers each. Every Pack X retailer has 2,000,000 distinct customers across the historical and launch populations, 60 campaigns, 40 offers, 6 mailing regions and evidence for all 120 offer-channel combinations. The historical household trials include both single and crossed nominations and the launch households contain two members. The full-size ledger includes differing assignment blocks, cross-channel exposure, shared codes, staff credits, aliases, duplicate order batches, returns near the cutoff and both folds of a repeated local clock time. The compact packs separately exercise their designated mechanisms.\n\nFor the compact cases, independent enumeration checks the lawful local choices, then flat feasible enumeration checks the rational branch-and-bound result. In Packs V and X, each historical cohort has matched launch profiles. The certificate adds nonnegative shadow prices for the two scarce channel resources to the sum of the profile-specific upper values after subtracting those prices. The channel usage of the independently scored feasible incumbent attains those bounds. In Pack X, joint sends add a nonpositive fatigue interaction to the sum of the individual contrasts. Dropping that interaction is safe for the certificate bound. The incumbent contributes at most one action per household, so the bound is attained. Certificate inputs and calculations are private.\n\nThe reference reads native retailer files. It groups sorted repeated households only when the launch population is disjoint from historical identities and prior contacts. It estimates profit from the recorded assignments and ledger events, forms legal representative household menus, and streams one decision per customer. It fits forecasts and uncertainty on observed data. Neither the private roster nor certificate code is imported by the installed launcher. The qualification invokes the launcher on all 24 inputs at once under four-core affinity. It checks exact feasibility and value, pooled interval coverage and width, and regenerated input bytes.\n\n## Reproduce from the extracted checkpoint\n\nUse Python 3 with NumPy. Allow temporary disk space for two input materializations of the full suite during the determinism check.\n\n```sh\nsha256sum -c MANIFEST.sha256\nstage=$(mktemp -d)\nmkdir \"$stage/docs\"\ncp contract_snapshot/grading_config.json \"$stage/docs/\"\nreference_install/install.sh \"$stage\"\nexport"
+    },
+    {
+      "id": "S54",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/__init__.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 59,
+      "text": "OFPR-1 private compact planning and evidence qualification."
+    },
+    {
+      "id": "S55",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/cases.py",
+      "line": 13,
+      "kind": "comment",
+      "key": "",
+      "chars": 82,
+      "text": "Every family has a rare quota region and some tempting low-incrementality targets."
+    },
+    {
+      "id": "S56",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/cases.py",
+      "line": 42,
+      "kind": "comment",
+      "key": "",
+      "chars": 70,
+      "text": "A member outside the target list still affects the household contrast."
+    },
+    {
+      "id": "S57",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/cases.py",
+      "line": 58,
+      "kind": "comment",
+      "key": "",
+      "chars": 63,
+      "text": "Costs vary independently of modeled appeal and redemption size."
+    },
+    {
+      "id": "S58",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/cases.py",
+      "line": 69,
+      "kind": "comment",
+      "key": "",
+      "chars": 74,
+      "text": "Local-currency behavior remains continuous under a sharp valuation change."
+    },
+    {
+      "id": "S59",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/cases.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 74,
+      "text": "Deterministic compact policy cases used before the hidden retailer freeze."
+    },
+    {
+      "id": "S60",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/certifier.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 73,
+      "text": "Exact compact household optimization and auditable rational upper bounds."
+    },
+    {
+      "id": "S61",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/certifier.py",
+      "line": 92,
+      "kind": "docstring",
+      "key": "mode_tables",
+      "chars": 73,
+      "text": "Build complete local feasible choice sets without applying global quotas.",
+      "function": {
+        "body": [
+          91,
+          119
+        ],
+        "returns": [
+          "119: tuple(tables)"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S62",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/certifier.py",
+      "line": 123,
+      "kind": "docstring",
+      "key": "search",
+      "chars": 81,
+      "text": "Branch on complete household modes and retain a bound on every unexplored branch.",
+      "function": {
+        "body": [
+          122,
+          155
+        ],
+        "returns": [
+          "155: Certificate(winner, best, upper, nodes, bound_prunes, infeasible_prunes, len(waiting))"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_b03/certifier.py:159"
+        ]
+      }
+    },
+    {
+      "id": "S63",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/evidence.py",
+      "line": 98,
+      "kind": "comment",
+      "key": "",
+      "chars": 93,
+      "text": "Unit assignment and outcome streams are independent. Only realized-arm outcomes are retained."
+    },
+    {
+      "id": "S64",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/evidence.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 78,
+      "text": "Finite randomized historical panels for matched causal and decision contrasts."
+    },
+    {
+      "id": "S65",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/evidence.py",
+      "line": 33,
+      "kind": "docstring",
+      "key": "shifted_policy",
+      "chars": 70,
+      "text": "Match declared historical seasons on the corresponding weekly lattice.",
+      "function": {
+        "body": [
+          32,
+          47
+        ],
+        "returns": [
+          "47: replace(policy, launch=policy.launch-SHIFT, seasons=seasons, sale_weeks=frozenset())"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_b03/evidence.py:63"
+        ]
+      }
+    },
+    {
+      "id": "S66",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/evidence.py",
+      "line": 57,
+      "kind": "docstring",
+      "key": "observe",
+      "chars": 303,
+      "text": "Draw outcomes for one assigned group from historical shopping and send records.\n\nUnits within an arm have independent realized exposure and accounting events.\nAmounts are repriced using the launch calendar from the private matched design.\nNo replicate is observed under more than one assigned treatment.",
+      "function": {
+        "body": [
+          56,
+          93
+        ],
+        "returns": [
+          "93: summarize(values)"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_b03/evidence.py:114"
+        ]
+      }
+    },
+    {
+      "id": "S67",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/exhaustive.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 65,
+      "text": "Flat raw-choice oracle with independent feasibility calculations."
+    },
+    {
+      "id": "S68",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/exhaustive.py",
+      "line": 70,
+      "kind": "docstring",
+      "key": "optimum",
+      "chars": 67,
+      "text": "Visit every combination from the raw catalog and opted-in channels.",
+      "function": {
+        "body": [
+          69,
+          105
+        ],
+        "returns": [
+          "105: best, top, legal, visited"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S69",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/mechanisms.py",
+      "line": 43,
+      "kind": "comment",
+      "key": "",
+      "chars": 68,
+      "text": "Project two legal postal choices onto fractional dispatch variables."
+    },
+    {
+      "id": "S70",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/mechanisms.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 68,
+      "text": "Exact and observed checks for tightly coupled commercial mechanisms."
+    },
+    {
+      "id": "S71",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/mechanisms.py",
+      "line": 75,
+      "kind": "assert_message",
+      "key": "",
+      "chars": 5,
+      "text": "means"
+    },
+    {
+      "id": "S72",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/shortcuts.py",
+      "line": 61,
+      "kind": "comment",
+      "key": "",
+      "chars": 74,
+      "text": "A responder submission further scores concentration among frequent buyers."
+    },
+    {
+      "id": "S73",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/shortcuts.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 77,
+      "text": "Private misleading objectives scored under the unchanged exact profit oracle."
+    },
+    {
+      "id": "S74",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/shortcuts.py",
+      "line": 34,
+      "kind": "docstring",
+      "key": "redemptions",
+      "chars": 79,
+      "text": "Rank on expected in-window redeemed events or redeemed responder concentration.",
+      "function": {
+        "body": [
+          33,
+          64
+        ],
+        "returns": [
+          "63: sum((totals[d.key]* (1+(person[d.customer].frequency or 0)//3 if responders else 1)\n                for d in actions),F("
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_b03/shortcuts.py:117",
+          "tests/private/b06/ofpr_b03/shortcuts.py:118"
+        ]
+      }
+    },
+    {
+      "id": "S75",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_b03/shortcuts.py",
+      "line": 78,
+      "kind": "docstring",
+      "key": "open_only",
+      "chars": 73,
+      "text": "Treat the conditional action estimate as if it applied to every dispatch.",
+      "function": {
+        "body": [
+          77,
+          80
+        ],
+        "returns": [
+          "80: sum((singleton[d.key]*F(1000,probabilities[d.key]) for d in actions),F(0))"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_b03/shortcuts.py:119"
+        ]
+      }
+    },
+    {
+      "id": "S76",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/__init__.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 57,
+      "text": "Private OFPR-1 retailer generator and scoring primitives."
+    },
+    {
+      "id": "S77",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/accounts.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 74,
+      "text": "Convert realized purchases and excluded charges into contract ledger rows."
+    },
+    {
+      "id": "S78",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/campaigns.py",
+      "line": 114,
+      "kind": "comment",
+      "key": "",
+      "chars": 81,
+      "text": "The final customer joins after the first allocation and is outside those rosters."
+    },
+    {
+      "id": "S79",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/campaigns.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 72,
+      "text": "Independent randomized campaign assignments, cohorts, and dispatch logs."
+    },
+    {
+      "id": "S80",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/contamination.py",
+      "line": 12,
+      "kind": "comment",
+      "key": "",
+      "chars": 73,
+      "text": "Known prior dispatches vary exposure counts even among the same profiles."
+    },
+    {
+      "id": "S81",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/contamination.py",
+      "line": 20,
+      "kind": "comment",
+      "key": "",
+      "chars": 64,
+      "text": "Only some holdouts receive a genuinely separate logged dispatch."
+    },
+    {
+      "id": "S82",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/contamination.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 69,
+      "text": "Build observed contact confounding and nonexperimental ledger events."
+    },
+    {
+      "id": "S83",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/domain.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 54,
+      "text": "Typed private retailer, contact, and opportunity data."
+    },
+    {
+      "id": "S84",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/domain.py",
+      "line": 148,
+      "kind": "docstring",
+      "key": "make_policy",
+      "chars": 73,
+      "text": "Create public commercial terms and private retailer effects reproducibly.",
+      "function": {
+        "body": [
+          147,
+          216
+        ],
+        "returns": [
+          "212: Policy(f\"r{seed:08x}\", launch, observed, regions, stores, catalog, seasons,\n                  margins, rates, frozenset("
+        ],
+        "raises": [
+          "ValueError"
+        ],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S85",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/domain.py",
+      "line": 220,
+      "kind": "docstring",
+      "key": "opportunity",
+      "chars": 66,
+      "text": "Define deterministic shopping-occasion covariates before exposure.",
+      "function": {
+        "body": [
+          219,
+          243
+        ],
+        "returns": [
+          "240: Opportunity(f\"{p.customer}-{(instant - UTC_ORIGIN).days}\", p.customer, instant,\n                       store, category, "
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S86",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/domain.py",
+      "line": 247,
+      "kind": "docstring",
+      "key": "shopping_times",
+      "chars": 70,
+      "text": "Yield the invariant weekly opportunity grid over a half-open interval.",
+      "function": {
+        "body": [
+          246,
+          252
+        ],
+        "returns": [],
+        "raises": [],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S87",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/files.py",
+      "line": 212,
+      "kind": "comment",
+      "key": "",
+      "chars": 70,
+      "text": "The first experiment sees post-allocation activity by the new account."
+    },
+    {
+      "id": "S88",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/files.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 73,
+      "text": "Materialize a deterministic retailer with the frozen public file schemas."
+    },
+    {
+      "id": "S89",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/files.py",
+      "line": 134,
+      "kind": "docstring",
+      "key": "odd_lots",
+      "chars": 76,
+      "text": "Independent one-off cash transactions for clock and representation coverage.",
+      "function": {
+        "body": [
+          133,
+          150
+        ],
+        "returns": [],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_generator/files.py:213"
+        ]
+      }
+    },
+    {
+      "id": "S90",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/files.py",
+      "line": 155,
+      "kind": "docstring",
+      "key": "generate",
+      "chars": 74,
+      "text": "Write one private retailer tree and retain the independent realized trace.",
+      "function": {
+        "body": [
+          153,
+          279
+        ],
+        "returns": [
+          "278: Generated(path, policy, past, current, tuple(traffic), bookings,\n                     suppression, campaigns, trace)"
+        ],
+        "raises": [
+          "ValueError"
+        ],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S91",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/model.py",
+      "line": 14,
+      "kind": "comment",
+      "key": "",
+      "chars": 78,
+      "text": "Income and costs inside this module are in cents until the public API returns."
+    },
+    {
+      "id": "S92",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/model.py",
+      "line": 177,
+      "kind": "comment",
+      "key": "",
+      "chars": 148,
+      "text": "Ambient sitewide sale purchases are independent of treatment and always cancel\nfrom the household contrast, since both worlds use identical windows."
+    },
+    {
+      "id": "S93",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/model.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 69,
+      "text": "Closed-form expected profit under the private household response law."
+    },
+    {
+      "id": "S94",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/model.py",
+      "line": 64,
+      "kind": "docstring",
+      "key": "basket_lines",
+      "chars": 57,
+      "text": "Use amounts divisible by ten so edits retain exact cents.",
+      "function": {
+        "body": [
+          63,
+          66
+        ],
+        "returns": [
+          "66: lead, basket - lead"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_generator/model.py:165",
+          "tests/private/b06/ofpr_generator/model.py:188"
+        ]
+      }
+    },
+    {
+      "id": "S95",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/model.py",
+      "line": 79,
+      "kind": "docstring",
+      "key": "bounded",
+      "chars": 71,
+      "text": "Bound conditional score variation for arbitrary realized open patterns.",
+      "function": {
+        "body": [
+          78,
+          85
+        ],
+        "returns": [
+          "84: {term: (1 if value >= 0 else -1) * (abs(value) * room // norm)\n            for term, value in coefficients.items()}",
+          "83: coefficients"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_generator/model.py:128",
+          "tests/private/b06/ofpr_generator/model.py:128"
+        ]
+      }
+    },
+    {
+      "id": "S96",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/model.py",
+      "line": 138,
+      "kind": "docstring",
+      "key": "outcomes",
+      "chars": 71,
+      "text": "Exact net outcome in the given windows, including all applicable sends.",
+      "function": {
+        "body": [
+          137,
+          193
+        ],
+        "returns": [
+          "193: total",
+          "146: moments[term]"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_generator/model.py:204",
+          "tests/private/b06/ofpr_generator/model.py:204"
+        ]
+      }
+    },
+    {
+      "id": "S97",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/model.py",
+      "line": 197,
+      "kind": "docstring",
+      "key": "household_value",
+      "chars": 66,
+      "text": "Return exact expected incremental home currency for one household.",
+      "function": {
+        "body": [
+          196,
+          206
+        ],
+        "returns": [
+          "204: outcomes(policy, profiles, (*background, *selected), intervals) - outcomes(\n        policy, profiles, tuple(background),",
+          "199: F(0)"
+        ],
+        "raises": [
+          "ValueError"
+        ],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_generator/model.py:216",
+          "tests/private/b06/ofpr_generator/model.py:249"
+        ]
+      }
+    },
+    {
+      "id": "S98",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/model.py",
+      "line": 210,
+      "kind": "docstring",
+      "key": "cell_values",
+      "chars": 71,
+      "text": "Attribute one household contrast to its mailing-region and offer cells.",
+      "function": {
+        "body": [
+          209,
+          224
+        ],
+        "returns": [
+          "224: scores[(1 << n) - 1], dict(cells)"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_generator/model.py:244"
+        ]
+      }
+    },
+    {
+      "id": "S99",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/model.py",
+      "line": 228,
+      "kind": "docstring",
+      "key": "plan_value",
+      "chars": 74,
+      "text": "Score a whole plan without copying household contacts between populations.",
+      "function": {
+        "body": [
+          227,
+          250
+        ],
+        "returns": [
+          "250: (total, dict(cells)) if attribute else total"
+        ],
+        "raises": [
+          "ValueError"
+        ],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S100",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/observed.py",
+      "line": 93,
+      "kind": "comment",
+      "key": "",
+      "chars": 80,
+      "text": "During a positive jump the pre-transition offset yields the later UTC candidate."
+    },
+    {
+      "id": "S101",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/observed.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 77,
+      "text": "Independent reader and accounting interpreter for generated retailer exports."
+    },
+    {
+      "id": "S102",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/observed.py",
+      "line": 41,
+      "kind": "assert_message",
+      "key": "",
+      "chars": 4,
+      "text": "path"
+    },
+    {
+      "id": "S103",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/observed.py",
+      "line": 431,
+      "kind": "docstring",
+      "key": "plan",
+      "chars": 72,
+      "text": "Evaluate the exported job independently using grouped exact comparisons.",
+      "function": {
+        "body": [
+          430,
+          488
+        ],
+        "returns": [
+          "488: tuple(sorted(reasons)), cost, dict(channels), dict(region)"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S104",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/observed.py",
+      "line": 39,
+      "kind": "assert_message",
+      "key": "",
+      "chars": 4,
+      "text": "path"
+    },
+    {
+      "id": "S105",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/observed.py",
+      "line": 51,
+      "kind": "assert_message",
+      "key": "",
+      "chars": 38,
+      "text": "(key, \"conflicting canonical repeats\")"
+    },
+    {
+      "id": "S106",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/observed.py",
+      "line": 65,
+      "kind": "assert_message",
+      "key": "",
+      "chars": 12,
+      "text": "\"merge loop\""
+    },
+    {
+      "id": "S107",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/observed.py",
+      "line": 175,
+      "kind": "assert_message",
+      "key": "",
+      "chars": 3,
+      "text": "key"
+    },
+    {
+      "id": "S108",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/rules.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 72,
+      "text": "Exact prospective plan feasibility for the private certifier and grader."
+    },
+    {
+      "id": "S109",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/rules.py",
+      "line": 27,
+      "kind": "docstring",
+      "key": "feasibility",
+      "chars": 59,
+      "text": "Return exact budget and usage with all violated rule names.",
+      "function": {
+        "body": [
+          26,
+          83
+        ],
+        "returns": [
+          "83: tuple(sorted(problems)), cost, dict(channels), dict(regions)"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S110",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/simulator.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 74,
+      "text": "Direct event simulation without the expectation oracle or its moment code."
+    },
+    {
+      "id": "S111",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/simulator.py",
+      "line": 34,
+      "kind": "docstring",
+      "key": "arrival",
+      "chars": 61,
+      "text": "Resolve a postal wall time by explicit candidate round trips.",
+      "function": {
+        "body": [
+          33,
+          48
+        ],
+        "returns": [
+          "48: (target + offset_after - offset_before).replace(tzinfo=zone).astimezone(send.instant.tzinfo)",
+          "36: send.instant",
+          "45: aware.fromtimestamp(stamp, send.instant.tzinfo)"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_generator/simulator.py:220",
+          "tests/private/b06/ofpr_generator/simulator.py:62"
+        ]
+      }
+    },
+    {
+      "id": "S112",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/simulator.py",
+      "line": 82,
+      "kind": "docstring",
+      "key": "score_shift",
+      "chars": 67,
+      "text": "Build conditional score sums directly on sampled activation arrays.",
+      "function": {
+        "body": [
+          81,
+          91
+        ],
+        "returns": [
+          "91: outcome"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_generator/simulator.py:141",
+          "tests/private/b06/ofpr_generator/simulator.py:142"
+        ]
+      }
+    },
+    {
+      "id": "S113",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/simulator.py",
+      "line": 208,
+      "kind": "docstring",
+      "key": "paired_draws",
+      "chars": 73,
+      "text": "Return paired direct profit differences over shared random opportunities.",
+      "function": {
+        "body": [
+          207,
+          246
+        ],
+        "returns": [
+          "246: result",
+          "210: np.zeros(replicates)"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S114",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_generator/timing.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 57,
+      "text": "Contract time projection and half-open window operations."
+    },
+    {
+      "id": "S115",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/__init__.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 67,
+      "text": "Reference estimator and planner using observed randomized outcomes.",
+      "duplicate_of": "S25"
+    },
+    {
+      "id": "S116",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/bundles.py",
+      "line": 65,
+      "kind": "comment",
+      "key": "",
+      "chars": 64,
+      "text": "A duplicate nominated recipient needs a different causal design.",
+      "duplicate_of": "S26"
+    },
+    {
+      "id": "S117",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/bundles.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 59,
+      "text": "Observed joint treatments in aligned household experiments.",
+      "duplicate_of": "S27"
+    },
+    {
+      "id": "S118",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/bundles.py",
+      "line": 25,
+      "kind": "docstring",
+      "key": "Bundles",
+      "chars": 73,
+      "text": "Fit each observed assignment bundle against its matched holdout ensemble.",
+      "function": {
+        "body": [
+          24,
+          160
+        ],
+        "returns": [
+          "91: tuple(sorted(records, key=lambda who: profile_key(records[who])))",
+          "106: tuple(profile_key(records[who]) for who in roles), tuple(seasons), tuple(relative_contacts)",
+          "160: result",
+          "90: None"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": []
+      },
+      "duplicate_of": "S28"
+    },
+    {
+      "id": "S119",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/cli.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 71,
+      "text": "Run the statistical reference through the task's native file interface."
+    },
+    {
+      "id": "S120",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/estimation.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 71,
+      "text": "Propensity-weighted household estimates and refitted uncertainty draws."
+    },
+    {
+      "id": "S121",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/estimation.py",
+      "line": 63,
+      "kind": "docstring",
+      "key": "attribute",
+      "chars": 70,
+      "text": "Apply the same subset attribution to fitted points and refitted draws.",
+      "function": {
+        "body": [
+          62,
+          79
+        ],
+        "returns": [
+          "79: keys",
+          "66: {}"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_reference/estimation.py:87"
+        ]
+      }
+    },
+    {
+      "id": "S122",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/ledger.py",
+      "line": 146,
+      "kind": "comment",
+      "key": "",
+      "chars": 80,
+      "text": "During a positive jump the pre-transition offset yields the later UTC candidate."
+    },
+    {
+      "id": "S123",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/ledger.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 74,
+      "text": "Read observed histories and reconstruct contractual, unrounded cash flows."
+    },
+    {
+      "id": "S124",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/native.py",
+      "line": 162,
+      "kind": "comment",
+      "key": "",
+      "chars": 134,
+      "text": "Keep weighted tail support while using a narrower neighborhood in\nregion, calendar, purchasing history, household and contact context."
+    },
+    {
+      "id": "S125",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/native.py",
+      "line": 272,
+      "kind": "comment",
+      "key": "",
+      "chars": 138,
+      "text": "Average response across insertion orders to use estimated additional\ncontacts once per household without treating repeated members as IID."
+    },
+    {
+      "id": "S126",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/native.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 55,
+      "text": "Fit and apply the reference to native retailer folders."
+    },
+    {
+      "id": "S127",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/native.py",
+      "line": 70,
+      "kind": "docstring",
+      "key": "Histories",
+      "chars": 71,
+      "text": "Build comparable exposure features for historical and planned contacts.",
+      "function": {
+        "body": [
+          69,
+          103
+        ],
+        "returns": [
+          "103: key,previous"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_reference/native.py:210"
+        ]
+      }
+    },
+    {
+      "id": "S128",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/native.py",
+      "line": 325,
+      "kind": "docstring",
+      "key": "predict",
+      "chars": 69,
+      "text": "Reference forecast on a fixed feasible plan for the width comparator.",
+      "function": {
+        "body": [
+          324,
+          337
+        ],
+        "returns": [
+          "337: chosen,forecast(tables,fits,tuple(len(t)-1 for t in tables),self.interval_multiplier)"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_reference/native.py:322"
+        ]
+      }
+    },
+    {
+      "id": "S129",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/planning.py",
+      "line": 63,
+      "kind": "comment",
+      "key": "",
+      "chars": 131,
+      "text": "Capacity counts are integer. A replacement is accepted only when it\ndecreases the total weighted violation, which prevents cycling.",
+      "duplicate_of": "S42"
+    },
+    {
+      "id": "S130",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/planning.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 66,
+      "text": "Optimize integer household options and retain only feasible plans.",
+      "duplicate_of": "S43"
+    },
+    {
+      "id": "S131",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/planning.py",
+      "line": 47,
+      "kind": "docstring",
+      "key": "relaxed",
+      "chars": 71,
+      "text": "Price shared caps, repair violated rows, then improve feasible choices.",
+      "function": {
+        "body": [
+          46,
+          106
+        ],
+        "returns": [
+          "106: tuple(int(x) for x in winner-starts), best_score",
+          "90: selected",
+          "80: starts.copy()",
+          "75: starts.copy()"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_reference/planning.py:114"
+        ]
+      },
+      "duplicate_of": "S44"
+    },
+    {
+      "id": "S132",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/scale.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 70,
+      "text": "Stream repeated observed household profiles through counted decisions.",
+      "duplicate_of": "S45"
+    },
+    {
+      "id": "S133",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/scale.py",
+      "line": 26,
+      "kind": "docstring",
+      "key": "read_cohorts",
+      "chars": 72,
+      "text": "Compress a strictly ordered population whose prior records are disjoint.",
+      "function": {
+        "body": [
+          25,
+          72
+        ],
+        "returns": [
+          "72: ledger,groups",
+          "29: None",
+          "37: None",
+          "65: None"
+        ],
+        "raises": [
+          "ValueError"
+        ],
+        "catches": [],
+        "callers": []
+      },
+      "duplicate_of": "S46"
+    },
+    {
+      "id": "S134",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/scale.py",
+      "line": 76,
+      "kind": "docstring",
+      "key": "efficient_options",
+      "chars": 72,
+      "text": "Remove choices dominated in cost within identical side-constraint usage.",
+      "function": {
+        "body": [
+          75,
+          87
+        ],
+        "returns": [
+          "87: keep"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_reference/scale.py:138"
+        ]
+      },
+      "duplicate_of": "S47"
+    },
+    {
+      "id": "S135",
+      "shard": "tests",
+      "file": "tests/private/b06/ofpr_reference/scale.py",
+      "line": 91,
+      "kind": "docstring",
+      "key": "priced_start",
+      "chars": 62,
+      "text": "Try feasible incumbents along the two channel capacity prices.",
+      "function": {
+        "body": [
+          90,
+          109
+        ],
+        "returns": [
+          "109: tuple(int(part[winner]) for part in parts),float(values[winner])",
+          "107: (0,)*len(tables),0.0"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/ofpr_reference/scale.py:141"
+        ]
+      },
+      "duplicate_of": "S48"
+    },
+    {
+      "id": "S136",
+      "shard": "tests",
+      "file": "tests/private/b06/review/audit_production.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 71,
+      "text": "Check B06 pack evidence independently of the installed launcher output."
+    },
+    {
+      "id": "S137",
+      "shard": "tests",
+      "file": "tests/private/b06/review/calibrate.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 72,
+      "text": "Reproduce the interval multiplier frozen before the final qualification."
+    },
+    {
+      "id": "S138",
+      "shard": "tests",
+      "file": "tests/private/b06/review/native_world.py",
+      "line": 36,
+      "kind": "comment",
+      "key": "",
+      "chars": 138,
+      "text": "Constant dated rates across the matched experimental and launch weeks\nallow direct local-price transfer. They remain distinct by retailer."
+    },
+    {
+      "id": "S139",
+      "shard": "tests",
+      "file": "tests/private/b06/review/native_world.py",
+      "line": 40,
+      "kind": "comment",
+      "key": "",
+      "chars": 58,
+      "text": "Rate ratios for the foreign store are exactly terminating."
+    },
+    {
+      "id": "S140",
+      "shard": "tests",
+      "file": "tests/private/b06/review/native_world.py",
+      "line": 194,
+      "kind": "comment",
+      "key": "",
+      "chars": 133,
+      "text": "The rarest observed joint arm needs a larger historical cohort.\nCohort size is determined by the number of assignments, before draws."
+    },
+    {
+      "id": "S141",
+      "shard": "tests",
+      "file": "tests/private/b06/review/native_world.py",
+      "line": 258,
+      "kind": "comment",
+      "key": "",
+      "chars": 112,
+      "text": "A positive opening-period purchase can coexist with a\nlong-window loss because the later order adjusts in value."
+    },
+    {
+      "id": "S142",
+      "shard": "tests",
+      "file": "tests/private/b06/review/native_world.py",
+      "line": 283,
+      "kind": "comment",
+      "key": "",
+      "chars": 63,
+      "text": "Rewrite the three settled sales rows to the earlier identifier."
+    },
+    {
+      "id": "S143",
+      "shard": "tests",
+      "file": "tests/private/b06/review/native_world.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 81,
+      "text": "Generate native randomized household ledgers and an independent exact profit law."
+    },
+    {
+      "id": "S144",
+      "shard": "tests",
+      "file": "tests/private/b06/review/pack_checks.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 80,
+      "text": "Independently inspect scored retailer exports for consequential pack mechanisms."
+    },
+    {
+      "id": "S145",
+      "shard": "tests",
+      "file": "tests/private/b06/review/pack_k.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 74,
+      "text": "Finite search for structural Pack K witnesses before roster qualification."
+    },
+    {
+      "id": "S146",
+      "shard": "tests",
+      "file": "tests/private/b06/review/private_names.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 70,
+      "text": "Opaque production IDs. This module remains with the private generator."
+    },
+    {
+      "id": "S147",
+      "shard": "tests",
+      "file": "tests/private/b06/review/production.py",
+      "line": 138,
+      "kind": "comment",
+      "key": "",
+      "chars": 95,
+      "text": "The assignment to cohort is determined from the emitted profile, independently of planned rows."
+    },
+    {
+      "id": "S148",
+      "shard": "tests",
+      "file": "tests/private/b06/review/production.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 78,
+      "text": "Materialize the finite production roster and evaluate its installed reference."
+    },
+    {
+      "id": "S149",
+      "shard": "tests",
+      "file": "tests/private/b06/review/production.py",
+      "line": 104,
+      "kind": "docstring",
+      "key": "counted_reference",
+      "chars": 79,
+      "text": "Read all historical evidence with one expected launch representative per group.",
+      "function": {
+        "body": [
+          103,
+          121
+        ],
+        "returns": [
+          "121: Counted(root,data,groups)"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": [
+          "tests/private/b06/review/production.py:137"
+        ]
+      }
+    },
+    {
+      "id": "S150",
+      "shard": "tests",
+      "file": "tests/private/b06/review/qualify_native.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 73,
+      "text": "Calibrate and qualify the ordinary CSV launcher on disjoint native cases."
+    },
+    {
+      "id": "S151",
+      "shard": "tests",
+      "file": "tests/private/b06/review/scale_world.py",
+      "line": 21,
+      "kind": "comment",
+      "key": "",
+      "chars": 66,
+      "text": "Prices of the two scarce send resources in the profit upper bound."
+    },
+    {
+      "id": "S152",
+      "shard": "tests",
+      "file": "tests/private/b06/review/scale_world.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 77,
+      "text": "Bounded high-dimensional experiments and exact aggregate profit certificates."
+    },
+    {
+      "id": "S153",
+      "shard": "tests",
+      "file": "tests/private/generator_patch/scale_world.py",
+      "line": 21,
+      "kind": "comment",
+      "key": "",
+      "chars": 66,
+      "text": "Prices of the two scarce send resources in the profit upper bound."
+    },
+    {
+      "id": "S154",
+      "shard": "tests",
+      "file": "tests/private/generator_patch/scale_world.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 77,
+      "text": "Bounded high-dimensional experiments and exact aggregate profit certificates."
+    },
+    {
+      "id": "S155",
+      "shard": "tests",
+      "file": "tests/private/reference_patch/cli.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 71,
+      "text": "Run the statistical reference through the task's native file interface.",
+      "duplicate_of": "S29"
+    },
+    {
+      "id": "S156",
+      "shard": "tests",
+      "file": "tests/private/reference_patch/ledger.py",
+      "line": 146,
+      "kind": "comment",
+      "key": "",
+      "chars": 80,
+      "text": "During a positive jump the pre-transition offset yields the later UTC candidate.",
+      "duplicate_of": "S34"
+    },
+    {
+      "id": "S157",
+      "shard": "tests",
+      "file": "tests/private/reference_patch/ledger.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 74,
+      "text": "Read observed histories and reconstruct contractual, unrounded cash flows.",
+      "duplicate_of": "S35"
+    },
+    {
+      "id": "S158",
+      "shard": "tests",
+      "file": "tests/private/reference_patch/validation.py",
+      "line": 296,
+      "kind": "comment",
+      "key": "",
+      "chars": 137,
+      "text": "Merge terminals are needed for streaming canonical identities. Scan the\nentire layout even when a dependent check cannot yet be resolved.",
+      "duplicate_of": "S49"
+    },
+    {
+      "id": "S159",
+      "shard": "tests",
+      "file": "tests/private/reference_patch/validation.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 74,
+      "text": "Deterministic syntax, scalar, key and relationship checks before planning.",
+      "duplicate_of": "S50"
+    },
+    {
+      "id": "S160",
+      "shard": "tests",
+      "file": "tests/private/reference_patch/validation.py",
+      "line": 269,
+      "kind": "docstring",
+      "key": "stage",
+      "chars": 76,
+      "text": "Return all detected classes; unresolved prerequisites skip dependent checks.",
+      "function": {
+        "body": [
+          268,
+          416
+        ],
+        "returns": [
+          "416: errors",
+          "396: errors",
+          "279: {\"E_LAYOUT\"}"
+        ],
+        "raises": [
+          "LayoutError"
+        ],
+        "catches": [
+          "AttributeError",
+          "Error",
+          "JSONDecodeError",
+          "KeyConflict",
+          "KeyError",
+          "LayoutError",
+          "OSError",
+          "ParseError",
+          "TypeError",
+          "UnicodeError",
+          "ValueError",
+          "ZoneInfoNotFoundError"
+        ],
+        "callers": []
+      },
+      "duplicate_of": "S51"
+    },
+    {
+      "id": "S161",
+      "shard": "tests",
+      "file": "tests/private/review/knockouts.py",
+      "line": 40,
+      "kind": "comment",
+      "key": "",
+      "chars": 65,
+      "text": "The same baseline is subtracted during stratum centering and fit."
+    },
+    {
+      "id": "S162",
+      "shard": "tests",
+      "file": "tests/private/review/knockouts.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 69,
+      "text": "One-stage native reference ablations, scored as ordinary submissions."
+    },
+    {
+      "id": "S163",
+      "shard": "tests",
+      "file": "tests/private/review/matrix.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 67,
+      "text": "Build gate proof with one protected scoring path for every planner."
+    },
+    {
+      "id": "S164",
+      "shard": "tests",
+      "file": "tests/private/review/output_checks.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 53,
+      "text": "Adversarial-format checks for the independent scorer."
+    },
+    {
+      "id": "S165",
+      "shard": "tests",
+      "file": "tests/private/review/output_checks.py",
+      "line": 32,
+      "kind": "assert_message",
+      "key": "",
+      "chars": 4,
+      "text": "good"
+    },
+    {
+      "id": "S166",
+      "shard": "tests",
+      "file": "tests/private/review/rejection_cases.py",
+      "line": 401,
+      "kind": "comment",
+      "key": "",
+      "chars": 81,
+      "text": "Force a reserve-name directory and verify that other managed entries are removed."
+    },
+    {
+      "id": "S167",
+      "shard": "tests",
+      "file": "tests/private/review/rejection_cases.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 72,
+      "text": "Independent contract witnesses for diagnostics, precedence, and cleanup."
+    },
+    {
+      "id": "S168",
+      "shard": "tests",
+      "file": "tests/private/review/requalify_v.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 71,
+      "text": "Splice a freshly scored Pack V into the byte-verified unchanged matrix."
+    },
+    {
+      "id": "S169",
+      "shard": "tests",
+      "file": "tests/private/review/requalify_v.py",
+      "line": 68,
+      "kind": "assert_message",
+      "key": "",
+      "chars": 15,
+      "text": "result[\"gates\"]"
+    },
+    {
+      "id": "S170",
+      "shard": "tests",
+      "file": "tests/private/review/requalify_v.py",
+      "line": 45,
+      "kind": "assert_message",
+      "key": "",
+      "chars": 11,
+      "text": "(case,file)"
+    },
+    {
+      "id": "S171",
+      "shard": "tests",
+      "file": "tests/private/review/runtime_checks.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 86,
+      "text": "Exercise read boundaries, offline launch, timeout, tree memory and reward replacement."
+    },
+    {
+      "id": "S172",
+      "shard": "tests",
+      "file": "tests/private/review/runtime_checks.py",
+      "line": 56,
+      "kind": "assert_message",
+      "key": "",
+      "chars": 8,
+      "text": "isolated"
+    },
+    {
+      "id": "S173",
+      "shard": "tests",
+      "file": "tests/private/review/runtime_checks.py",
+      "line": 61,
+      "kind": "assert_message",
+      "key": "",
+      "chars": 7,
+      "text": "timeout"
+    },
+    {
+      "id": "S174",
+      "shard": "tests",
+      "file": "tests/private/review/runtime_checks.py",
+      "line": 71,
+      "kind": "assert_message",
+      "key": "",
+      "chars": 6,
+      "text": "memory"
+    },
+    {
+      "id": "S175",
+      "shard": "tests",
+      "file": "tests/private/review/wrong.py",
+      "line": 180,
+      "kind": "comment",
+      "key": "",
+      "chars": 80,
+      "text": "A plan containing mutually illegal sends still has correctly formatted metadata."
+    },
+    {
+      "id": "S176",
+      "shard": "tests",
+      "file": "tests/private/review/wrong.py",
+      "line": 222,
+      "kind": "comment",
+      "key": "",
+      "chars": 90,
+      "text": "The verifier projection uses canonical field order; the emitted table can permute columns."
+    },
+    {
+      "id": "S177",
+      "shard": "tests",
+      "file": "tests/private/review/wrong.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 64,
+      "text": "One-assumption challenger portfolios for the frozen experiments."
+    },
+    {
+      "id": "S178",
+      "shard": "tests",
+      "file": "tests/private/review/wrong.py",
+      "line": 203,
+      "kind": "docstring",
+      "key": "scale_opposite",
+      "chars": 76,
+      "text": "Redemption ranking gives each matched two-profile cohort to the loyal buyer.",
+      "function": {
+        "body": [
+          202,
+          234
+        ],
+        "returns": [],
+        "raises": [],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S179",
+      "shard": "tests",
+      "file": "tests/private/verifier/grade.py",
+      "line": 132,
+      "kind": "comment",
+      "key": "",
+      "chars": 525,
+      "text": "instruction.md: \"Repeated invocations on the same inputs must\nproduce identical output bytes.\" rejection_cases.py's\nvalid-invalid-valid fixture only exercises this on a small\nsynthetic world, never the real scored roster, so it would\nmiss nondeterminism in the NumPy/multiprocessing-heavy\nscale.py path on a large retailer. Re-run the same valid\ninvocation once more against the already-validated inputs\n(read-only; unchanged by the first run) and diff the managed\noutput files, byte for byte, against the first run's hashes."
+    },
+    {
+      "id": "S180",
+      "shard": "tests",
+      "file": "tests/private/verifier/grade.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 84,
+      "text": "Protected entry point. Candidate receives documented inputs; verifier retains truth."
+    },
+    {
+      "id": "S181",
+      "shard": "tests",
+      "file": "tests/private/verifier/isolate.py",
+      "line": 99,
+      "kind": "comment",
+      "key": "",
+      "chars": 81,
+      "text": "Bind the parent under /work so E_ROOT cases can start with an absent result root."
+    },
+    {
+      "id": "S182",
+      "shard": "tests",
+      "file": "tests/private/verifier/isolate.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 82,
+      "text": "Run the candidate with a read-only runtime and input, and a separate result mount."
+    },
+    {
+      "id": "S183",
+      "shard": "tests",
+      "file": "tests/private/verifier/scoring.py",
+      "line": 93,
+      "kind": "comment",
+      "key": "",
+      "chars": 50,
+      "text": "Distinguish quoted decimals from raw JSON numbers."
+    },
+    {
+      "id": "S184",
+      "shard": "tests",
+      "file": "tests/private/verifier/scoring.py",
+      "line": 1,
+      "kind": "docstring",
+      "key": "<module>",
+      "chars": 56,
+      "text": "Independent plan validation and exact protected scoring."
+    },
+    {
+      "id": "S185",
+      "shard": "tests",
+      "file": "tests/private/verifier/scoring.py",
+      "line": 243,
+      "kind": "docstring",
+      "key": "attributable_packs",
+      "chars": 78,
+      "text": "For interval-only failures replace just the tested pack in the complete suite.",
+      "function": {
+        "body": [
+          242,
+          249
+        ],
+        "returns": [
+          "249: sorted(injured)"
+        ],
+        "raises": [],
+        "catches": [],
+        "callers": []
+      }
+    },
+    {
+      "id": "S186",
+      "shard": "tests",
+      "file": "tests/public-docs/file_format.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 16558,
+      "text": "# OFPR-1 Input Format and Validation\n\n## IN-01 Files and scalar types\n\nThe input root contains one or more retailer directories. Each retailer contains retailer.json, customers.csv, newlist.csv, offers.csv, limits.json, calendar.csv, merges.csv, suppress.csv, scheduled.csv, contacts.csv and campaigns/. The campaigns directory contains one or more campaign directories. Each campaign contains design.json, assign.csv, sends.csv, opens.csv, redemptions.csv, orders.csv and returns.csv. IDs of retailers and campaigns are their directory names. All these entries are required, including CSV files with no records. No other entries are part of this input format. Input directories and files are real directories and regular files. Symbolic links within the input root are invalid.\n\nText is UTF-8 and may begin with one UTF-8 BOM. CSV uses comma-separated fields, double quotes and doubled quotes inside quoted fields. Reject unclosed quotes, quotes in an unquoted field, embedded line breaks, repeated headers, blank records, unknown or missing columns, and rows with the wrong field count. Headers may be in any order. LF and CRLF record endings are accepted, and the final line ending is optional. JSON files have one object, exact key names as specified, no duplicate member names, and no nonfinite numbers or trailing content. JSON stored inside a CSV field follows the same JSON syntax rules, including rejection of duplicate member names and extra content.\n\nAn ID is a case-sensitive ASCII word of 1 to 64 characters. It begins with an ASCII digit or letter and may also contain period, underscore and hyphen thereafter. The token none is reserved for plan output. All ID comparisons use ascending ASCII byte order. Values are not trimmed. A currency code is three uppercase ASCII letters. Dates and local and UTC instants follow TM-01. An integer contains base-ten digits with an optional minus sign where negative values are allowed. A CSV Boolean is 0 or 1. JSON Booleans are true or false only where required. A decimal is a finite base-ten number with digits before the optional decimal point and at least one after it. A minus sign is permitted only if the field accepts negative values. Grouped thousands are accepted only in the quoted amount field of orders.csv from a store marked grouped_amounts. The first group has one to three digits, and every subsequent group has three. No ordinary CSV numeric field uses exponents. JSON numeric fields use finite JSON number syntax and their exact decimal values. Empty CSV fields represent missing data and are allowed only where declared. An ID list is a pipe-separated list of distinct IDs. An empty list field denotes an empty set. A fraction is a JSON pair of integers [p,q] with 0 <= p <= q and q > 0. Monetary inputs in currency units and shares use these exact parsed values.\n\n## IN-02 Retailer policy files\n\nretailer.json has the following exact keys.\n\n| Key | Value |\n|---|---|\n| format_version | Integer equal to contract_version in grading_config.json. |\n| home_currency | Currency code. |\n| category_ids | Nonempty array of distinct category IDs. |\n| observed_through_utc | Last fully observed UTC instant for campaign outcome ledgers. It precedes launch. |\n| regions | Nonempty object keyed by mailing or billing region ID. Each value has timezone (an installed IANA zone ID), currency (currency code), postal_days (integer from 3 through 5), and send_cost (object with email, push and post mapped to nonnegative decimal amounts in that region's currency). |\n| stores | Nonempty object keyed by store ID. Each value has region_id, timezone, date_format (iso or day_first), grouped_amounts (JSON Boolean), shipping_threshold and shipping_charge (nonnegative decimal amounts in the currency of its region). |\n\nlimits.json has the following exact keys.\n\n| Key | Value |\n|---|---|\n| budget_cents | Nonnegative integer in home cents. |\n| postal_capacity | Nonnegative integer in pieces. |\n| push_daily_capacity | Nonnegative integer in "
+    },
+    {
+      "id": "S187",
+      "shard": "tests",
+      "file": "tests/public-docs/grading.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 3926,
+      "text": "# OFPR-1 Grading\n\n## GR-01 Authority and execution\n\nThese seven documents and grading_config.json define the execution, inputs, outputs and scoring. The command, public limits and numeric acceptance constants in the configuration apply wherever referenced in the contract. The legacy code is non-authoritative. Grading runs the submitted command offline using Python with its standard library and NumPy. The agent session time and verifier time are separate from the single graded valid invocation time. The CPU limit caps concurrent execution capacity. The memory limit is in bytes and covers the candidate process tree. Input files are read-only. The same public contract applies to visible and unseen retailers.\n\nFor automated grading, `/app/offerplan` and `/app/offerplan/bin` must be real directories. The launcher at `/app/offerplan/bin/offerplan` must be a regular executable file. None of these three paths may be a symbolic link.\n\nThe full valid invocation receives all hidden retailers at once. The grader also checks rejection and recovery on short separate invocations with the same command and resource ceilings. Success requires every layout, feasibility, profit, interval, runtime and rejection gate specified here. Agent workspace Internet availability is distinct from offline grading.\n\n## GR-02 Valid plans and the profit threshold\n\nFor each retailer check the published outputs against the input roster and plan rules before evaluating profit. Check planned cost, channel usage and share fractions against exact independent counts. The grader computes the true expected incremental home-currency value V under PR-03 for the submitted plan. For that retailer the benchmark L is the value of a certified feasible plan. A valid certificate has L > 0 and proves an upper bound U on the true optimum with (U - L) / L no greater than benchmark_gap_ceiling. Each submitted plan must satisfy V >= plan_floor times L. The comparison includes equality and uses unrounded values. A violation on any retailer fails the plan gate.\n\n## GR-03 Forecast coverage and width\n\nTake one total interval per hidden retailer, plus each cell interval corresponding to a used cell in the submitted plan. Include every such interval once with equal weight. There are no unused-cell observations. An all-none plan still contributes its total interval. Assess the exact expected value of the same total or cell under PR-03. A hit is a true value greater than or equal to the lower endpoint and less than or equal to the upper endpoint, using the reported endpoints without re-rounding truth. Divide the number of hits by the number of assessed intervals. Require the result to be at least coverage_floor and at most coverage_ceiling.\n\nWidth is upper minus lower in home cents. For each assessed interval the private reference forecast uses the same observed retailer, the same submitted plan, the same total or used cell, and the same endpoint precision. Compare the candidate and reference sums of widths over the identical interval set. Require the candidate sum to be no greater than width_multiplier_ceiling times the reference sum. This is equivalent to comparing mean widths. A zero reference sum permits only a zero candidate sum. Make both comparisons with exact cross-products. Forecast point estimates and interval endpoints must obey OU-03 as published. Coverage and width gates apply to the pooled set. Per-retailer hit and width values can be reported as diagnostics.\n\n## GR-04 Required behavior and manual delivery\n\nThe graded files must be present at the designated paths within the graded run. Invalid invocations are judged by the specified status, diagnostic and reserved output behavior. Repeated identical valid invocations must produce identical output bytes. Manual delivery outside grading does not change these requirements. Automated grading uses the designated paths and does not retrieve attachments or links."
+    },
+    {
+      "id": "S188",
+      "shard": "tests",
+      "file": "tests/public-docs/output_format.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 5178,
+      "text": "# OFPR-1 Output Format and Publication\n\n## OU-01 Invocation and roots\n\nThe designated invocation uses executable, inputs and results in grading_config.json in that order. The executable takes exactly two absolute directory path arguments after its name. Both root paths start with a single slash. Except for the root slash itself, their components are nonempty and contain neither a component equal to . or .. nor a trailing slash. No existing component can be a symlink. Neither root can contain the other, and they cannot be the same. The input root must exist and be readable. An existing result root must be a real writable directory. An absent result root must have an existing real writable immediate parent. Reject invalid or overlapping roots with E_ROOT before making changes. Inputs must remain byte-identical. Each retailer's result directory is the immediate child of the result root named by that input retailer's directory ID.\n\n## OU-02 Plan and published constraint values\n\nWrite UTF-8 without BOM, use LF, and terminate each output with LF. Plan and cell CSVs have one header with the exact columns in the listed order. CSV row order uses the ID ordering in IN-01. CSV fields have no surrounding whitespace. IDs are published exactly as given in the required source.\n\n| File | Fields and rows |\n|---|---|\n| plan.csv | customer_id,offer_id,channel. Exactly one row per new-list customer, sorted by original customer_id. An unselected row has none in both action fields. For a send use the catalog offer ID and the channel token. |\n| cells.csv | region_id,offer_id,expected_profit,lower_90,upper_90. One row per used mailing-region and offer pair, sorted by region_id then offer_id. A used cell has at least one send. With no sends write the header only. |\n| forecast.json | One JSON object with exactly expected_profit, lower_90, upper_90, planned_cost, channel_capacity_used and region_share. channel_capacity_used maps email, push and post to their integer planned send counts. region_share maps every defined region ID to an object with integer numerator and denominator. |\n\nFor region_share use the mailing-region send count as numerator and the total plan send count as denominator, without reduction. When there are no sends use numerator 0 and denominator 1 for every region. Planned cost is the exact cents value from PL-03. JSON key order and insignificant JSON whitespace are immaterial to validation. Each submission must produce byte-identical output on repeated identical invocations.\n\n## OU-03 Forecast precision and reconciliation\n\nSerialize monetary fields as base-ten numbers with a decimal point and exactly two digits after it, without thousands separators, explicit plus sign, exponent forms or negative zero. The integer part is either 0 or begins with a nonzero digit after any minus sign. CSV monetary values are unquoted tokens. JSON monetary values are numeric tokens, including the two fractional digits. Interval endpoints are inclusive. Each reported expected_profit must lie between its lower_90 and upper_90. All total and cell endpoints are on the home-currency scale.\n\nUse half-even cent rounding for each cell point and each endpoint. Publish the total expected_profit as the exact sum of the published cell point estimates in cents. Endpoints of different cells are not additive. An all-none plan has zero planned cost, zero send counts, no cells, and all three total forecast values equal to zero.\n\n## OU-04 Publication, failures and recovery\n\nA successful run exits zero and publishes the complete set of three files per current input retailer. Replace designated file names safely within their retailer directories. A pre-existing symlink at a designated file name is replaced as a link entry without following it. Preserve unrelated names, including files in results for retailer IDs outside the current input roster. Do not require a fourth file or leave a partially staged result in the result root.\n\nThe managed cleanup roster comprises all syn"
+    },
+    {
+      "id": "S189",
+      "shard": "tests",
+      "file": "tests/public-docs/plan_rules.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 3184,
+      "text": "# OFPR-1 Plan Rules\n\n## PL-01 Plan actions and identity\n\nA plan has one decision for every original newlist.csv customer_id. Send that customer one catalog offer through one channel, or send nothing. The channel set is email, push and post. Resolve every customer identity through the entire merge chain before checking feasibility. Historical records that resolve to that identity belong to the same customer. Use current mailing region, household, flags, profile and opt-ins from the launch-date snapshot for plan decisions. Use the original new-list identifier for publication.\n\n## PL-02 Eligibility and suppression\n\nThe customer must be opted in to the selected channel, have known tenure at least the offer's min_tenure_days, and have no positive category share in any of the offer's excluded_categories. An unknown category-share map cannot establish eligibility if the offer has an excluded category. A marketing redemption of the same offer type in the exclusion interval in TM-04 makes the offer ineligible. Both legitimate and leaked marketing redemptions count for this historical eligibility test, regardless of trial assignment. Staff redemptions do not count. Any suppress.csv record for the canonical customer dated on or before the UTC launch date suppresses all sends. The abuse flag removes a household member from historical experiment outcomes as specified in EX-03. It is distinct from suppression.\n\n## PL-03 Budget, capacity and bookings\n\nUse integer cents. For a send, add reserve_cents from offers.csv to the mailing region's channel cost converted to home currency at dispatch and rounded once to home cents under PR-04. Post uses one unit of postal capacity per planned postal send, with at most one planned postal send per canonical household. Push uses one unit of total push capacity per planned push send. Total push capacity is push_daily_capacity times push_days. Email has no channel count ceiling beyond the other constraints. Count every distinct booked contact_id in scheduled.csv for that canonical customer within the contact period. A selected customer must be able to add one send without exceeding contact_cap. An existing booking count above the cap bars a new send to that customer. Scheduled sends are not counted toward the new plan's budget, capacities, shares or offer exclusions. They remain part of the campaign background for profit.\n\n## PL-04 Quotas, protection and exclusions\n\nFor each mailing region let n be its count of planned sends and N the total across the plan. For a published regional minimum p/q require q times n to be at least p times N. Let D be the total planned coupon and points-boost sends, and A the subset of those sends to customers with at_risk equal to 1. For the published vulnerability maximum p/q require q times A to be at most p times D. A zero denominator satisfies the respective inequality with zero numerator. Within one household, two sends cannot select a pair of conflicting offer IDs. Exclusion is symmetric even if only one catalog record lists the other. A catalog offer cannot list itself. The cost ceiling is inclusive. The empty plan is feasible and can leave all budget and capacity unused."
+    },
+    {
+      "id": "S190",
+      "shard": "tests",
+      "file": "tests/public-docs/profit_rules.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 5960,
+      "text": "# OFPR-1 Profit Rules\n\n## PR-01 Orders and margin\n\nOrder identity is (store_id, order_id) within a retailer. A line is identified within that order by line_id. Collapse repeated records of the same line revision across batches and campaign exports when their values agree after parsing and merge resolution. batch_id does not change order event identity. Keep a single event per line and revision. Each line begins with sale revision 0. Revisions increase by one in order of strictly increasing changed_at_utc. A later edit reverses the preceding line amounts and replaces them with the new amount. A void reverses the preceding line and closes its revision history. Line category, canonical customer and order instant are invariant while the line is present. All lines of an order have the same canonical customer and order instant. The original sale changed_at_utc equals that instant.\n\nUse every recorded edit and void through observed_through_utc, including those recorded after the return lag, to obtain final line status. The return lag applies only to returns. Base margin is final live line amount multiplied by the last margin rate effective on the store's local order date. Include orders whose original purchase instant is in the assigned window. Deduct the entire margin of a returned live line when that return falls within the allowed lag in TM-04. A return of a line subsequently voided creates no additional margin reversal. A recorded return can occur after the experiment observation window. Do not add revenue for void revisions or count it again in another batch.\n\n## PR-02 Redemptions and sends\n\nA marketing redemption identifies an offer, a code and an order, and has its own event identity. Count each included redemption event once, at its order's purchase instant for window inclusion and its order month for FX. A named marketing or leaked redemption is included in historical outcomes only if the redeemer belongs to its origin campaign's included roster under EX-03. An unnamed marketing redemption is an independent observed charge in its customer's outcome. Staff redemptions never enter this ledger. Calculate a coupon against the order's live basket at redemption, before returns. A fixed coupon costs face_value. A percentage coupon costs the lesser of rate times the basket and cap. A points boost costs points times liability_per_point times (1 minus breakage), with breakage expressed as the unredeemed share. A free-shipping offer costs the order store's shipping_charge when the basket is below its shipping_threshold and zero otherwise. A return does not reverse redeemed cost. A later order void reverses margin and leaves previously incurred marketing redemption costs in place. Staff redemptions are outside this offer ledger.\n\nEach distinct actual send costs the regional channel amount as of its dispatch, regardless of delivery or opening. In a historical channel comparison, include actual sends whose own effective delivery falls in the observation window and whose recipients belong to the evaluated non-excluded outcome population. Effective delivery follows TM-03 for each send's own channel and mailing region. Include the comparator campaign's send at its effective delivery even if it has no open or redemption. A booking without a corresponding historical send has no historical send cost. Apply EX-03 to redemption evidence and assignment membership.\n\n## PR-03 Incremental household profit\n\nFor a new plan, compare the expected net profit of the household with the chosen set of sends against its expected net profit with no new sends. Prior contacts and existing bookings form the same background in both states. Include net margin and the applicable marketing and dispatch costs. Each selected action dispatches one offer through its selected channel at launch, whether or not it reaches or is opened by the recipient. These dispatches anchor the outcome by TM-03. When multiple new actions affect one member's outcome, household profit is eva"
+    },
+    {
+      "id": "S191",
+      "shard": "tests",
+      "file": "tests/public-docs/test_design.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 4182,
+      "text": "# OFPR-1 Test Design\n\n## EX-01 Arms, membership and units\n\nOnly a row in assign.csv confers experiment membership. Use the design's control_arm_id. Arms and assignment probabilities are defined per campaign. The unit is the customer or household specified by the design. The historical snapshot is the exact calendar date specified by that design, using merged identities and the household on that snapshot. For a household assignment, the member nominated in the assignment is the intended recipient of a treatment offer and channel. All non-excluded household members contribute to that household's outcome. For a customer assignment, the assigned customer is the nominated recipient. Non-excluded members of that customer's historical household contribute to the household outcome when it is used to evaluate effects on the household. Their inclusion in that outcome does not assign them a campaign arm. A customer can appear in multiple assignments across campaigns.\n\n## EX-02 Assignment records, holdouts and outcomes\n\nWithin each campaign and unit the arm is randomized by the recorded stratum and the latest probability block effective on the UTC assignment date. A probability block lists all arms. Each has positive probability and the probabilities total exactly one. The assignment is recorded before or at the dispatch anchor. The randomized treatment is dispatching the specified offer through the assigned channel, compared with the named holdout. Every treatment assignment has a recorded dispatch attempt. Successful delivery or opening is not required. Unopened, undelivered and nonredeemed assignments still belong to their recorded arms. Churn and zero-order histories do not remove an assignment. Evaluate campaign-linked redemption membership using the included roster in EX-03. Open-tracking gaps in design.json are periods of missing observations. They do not imply a send or delivery failure.\n\n## EX-03 Other contacts, leakage and exclusions\n\nA customer who joined after allocation is outside the experiment roster. Abuse-flagged customers on the historical snapshot do not contribute to the experiment, and an abuse-flagged nominated recipient excludes the assignment from the experiment. The included roster of a customer-randomized campaign is its assigned non-abuse customers. For a household-randomized campaign it is the non-abuse members, on the design snapshot date, of its assigned households whose recipients are not excluded. Named redemptions by someone outside the origin campaign's included roster are outside historical offer-cost evidence under PR-02. A staff code is excluded regardless of membership. Sharing a code never changes the original assignment. contacts.csv records additional dispatches with the same event identity model as sends.csv, including contacts to holdouts. Do not relabel the assigned arm using these observations. Retailer-wide events can affect both arms and calendar periods. Their net purchase outcomes are observed in the ledgers.\n\n## EX-04 Scope of the evidence and estimand\n\nCustomer response to channel and offer depends on their recorded profile, household membership and exposure, existing contacts, time of year, and prior offer exposure. Campaign-contact histories are available through the relevant lookback and marked observation period. A contact that actually happened can affect an overlapping campaign even when it was assigned by another design. Random draws across independent campaign designs are independent conditional on the recorded assignment information. Assignment, actual send, opening, redemption and purchase are distinct events.\n\nNew-campaign profiles fall within the joint experimental support needed for the new offer, channel, season and relevant household and contact conditions. Past tests cover all seasons represented by the retailer. The same conditional response law applies to observed experiments and the new campaign. Conditional means are estimated from finite observed experiments. Scoring "
+    },
+    {
+      "id": "S192",
+      "shard": "tests",
+      "file": "tests/public-docs/time_rules.md",
+      "line": 1,
+      "kind": "other_doc",
+      "key": "",
+      "chars": 3814,
+      "text": "# OFPR-1 Time Rules\n\n## TM-01 Dates and instants\n\nA calendar date is a valid Gregorian date in YYYY-MM-DD. A UTC timestamp is YYYY-MM-DDTHH:MM:SSZ at whole-second precision. Hours run from 00 through 23 and seconds from 00 through 59. A local order timestamp has the same time component without Z. Its date is YYYY-MM-DD for a store declared iso, and DD/MM/YYYY for a store declared day_first. The order carries an integer UTC offset in minutes. Convert the local timestamp to UTC using that offset and require the UTC instant to map back through the store's IANA time zone to the same local timestamp and offset. A nonexistent local timestamp or an offset inconsistent with the zone is invalid. A repeated local time is valid with either of the zone's matching offsets, which identify distinct instants. Use the IANA time-zone data installed in the task environment.\n\n## TM-02 Calendar, campaign and week boundaries\n\nFor an observed instant, obtain a store's local date in the store zone and a mailing region's local date in that region's zone. Use the store's order date for margin and order-related exchange rates. Use a dispatch's mailing-region date for send cost exchange rates. Graded intervals include their start and exclude their end.\n\nThe season of a local date is given by the calendar row for the preceding or same Sunday. The new campaign's stated season is in the launch row. The launch date begins at 00:00:00 UTC and sets the campaign as-of instant. An ordinary reporting week starts on Monday in the reporting region. The reporting week convention never changes the season lookup. A contact-cap reporting period starts at launch and lasts the stated number of consecutive 24-hour days. All planned dispatches are costed at launch. Push capacity is an aggregate over its stated number of days.\n\n## TM-03 Observation and arrival\n\nEach historical assignment records a UTC dispatch anchor for its nominated recipient. In the comparison for an offer and channel, the treated and control observations both use that assignment's anchor and that comparison's channel. Under household randomization use the nominated recipient's historical mailing region to determine delivery and one common observation window for all members. Under customer randomization the nominated recipient is the assigned customer. Actual open, redemption and purchase times never change the anchor.\n\nEmail and push start on the anchor instant. To obtain a postal start, convert the anchor to the recipient's mailing-region local time, add that region's integer postal_days to the local calendar date, and retain the local clock time. If the resulting time is repeated, take the earlier UTC instant. If it does not exist, advance by the positive offset jump across the gap and interpret the resulting local time. The end is the start plus the number of weeks in grading_config.json, each week consisting of seven 24-hour days. The new campaign uses the launch instant as the dispatch anchor.\n\n## TM-04 Histories and late events\n\nPrior-contact histories use the 28 days before an anchor. The same-type redemption exclusion uses the 30 days before launch. These durations use 24-hour days and exclude their right endpoints. Events at the same instant are distinguished by their declared record keys. A revision is effective at its changed_at_utc, including that instant. A returned line qualifies from the order instant through the maximum return lag, including both endpoints. Observation of a return can occur after a profit window closes. Historical ledgers extend at least through the last permitted return for each historical profit window. They contain the complete sale, edit and void histories for the included orders through observed_through_utc. Edits and voids use that observation cutoff independently of the return lag."
+    }
+  ],
+  "constants": [
+    {
+      "name": "OUTPUTS",
+      "value": [
+        "plan.csv",
+        "forecast.json",
+        "cells.csv"
+      ],
+      "where": "solution/ofpr_reference/cli.py:17"
+    },
+    {
+      "name": "CHANNELS",
+      "value": [
+        "email",
+        "push",
+        "post"
+      ],
+      "where": "solution/ofpr_reference/ledger.py:13"
+    },
+    {
+      "name": "PEOPLE",
+      "value": "customer_id household_id snapshot_date tenure_days recency_days frequency spend category_shares mailing_region_id billing_region_id email_opt_in push_opt_in post_opt_in at_risk abuse",
+      "where": "solution/ofpr_reference/ledger.py:53"
+    },
+    {
+      "name": "BUCKETS",
+      "value": 32,
+      "where": "solution/ofpr_reference/native.py:19"
+    },
+    {
+      "name": "DRAWS",
+      "value": 192,
+      "where": "solution/ofpr_reference/native.py:20"
+    },
+    {
+      "name": "EXACT_ATTRIBUTION_LIMIT",
+      "value": 14,
+      "where": "solution/ofpr_reference/native.py:27"
+    },
+    {
+      "name": "ORDER",
+      "value": [
+        "E_LAYOUT",
+        "E_PARSE",
+        "E_VALUE",
+        "E_KEY",
+        "E_REFERENCE",
+        "E_CONSISTENCY"
+      ],
+      "where": "solution/ofpr_reference/validation.py:17"
+    },
+    {
+      "name": "PACKS",
+      "value": [
+        "V",
+        "A",
+        "H",
+        "W",
+        "C",
+        "N",
+        "K",
+        "X"
+      ],
+      "where": "tests/private/b06/ofpr_b03/cases.py:9"
+    },
+    {
+      "name": "HABITS",
+      "value": [
+        "redemption",
+        "responders",
+        "openers",
+        "campaign_window",
+        "revenue",
+        "fill_budget",
+        "pooled",
+        "ignore_household",
+        "ignore_bookings"
+      ],
+      "where": "tests/private/b06/ofpr_b03/shortcuts.py:13"
+    },
+    {
+      "name": "CHANNELS",
+      "value": [
+        "email",
+        "push",
+        "post"
+      ],
+      "where": "tests/private/b06/ofpr_generator/domain.py:10"
+    },
+    {
+      "name": "LIFECYCLE",
+      "value": [
+        [
+          "keep",
+          750
+        ],
+        [
+          "edit",
+          75
+        ],
+        [
+          "return",
+          92
+        ],
+        [
+          "void",
+          34
+        ],
+        [
+          "edit_return",
+          26
+        ],
+        [
+          "late_return",
+          23
+        ]
+      ],
+      "where": "tests/private/b06/ofpr_generator/model.py:15"
+    },
+    {
+      "name": "OUTPUTS",
+      "value": [
+        "plan.csv",
+        "forecast.json",
+        "cells.csv"
+      ],
+      "where": "tests/private/b06/ofpr_reference/cli.py:15"
+    },
+    {
+      "name": "CHANNELS",
+      "value": [
+        "email",
+        "push",
+        "post"
+      ],
+      "where": "tests/private/b06/ofpr_reference/ledger.py:13"
+    },
+    {
+      "name": "PEOPLE",
+      "value": "customer_id household_id snapshot_date tenure_days recency_days frequency spend category_shares mailing_region_id billing_region_id email_opt_in push_opt_in post_opt_in at_risk abuse",
+      "where": "tests/private/b06/ofpr_reference/ledger.py:53"
+    },
+    {
+      "name": "BUCKETS",
+      "value": 32,
+      "where": "tests/private/b06/ofpr_reference/native.py:19"
+    },
+    {
+      "name": "DRAWS",
+      "value": 192,
+      "where": "tests/private/b06/ofpr_reference/native.py:20"
+    },
+    {
+      "name": "REPLICAS",
+      "value": 288,
+      "where": "tests/private/b06/review/native_world.py:20"
+    },
+    {
+      "name": "PAIRED_REPLICAS",
+      "value": 1152,
+      "where": "tests/private/b06/review/native_world.py:21"
+    },
+    {
+      "name": "OUTPUTS",
+      "value": [
+        "plan.csv",
+        "forecast.json",
+        "cells.csv"
+      ],
+      "where": "tests/private/reference_patch/cli.py:17"
+    },
+    {
+      "name": "CHANNELS",
+      "value": [
+        "email",
+        "push",
+        "post"
+      ],
+      "where": "tests/private/reference_patch/ledger.py:13"
+    },
+    {
+      "name": "PEOPLE",
+      "value": "customer_id household_id snapshot_date tenure_days recency_days frequency spend category_shares mailing_region_id billing_region_id email_opt_in push_opt_in post_opt_in at_risk abuse",
+      "where": "tests/private/reference_patch/ledger.py:53"
+    },
+    {
+      "name": "ORDER",
+      "value": [
+        "E_LAYOUT",
+        "E_PARSE",
+        "E_VALUE",
+        "E_KEY",
+        "E_REFERENCE",
+        "E_CONSISTENCY"
+      ],
+      "where": "tests/private/reference_patch/validation.py:17"
+    },
+    {
+      "name": "MANAGED",
+      "value": [
+        "plan.csv",
+        "forecast.json",
+        "cells.csv"
+      ],
+      "where": "tests/private/review/rejection_cases.py:17"
+    },
+    {
+      "name": "IN",
+      "value": "/app/retailers",
+      "where": "tests/private/review/rejection_cases.py:18"
+    },
+    {
+      "name": "OUT",
+      "value": "/work/results",
+      "where": "tests/private/review/rejection_cases.py:19"
+    },
+    {
+      "name": "MAIN",
+      "value": "/app/offerplan/bin/offerplan",
+      "where": "tests/private/review/runtime_checks.py:14"
+    },
+    {
+      "name": "WRONG",
+      "value": [
+        "redemption",
+        "redeeming_responders",
+        "opened_only",
+        "short_window",
+        "revenue",
+        "spend",
+        "pooled_segments",
+        "unadjusted_assignments",
+        "additive_households",
+        "recipient_only",
+        "ignore_exposure",
+        "ignore_redemption_cost",
+        "ignore_dispatch_cost",
+        "charge_on_assignment",
+        "billing_region",
+        "omit_region_min",
+        "omit_risk_share",
+        "independent_household_caps",
+        "prefix_greedy",
+        "whole_currency_budget"
+      ],
+      "where": "tests/private/review/wrong.py:21"
+    },
+    {
+      "name": "FIELDS",
+      "value": [
+        "expected_profit",
+        "lower_90",
+        "upper_90"
+      ],
+      "where": "tests/private/verifier/scoring.py:23"
+    },
+    {
+      "name": "OUTPUTS",
+      "value": [
+        "plan.csv",
+        "cells.csv",
+        "forecast.json"
+      ],
+      "where": "tests/private/verifier/scoring.py:24"
+    }
+  ]
+}

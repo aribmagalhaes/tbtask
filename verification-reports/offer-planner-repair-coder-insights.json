@@ -1,0 +1,37 @@
+{
+  "task": "offer-planner-repair",
+  "source": "/run-coder-insights",
+  "run_at": "2026-12-02T09:48:06Z",
+  "task_fingerprint": "e0c9460dfce16fa2a5de63df78489de375f6ec1c4a78a3a36d2ac6c5bc1d157c",
+  "checks": {
+    "housekeeping": {
+      "status": "pass",
+      "when": "2026-12-02T09:48:06Z"
+    },
+    "env_hygiene": {
+      "status": "pass",
+      "when": "2026-12-02T09:48:06Z"
+    },
+    "doc_drift": {
+      "status": "pass",
+      "when": "2026-12-02T09:48:06Z"
+    },
+    "metadata_accuracy": {
+      "status": "fail",
+      "when": "2026-12-02T09:48:06Z",
+      "severity": "major",
+      "mismatch_type": "prose_stale",
+      "fix_class": "expert",
+      "finding": "task.toml has none of the four audited prose fields (difficulty_explanation, solution_explanation, verification_explanation, relevant_experience) and no expert_time_estimate_hours; the check's playbook treats this absence itself as a fail."
+    }
+  },
+  "fixes_applied": [],
+  "expert_flags": [
+    {
+      "check": "metadata_accuracy",
+      "finding": "task.toml missing difficulty_explanation, solution_explanation, verification_explanation, expert_time_estimate_hours",
+      "note": "INGEST.md has drafted text for these fields but it predates this session's three code fixes (TM-04 28-day window, exact/sampled Shapley attribution split, grade.py determinism re-check) and would need review before being copied in."
+    }
+  ],
+  "overall_gate": "NEEDS EXPERT"
+}

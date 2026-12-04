@@ -1,0 +1,96 @@
+{
+    "id": "4564ac27-fdd0-42ef-85e3-052cd751afb3",
+    "task_name": "scaleai/offer-planner-repair",
+    "trial_name": "offer-planner-repair__bRw4bDk",
+    "trial_uri": "file:///home/sandbox/verification-reports/jobs/insights-offer-planner-repair-20261202T101052Z/oracle-nop/nop/offer-planner-repair-nop/offer-planner-repair__bRw4bDk",
+    "task_id": {
+        "path": "/home/sandbox/tasks/offer-planner-repair"
+    },
+    "source": null,
+    "task_checksum": "8abe1feefcfe78df6882fc69a36ae8cf9b72f0133671bd67ec36e90073c4c61e",
+    "config": {
+        "task": {
+            "path": "/home/sandbox/tasks/offer-planner-repair",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "s3_url": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "offer-planner-repair__bRw4bDk",
+        "trials_dir": "verification-reports/jobs/insights-offer-planner-repair-20261202T101052Z/oracle-nop/nop/offer-planner-repair-nop",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "nop",
+            "import_path": null,
+            "model_name": "",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "731b9da0-2fc9-4f2e-943d-9e85ede30ab2"
+    },
+    "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": null,
+    "verifier_result": null,
+    "exception_info": {
+        "exception_type": "RuntimeError",
+        "exception_message": "Docker compose command failed for environment offer-planner-repair. Command: docker compose --project-name offer-planner-repair__brw4bdk__env --project-directory /home/sandbox/tasks/offer-planner-repair/environment -f /tmp/tmpi2owoz7w/offer-planner-repair__bRw4bDk__env-docker-compose-resources.json -f /opt/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /tmp/tmpbpygv070/docker-compose-mounts.json -f /opt/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmp84yvl7er/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image offer-planner-repair__brw4bdk__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 602B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 367B done\n#2 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/python:3.12-slim-bookworm\n#3 DONE 0.8s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 141B done\n#4 DONE 0.0s\n\n#5 [1/5] FROM docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64\n#5 resolve docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 0.0s done\n#5 DONE 0.0s\n\n#6 [internal] load build context\n#6 transferring context: 99.71kB 0.0s done\n#6 DONE 0.0s\n\n#7 [4/5] COPY app/ /app/\n#7 CACHED\n\n#8 [3/5] WORKDIR /app\n#8 CACHED\n\n#9 [2/5] RUN apt-get update && apt-get install -y --no-install-recommends tzdata && rm -rf /var/lib/apt/lists/*     && pip install --no-cache-dir numpy==2.3.5\n#9 CACHED\n\n#10 [5/5] RUN chmod 755 /app/offerplan/bin/offerplan\n#10 CACHED\n\n#11 exporting to image\n#11 exporting layers done\n#11 exporting manifest sha256:f78c67c256dd488adb71b50d220f3babb9cb40a0be11b18a144287ef0d9bc05a done\n#11 exporting config sha256:8562f8a51353adbd3c75ff5e65454ef189932fb8370f2d4e9e6395675b2857ae done\n#11 exporting attestation manifest sha256:eeb13cb4c13545ae0bee92bd9f8c4aaed5ad8cd49ba9eba699eb22e5b5c01755\n#11 exporting attestation manifest sha256:eeb13cb4c13545ae0bee92bd9f8c4aaed5ad8cd49ba9eba699eb22e5b5c01755 0.0s done\n#11 exporting manifest list sha256:362602c1e67ba7edca48e079d7675efd20ca55ee826865ef1dfa6beb4a6d3c75 0.0s done\n#11 naming to docker.io/library/offer-planner-repair__brw4bdk__env-main:latest done\n#11 unpacking to docker.io/library/offer-planner-repair__brw4bdk__env-main:latest done\n#11 DONE 0.1s\n\n#12 resolving provenance for metadata file\n#12 DONE 0.0s\n Image offer-planner-repair__brw4bdk__env-main Built \n Network offer-planner-repair__brw4bdk__env_default Creating \n Network offer-planner-repair__brw4bdk__env_default Created \n Container offer-planner-repair__brw4bdk__env-harbor-docker-egress-control-sidecar-1 Creating \n Container offer-planner-repair__brw4bdk__env-harbor-docker-egress-control-sidecar-1 Created \n Container offer-planner-repair__brw4bdk__env-main-1 Creating \n service:main:1 Error response from daemon: range of CPUs is from 0.01 to 2.00, as there are only 2 CPUs available \nError response from daemon: range of CPUs is from 0.01 to 2.00, as there are only 2 CPUs available\n. Stderr: None. ",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/opt/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py\", line 351, in run\n    await self._prepare()\n  File \"/opt/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py\", line 385, in _prepare\n    await self._setup_agent_environment()\n  File \"/opt/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py\", line 1149, in _setup_agent_environment\n    await self._start_agent_environment()\n  File \"/opt/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py\", line 1155, in _start_agent_environment\n    await asyncio.wait_for(\n  File \"/opt/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/opt/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py\", line 882, in start\n    await self._run_docker_compose_command([\"up\", \"--detach\", \"--wait\"])\n  File \"/opt/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py\", line 631, in _run_docker_compose_command\n    raise RuntimeError(\nRuntimeError: Docker compose command failed for environment offer-planner-repair. Command: docker compose --project-name offer-planner-repair__brw4bdk__env --project-directory /home/sandbox/tasks/offer-planner-repair/environment -f /tmp/tmpi2owoz7w/offer-planner-repair__bRw4bDk__env-docker-compose-resources.json -f /opt/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /tmp/tmpbpygv070/docker-compose-mounts.json -f /opt/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmp84yvl7er/docker-compose-egress-control-services.json up --detach --wait. Return code: 1. Stdout:  Image offer-planner-repair__brw4bdk__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 602B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 367B done\n#2 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/python:3.12-slim-bookworm\n#3 DONE 0.8s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 141B done\n#4 DONE 0.0s\n\n#5 [1/5] FROM docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64\n#5 resolve docker.io/library/python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 0.0s done\n#5 DONE 0.0s\n\n#6 [internal] load build context\n#6 transferring context: 99.71kB 0.0s done\n#6 DONE 0.0s\n\n#7 [4/5] COPY app/ /app/\n#7 CACHED\n\n#8 [3/5] WORKDIR /app\n#8 CACHED\n\n#9 [2/5] RUN apt-get update && apt-get install -y --no-install-recommends tzdata && rm -rf /var/lib/apt/lists/*     && pip install --no-cache-dir numpy==2.3.5\n#9 CACHED\n\n#10 [5/5] RUN chmod 755 /app/offerplan/bin/offerplan\n#10 CACHED\n\n#11 exporting to image\n#11 exporting layers done\n#11 exporting manifest sha256:f78c67c256dd488adb71b50d220f3babb9cb40a0be11b18a144287ef0d9bc05a done\n#11 exporting config sha256:8562f8a51353adbd3c75ff5e65454ef189932fb8370f2d4e9e6395675b2857ae done\n#11 exporting attestation manifest sha256:eeb13cb4c13545ae0bee92bd9f8c4aaed5ad8cd49ba9eba699eb22e5b5c01755\n#11 exporting attestation manifest sha256:eeb13cb4c13545ae0bee92bd9f8c4aaed5ad8cd49ba9eba699eb22e5b5c01755 0.0s done\n#11 exporting manifest list sha256:362602c1e67ba7edca48e079d7675efd20ca55ee826865ef1dfa6beb4a6d3c75 0.0s done\n#11 naming to docker.io/library/offer-planner-repair__brw4bdk__env-main:latest done\n#11 unpacking to docker.io/library/offer-planner-repair__brw4bdk__env-main:latest done\n#11 DONE 0.1s\n\n#12 resolving provenance for metadata file\n#12 DONE 0.0s\n Image offer-planner-repair__brw4bdk__env-main Built \n Network offer-planner-repair__brw4bdk__env_default Creating \n Network offer-planner-repair__brw4bdk__env_default Created \n Container offer-planner-repair__brw4bdk__env-harbor-docker-egress-control-sidecar-1 Creating \n Container offer-planner-repair__brw4bdk__env-harbor-docker-egress-control-sidecar-1 Created \n Container offer-planner-repair__brw4bdk__env-main-1 Creating \n service:main:1 Error response from daemon: range of CPUs is from 0.01 to 2.00, as there are only 2 CPUs available \nError response from daemon: range of CPUs is from 0.01 to 2.00, as there are only 2 CPUs available\n. Stderr: None. \n",
+        "occurred_at": "2026-12-02T10:11:07.037213"
+    },
+    "started_at": "2026-12-02T10:11:02.561926Z",
+    "finished_at": "2026-12-02T10:11:07.679971Z",
+    "environment_setup": {
+        "started_at": "2026-12-02T10:11:02.649877Z",
+        "finished_at": "2026-12-02T10:11:07.035972Z"
+    },
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": null
+}

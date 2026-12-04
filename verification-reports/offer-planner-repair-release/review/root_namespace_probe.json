@@ -1,0 +1,51 @@
+{
+  "atomic_reward": true,
+  "isolated_boundary": {
+    "cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "elapsed_seconds": 0.14036411300185136,
+    "failure": null,
+    "namespace_start_seconds": 0.03868699099984951,
+    "post_namespace_execution_seconds": 0.10167712200200185,
+    "returncode": 0,
+    "sampled_tree_rss_bytes": 10354688,
+    "stderr": "",
+    "stdout": ""
+  },
+  "timeout": {
+    "cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "elapsed_seconds": 0.2564411149942316,
+    "failure": "timeout",
+    "namespace_start_seconds": 0.03165981100028148,
+    "post_namespace_execution_seconds": 0.22478130399395013,
+    "returncode": -9,
+    "sampled_tree_rss_bytes": 7864320,
+    "stderr": "",
+    "stdout": ""
+  },
+  "tree_memory": {
+    "cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "elapsed_seconds": 0.1096286259999033,
+    "failure": "memory",
+    "namespace_start_seconds": 0.027306484000291675,
+    "post_namespace_execution_seconds": 0.08232214199961163,
+    "returncode": -9,
+    "sampled_tree_rss_bytes": 132907008,
+    "stderr": "",
+    "stdout": ""
+  }
+}

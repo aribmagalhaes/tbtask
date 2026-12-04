@@ -1,0 +1,17 @@
+{
+  "explicit_formats": [
+    "plan.csv",
+    "forecast.json",
+    "cells.csv"
+  ],
+  "prompt_sha256": "525b2ef59a6d1feeb6de878a68a72691e38c7e3b6fe2a122f6c7d77aebedce88",
+  "prompt_word_count": 457,
+  "protected_paths_in_public": false,
+  "public_file_count": 538,
+  "public_scan_passed": true,
+  "public_zip_bytes": 9230992,
+  "public_zip_sha256": "98af77e88a7c0280ccf8b88d1e96a546ef87d30bf5730ba57760648002ce690a",
+  "published_prompt_copies_identical": true,
+  "separate_verifier_config": true,
+  "upstream_payload_count": 537
+}

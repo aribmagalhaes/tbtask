@@ -1,0 +1,59 @@
+{
+  "check": "metadata_accuracy_v2",
+  "shard": "solution",
+  "verdict": "pass",
+  "summary": "Audited all 27 solution-shard surfaces (module docstrings, function docstrings, inline comments, solve.sh/offerplan launcher) across solution/ofpr_reference/*.py against the code, with focused verification of the two recent hand fixes: Histories.base()'s bounded prior-contact lookback and the EXACT_ATTRIBUTION_LIMIT=14 exact/sampled Shapley attribution split in native.py and estimation.py. Roughly 40 checkable claims were extracted; all were VERIFIED against the code except one runtime-performance aside (UNVERIFIABLE, no run evidence available) and one soft plausibility aside recorded as a nit. No CONTRADICTED or STALE claims found, so the shard passes.",
+  "coverage": [
+    {"surface": "S25", "file": "solution/ofpr_reference/__init__.py", "line": 1, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S26", "file": "solution/ofpr_reference/bundles.py", "line": 65, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S27", "file": "solution/ofpr_reference/bundles.py", "line": 1, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S28", "file": "solution/ofpr_reference/bundles.py", "line": 25, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S29", "file": "solution/ofpr_reference/cli.py", "line": 1, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S30", "file": "solution/ofpr_reference/estimation.py", "line": 1, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S31", "file": "solution/ofpr_reference/estimation.py", "line": 63, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S32", "file": "solution/ofpr_reference/estimation.py", "line": 83, "claims": 7, "verified": 7, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S33", "file": "solution/ofpr_reference/estimation.py", "line": 126, "claims": 4, "verified": 4, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S34", "file": "solution/ofpr_reference/ledger.py", "line": 146, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S35", "file": "solution/ofpr_reference/ledger.py", "line": 1, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S36", "file": "solution/ofpr_reference/native.py", "line": 21, "claims": 5, "verified": 3, "contradicted": 0, "stale": 0, "unverifiable": 1, "owned": 0, "nits": 1},
+    {"surface": "S37", "file": "solution/ofpr_reference/native.py", "line": 169, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S38", "file": "solution/ofpr_reference/native.py", "line": 279, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S39", "file": "solution/ofpr_reference/native.py", "line": 1, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S40", "file": "solution/ofpr_reference/native.py", "line": 77, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S41", "file": "solution/ofpr_reference/native.py", "line": 332, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S42", "file": "solution/ofpr_reference/planning.py", "line": 63, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S43", "file": "solution/ofpr_reference/planning.py", "line": 1, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S44", "file": "solution/ofpr_reference/planning.py", "line": 47, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S45", "file": "solution/ofpr_reference/scale.py", "line": 1, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S46", "file": "solution/ofpr_reference/scale.py", "line": 26, "claims": 2, "verified": 2, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S47", "file": "solution/ofpr_reference/scale.py", "line": 76, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S48", "file": "solution/ofpr_reference/scale.py", "line": 91, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S49", "file": "solution/ofpr_reference/validation.py", "line": 296, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S50", "file": "solution/ofpr_reference/validation.py", "line": 1, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S51", "file": "solution/ofpr_reference/validation.py", "line": 269, "claims": 2, "verified": 2, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0}
+  ],
+  "findings": [],
+  "unverifiable": [
+    {
+      "where": "solution/ofpr_reference/native.py:21-26",
+      "quote": "Above this many selected actions in one household, exact Shapley attribution (2**n joint() calls) switches to permutation-sampled attribution (O(n) calls per sample) to keep a single invocation within its time budget.",
+      "missing": "A timing measurement showing that an unconditional exact (2**n) attribution would actually blow the task's combined valid-invocation time budget (3,600 s per task.toml) for a plausible household size, and that the sampled path stays within it. No oracle/nop run succeeded in this environment (Docker CPU/bwrap infra limits) and no stored run evidence covers this code path, so the mechanism (2**n vs O(n_samples*n) joint() calls) is verified by reading the code, but the performance motivation itself is not.",
+      "question": "Can you confirm (e.g. with a timing probe on a household with EXACT_ATTRIBUTION_LIMIT+1 selected actions) that the unconditional exact path would exceed the time budget and that the threshold of 14 was chosen for that reason, rather than being an arbitrary safety margin?"
+    }
+  ],
+  "owned": [],
+  "nits": [
+    {
+      "where": "solution/ofpr_reference/native.py:24-26",
+      "quote": "14 selected actions in one household is already far beyond anything the documented business rules (postal/push/household caps) make plausible, so every realistic household takes the unchanged exact path below.",
+      "why_nit": "Not in task.toml or instruction.md (it is an inline code comment). Correcting the wording would not change anyone's understanding of what the code does: the switch at EXACT_ATTRIBUTION_LIMIT=14 is accurately described in the same comment, and the sampled path (attribute_sampled) is implemented and documented correctly regardless of how plausible large households are. No documented business rule actually caps household size or the number of distinct members per household; the only per-household numeric caps in the contract are postal (at most one planned postal send per household) and the plan-wide push/budget totals, not a household member/action count. The claim is a design-rationale aside backed instead by the generated test data (native-world review fixtures use at most 6 target customers total per case, and the large-scale generator only ever builds households of size 1 or 2; the test suite's own independent exact checker in tests/private/b06/ofpr_generator/model.py also enumerates 2**n subsets with no sampling fallback, which only stays tractable because its households are small), not by a stated contractual household cap. Nothing graded would behave differently if this sentence were reworded.",
+      "suggested_fix": "Above this many selected actions in one household, exact Shapley attribution (2**n joint() calls) switches to permutation-sampled attribution (O(n) calls per sample) to keep a single invocation within its time budget. 14 actions in one household is far beyond any household size produced by the generated retailer data (see the generator's small household groupings), so in practice every household takes the unchanged exact path below, though no documented business rule caps household size directly."
+    }
+  ],
+  "consistency_pass": [
+    {"surface": "S32", "pairs_checked": 4, "contradictions": 0},
+    {"surface": "S33", "pairs_checked": 3, "contradictions": 0},
+    {"surface": "S36", "pairs_checked": 3, "contradictions": 0}
+  ],
+  "invariants": {"tool_version": 3, "findings_confirmed": 0, "findings_discarded": []}
+}

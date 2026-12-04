@@ -1,0 +1,1404 @@
+{
+  "coverage_pass": true,
+  "generation_workers": 4,
+  "hits": 91,
+  "input_manifest_sha256": "b0bc8f55096037cd34df288d127c00568ffe24178fa349bc527d6796219c0dcf",
+  "invocation": {
+    "cpus": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "elapsed_seconds": 310.5365058929965,
+    "failure": null,
+    "namespace_start_seconds": 0.02297716999601107,
+    "post_namespace_execution_seconds": 310.5135287230005,
+    "returncode": 0,
+    "sampled_tree_rss_bytes": 1491853312,
+    "stderr": "",
+    "stdout": ""
+  },
+  "n": 101,
+  "output_hashes": {
+    "r07c59f4c9962f007f95e8c/cells.csv": "a6a6d9016955083fe9a1a095e37e130147bbb59f36c7a34ef84245a6e4cfec49",
+    "r07c59f4c9962f007f95e8c/forecast.json": "f45b3997f7c8e6c8438fd09272781965ccb1c046f52a7e6aefe98f53c7bfcaf9",
+    "r07c59f4c9962f007f95e8c/plan.csv": "78b7a132252faa7bdfe572b591775e3dcc0729740f122c9363dc6622599a1b42",
+    "r08a45e9a3afb5908e01e9e/cells.csv": "177a67af2ef3c584b83f604f2a824f35dbccde4bd884c4f274b00713e522a44d",
+    "r08a45e9a3afb5908e01e9e/forecast.json": "c92509846bc959ac7153d630068c9cc3a10aa945b0fb96abd75c2bfca88581fc",
+    "r08a45e9a3afb5908e01e9e/plan.csv": "347ff363d6eae90c4d4421710f7e8f0ca6d59ad1b74515183d684be25b3f78b6",
+    "r0b8744039eb2e4029355af/cells.csv": "cf8e26e7d2362ca20eeed2815c351459576e40aa3685ddd6ab6cb394fc78cabf",
+    "r0b8744039eb2e4029355af/forecast.json": "7e25ff509a901f9914d6c87ffefe783f34f3eda9d5f00d2732402b3e9d30d153",
+    "r0b8744039eb2e4029355af/plan.csv": "893fb9382722160e923fcd92069d02b581c98d1ffc6b49047021a432cd718acf",
+    "r0ee82d5545c258e3a5dfbb/cells.csv": "51f2b812c506cfa978808a8c2b697572fde49cfb766c0864781484aa39a8f60e",
+    "r0ee82d5545c258e3a5dfbb/forecast.json": "d5fb04d7fcc4d8e708cdff3cef79b76bf8bb0a848ec0a8ad83e3da57763dcbeb",
+    "r0ee82d5545c258e3a5dfbb/plan.csv": "4c09662fbffecd6693756d01a3d198e0eaf5d1382bceec1dd64eb1d623263975",
+    "r0f52619cbcd27f88805585/cells.csv": "d7b9b1026e547c9b4200ec528896c89623185608479259dc33c8946160f3899f",
+    "r0f52619cbcd27f88805585/forecast.json": "369c3e7eb4cce6416ced029e47f217997f7cbf5a5bf9be359e3159dfe0037a51",
+    "r0f52619cbcd27f88805585/plan.csv": "f00145ceacdb473963abbf48e4158666cf52d4dd8b8306a4915022e897baaa89",
+    "r1e99ee470eb15fe94cd514/cells.csv": "b436cd8add9c6c7e0ef3ccd0de0e0f55dc23c4c9f9034d3f7369da9bb1a17526",
+    "r1e99ee470eb15fe94cd514/forecast.json": "72a9255194ab5ac2f2267c7d8f46ab44cdf9f68a9327e6208dce6a166035bb4f",
+    "r1e99ee470eb15fe94cd514/plan.csv": "6ae36c1a004805881a8077b0fec3c1442f679e5866b4720662974531a9b0eb91",
+    "r208d5344db1e1af9c24c87/cells.csv": "cc927b14aa16615b84928493174640453fd726c55145b297da78ba33bd87eeeb",
+    "r208d5344db1e1af9c24c87/forecast.json": "1383a6e20600110b46e8eaa4663a118bdcd021f602de7380fbbf94ea4d5edcdb",
+    "r208d5344db1e1af9c24c87/plan.csv": "72a0f52373cfcb2adc42ec7b92e4faeb59cbe899c971b11358a9795c3a6c5662",
+    "r21255a1f5c22194512d67a/cells.csv": "ad1e64e59a97ffa5efa2ac753d4585b7fa220cb4c41fc2960a6707d43d71781f",
+    "r21255a1f5c22194512d67a/forecast.json": "8e84ea827a88c27ec2f93c6cd1bf70b47542e7c2a6b0da6ce0e189ef4c52856e",
+    "r21255a1f5c22194512d67a/plan.csv": "55d9cb935fd44dbeff8034413fed9cf6b864b15aaf2106bd8033f6cf62f245f1",
+    "r2647addc8882bb0acfb70e/cells.csv": "1e16f9da7bb2dab2ffac5dc49cc8be037d8c7ba40acc8c9c7757ce4387e4cc13",
+    "r2647addc8882bb0acfb70e/forecast.json": "d299c3adbbc4f68b0b6dc7756217693408543ba019a8f068f14b679e81c21e76",
+    "r2647addc8882bb0acfb70e/plan.csv": "467baac439a985707b8e6fbb126cbe001c4b15ea75899f084f311617fd1bf964",
+    "r3229e182e408a186db20b3/cells.csv": "892644707eb427db6b2d64a6ba269cfda12f60f6b66a75f8d37e7606878b939f",
+    "r3229e182e408a186db20b3/forecast.json": "5fc71d055a7a005b1474a576f97b7a996843e8424bfadfb0a71298d6a4329752",
+    "r3229e182e408a186db20b3/plan.csv": "6ab0d561434b9d3a2a61d51761d2da1785128a41cdbb2e48aebb9a10bcc91e5d",
+    "r3921de7320c9fe768d61e2/cells.csv": "d4bcd616d21ecf5f8a7cab6768959a392e03847704136eaed4c34853c20dda5c",
+    "r3921de7320c9fe768d61e2/forecast.json": "7072c2fce723ddee967c92b930d8986feb50894df865d5b4245b056b730afae9",
+    "r3921de7320c9fe768d61e2/plan.csv": "267ce78125b6923bc1f359ee1ed9af62beb8bca21c8d648d0e5ec60bf8876b0c",
+    "r3dcce23d3d187505541f18/cells.csv": "2068581a204548c9c2adabbec8b3fd7e039fea9ffac0737ef6966887c21273b5",
+    "r3dcce23d3d187505541f18/forecast.json": "fd55d63112179b369858545b65417fbc697efdfa962c198688bbae924f67b8ea",
+    "r3dcce23d3d187505541f18/plan.csv": "76fc1d25a4e88aeccdc73831270a4598384b7bf3ec724b1202c1cd2ee244c2ed",
+    "r40773734ff64625806dbe0/cells.csv": "077cd0e3e205a6996264275e0af0a59ff39783c4010ea8638cb3355134b55ec0",
+    "r40773734ff64625806dbe0/forecast.json": "98d3b1ea27b8b3de7fbbc0fa2e66b8221c03c86646035a3aab10fa9b077f0877",
+    "r40773734ff64625806dbe0/plan.csv": "0fa877ddd9035cc14c0772a6e3e6cb89323c0ac852e1502622fab3621b84ae32",
+    "r49c3e80f47f284c976f4ff/cells.csv": "34e6903e73490eb7385ac492c5c6032351c47efa16466b3f68802382a93d909a",
+    "r49c3e80f47f284c976f4ff/forecast.json": "09db7bd63b92391c03a01da3a97e9b912710c00f799d60826a371ad73d268608",
+    "r49c3e80f47f284c976f4ff/plan.csv": "f00145ceacdb473963abbf48e4158666cf52d4dd8b8306a4915022e897baaa89",
+    "r4b515c184dd1aaba5cede5/cells.csv": "57ac63c38b8941d3237bb7d58058f43a933798b6739130ca3cb53673617c98c0",
+    "r4b515c184dd1aaba5cede5/forecast.json": "d0a5be8f4a169d6e776b382fb1037082921960ed18c9e52603a3283de5207320",
+    "r4b515c184dd1aaba5cede5/plan.csv": "2f9f9ee08179513cef6b339ce69edaf50a02767bd0162d44c4e77327f7b53da1",
+    "r5ac04b44b3caef82ad0d56/cells.csv": "8987632afc7fb8ed02fc96f56bf5e2c9744ea4ca1b26dcbeb3b3f1c5de0b5a79",
+    "r5ac04b44b3caef82ad0d56/forecast.json": "673ad964009bbf7619c8d7b654b94dea5118d483d47e449a35bddea0ae247bee",
+    "r5ac04b44b3caef82ad0d56/plan.csv": "6879b706cb12480a7472105734b1f2a3c6c89c7c33c626f865a3b2bf14e06bf6",
+    "r66b3077b90fd0e6c1811cb/cells.csv": "81c9dc4c36e734225b8f482be6a22a5fc90176cc8278948d5a629ce73796d464",
+    "r66b3077b90fd0e6c1811cb/forecast.json": "8772495640fa32cb3e4002bfc240a349f1e4b8a10ce26e6aa3e47bd7612c69f9",
+    "r66b3077b90fd0e6c1811cb/plan.csv": "7855a214ea785dd8b581789f0b2e9adb47aab63dc4b1c8489f2ce3e9956733ed",
+    "r7100b43704795a727d7401/cells.csv": "049857ee3e493ea50e9f6a02679c966708e3750c5d9ed747bad4aa41bdcaf42e",
+    "r7100b43704795a727d7401/forecast.json": "d5f2d05e0823a40c23c4cd46164b18b1a8d9582a84b4e2ff3ba2df14f14212db",
+    "r7100b43704795a727d7401/plan.csv": "b19dfe38e3ba601213ffbed8b5c2d365b1745293d2dde7abcdc8c21b77962731",
+    "r87a6367642df2982b36503/cells.csv": "be4101b167f99ba90e8531ba8a8c1ec516015f3641a3226237fd6e96e5227d6a",
+    "r87a6367642df2982b36503/forecast.json": "9f8f9e39c7f0a00ad7f95a5964c96316bca1e1becdb9d5f38ffa01627a6a0f51",
+    "r87a6367642df2982b36503/plan.csv": "073aa598a26892a41d3d9966e1412d1c10623a89e29ceb397079e9742bc9702a",
+    "r9ce189eff949e894d6fd2c/cells.csv": "f27eb09eea201fd5ae45ef2ae2b58fbcd9385aef05b5971ed71cf1a79a8b8aa2",
+    "r9ce189eff949e894d6fd2c/forecast.json": "d40c54a8b16ed58361bc15b55745bb9788938dfed38c0d27a4fd9395936050f7",
+    "r9ce189eff949e894d6fd2c/plan.csv": "e78596b16afb17625a3e1248b8784b7584ba6b16592a20f6475c1c5592a2cfd3",
+    "ra275c2799a60b980ccf4bc/cells.csv": "310f6106b1b7354da038d57693682a3973752af6daa932a4458dd821a5121459",
+    "ra275c2799a60b980ccf4bc/forecast.json": "f9215c7a3b88a4a3c9fbfe37283f8b177687c009fbef2a1018ed1eb43a6ed83b",
+    "ra275c2799a60b980ccf4bc/plan.csv": "a0cf69434bb5f4a112da05dc54f8897e504c457c38a2c2c8dcf757558d130ad5",
+    "ra513de6c0c2fb958293b36/cells.csv": "1348117595489bf4edb5a80bbf433e2cbdb6d6c7cb2cc0173a39ba02d57daf45",
+    "ra513de6c0c2fb958293b36/forecast.json": "2e7a560fca0a96895db798d249742e70f252a00acc2056984af288755600cb4c",
+    "ra513de6c0c2fb958293b36/plan.csv": "c69801660b76583d502ccec0e0dee457b4f35c1ffbe94e4d0c6c4a3925afa5e3",
+    "rbf3586d40319d1d933f25e/cells.csv": "eec07a1d25f864e68e171cf85226d19f410d92103d4efca9e5a967740a4acb0a",
+    "rbf3586d40319d1d933f25e/forecast.json": "62228846b281a83adc6f08c02a2187d109769e1a7f4bbddb354e504d2f4d3371",
+    "rbf3586d40319d1d933f25e/plan.csv": "53abf3a00dfb3ca87ccfc7db8608a60672318e8984364bd0f9fe022889b45f50",
+    "rf570bc9c4817a293122e2a/cells.csv": "08ff5db49c07b899b6453c8b9030cca5aaa7af3832b2e5188d8e4bca3ed9db51",
+    "rf570bc9c4817a293122e2a/forecast.json": "8395ef5c50c7765204261c8c18075b9d7f1b7d34df4f8c131c2ce0adda15d183",
+    "rf570bc9c4817a293122e2a/plan.csv": "bc57009dbd6132dffa6680cbc45f242e3013545b4c858ed75ba766c8a9c061c1"
+  },
+  "packs_with_invalid_or_underfloor_plan": [],
+  "pass": true,
+  "per_retailer": [
+    {
+      "bound_lower": "29283",
+      "bound_upper": "29283",
+      "feasible": true,
+      "hits": 3,
+      "n": 3,
+      "pack": "V",
+      "profit": "29283",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 188666,
+      "retailer": "r4b515c184dd1aaba5cede5",
+      "sends": 600,
+      "well_formed": true,
+      "width": 188666
+    },
+    {
+      "bound_lower": "29787",
+      "bound_upper": "29787",
+      "feasible": true,
+      "hits": 3,
+      "n": 3,
+      "pack": "V",
+      "profit": "29787",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 184162,
+      "retailer": "r40773734ff64625806dbe0",
+      "sends": 600,
+      "well_formed": true,
+      "width": 184162
+    },
+    {
+      "bound_lower": "30021",
+      "bound_upper": "30021",
+      "feasible": true,
+      "hits": 3,
+      "n": 3,
+      "pack": "V",
+      "profit": "30021",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 186252,
+      "retailer": "r0ee82d5545c258e3a5dfbb",
+      "sends": 600,
+      "well_formed": true,
+      "width": 186252
+    },
+    {
+      "bound_lower": "9569/125",
+      "bound_upper": "9569/125",
+      "feasible": true,
+      "hits": 4,
+      "n": 4,
+      "pack": "A",
+      "profit": "9569/125",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 214,
+      "retailer": "r1e99ee470eb15fe94cd514",
+      "sends": 3,
+      "well_formed": true,
+      "width": 214
+    },
+    {
+      "bound_lower": "46094549/675000",
+      "bound_upper": "46094549/675000",
+      "feasible": true,
+      "hits": 4,
+      "n": 4,
+      "pack": "A",
+      "profit": "46094549/675000",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 238,
+      "retailer": "r66b3077b90fd0e6c1811cb",
+      "sends": 3,
+      "well_formed": true,
+      "width": 238
+    },
+    {
+      "bound_lower": "40003/520",
+      "bound_upper": "40003/520",
+      "feasible": true,
+      "hits": 4,
+      "n": 4,
+      "pack": "A",
+      "profit": "40003/520",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 164,
+      "retailer": "r87a6367642df2982b36503",
+      "sends": 3,
+      "well_formed": true,
+      "width": 164
+    },
+    {
+      "bound_lower": "44067/650",
+      "bound_upper": "44067/650",
+      "feasible": true,
+      "hits": 3,
+      "n": 4,
+      "pack": "H",
+      "profit": "44067/650",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 424,
+      "retailer": "rf570bc9c4817a293122e2a",
+      "sends": 4,
+      "well_formed": true,
+      "width": 424
+    },
+    {
+      "bound_lower": "1583637/25000",
+      "bound_upper": "1583637/25000",
+      "feasible": true,
+      "hits": 4,
+      "n": 4,
+      "pack": "H",
+      "profit": "1583637/25000",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 496,
+      "retailer": "r7100b43704795a727d7401",
+      "sends": 3,
+      "well_formed": true,
+      "width": 496
+    },
+    {
+      "bound_lower": "53506549/675000",
+      "bound_upper": "53506549/675000",
+      "feasible": true,
+      "hits": 4,
+      "n": 4,
+      "pack": "H",
+      "profit": "53506549/675000",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 500,
+      "retailer": "rbf3586d40319d1d933f25e",
+      "sends": 3,
+      "well_formed": true,
+      "width": 500
+    },
+    {
+      "bound_lower": "134137/1350",
+      "bound_upper": "134137/1350",
+      "feasible": true,
+      "hits": 4,
+      "n": 4,
+      "pack": "W",
+      "profit": "134137/1350",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 382,
+      "retailer": "r49c3e80f47f284c976f4ff",
+      "sends": 3,
+      "well_formed": true,
+      "width": 382
+    },
+    {
+      "bound_lower": "23800931/325000",
+      "bound_upper": "23800931/325000",
+      "feasible": true,
+      "hits": 2,
+      "n": 4,
+      "pack": "W",
+      "profit": "23800931/325000",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 484,
+      "retailer": "r21255a1f5c22194512d67a",
+      "sends": 3,
+      "well_formed": true,
+      "width": 484
+    },
+    {
+      "bound_lower": "46237/500",
+      "bound_upper": "46237/500",
+      "feasible": true,
+      "hits": 4,
+      "n": 4,
+      "pack": "W",
+      "profit": "46237/500",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 408,
+      "retailer": "r0f52619cbcd27f88805585",
+      "sends": 3,
+      "well_formed": true,
+      "width": 408
+    },
+    {
+      "bound_lower": "999681/12500",
+      "bound_upper": "999681/12500",
+      "feasible": true,
+      "hits": 4,
+      "n": 4,
+      "pack": "C",
+      "profit": "999681/12500",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 358,
+      "retailer": "r08a45e9a3afb5908e01e9e",
+      "sends": 3,
+      "well_formed": true,
+      "width": 358
+    },
+    {
+      "bound_lower": "417211/5400",
+      "bound_upper": "417211/5400",
+      "feasible": true,
+      "hits": 4,
+      "n": 4,
+      "pack": "C",
+      "profit": "417211/5400",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 292,
+      "retailer": "r3dcce23d3d187505541f18",
+      "sends": 3,
+      "well_formed": true,
+      "width": 292
+    },
+    {
+      "bound_lower": "115653/1300",
+      "bound_upper": "115653/1300",
+      "feasible": true,
+      "hits": 4,
+      "n": 4,
+      "pack": "C",
+      "profit": "115653/1300",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 364,
+      "retailer": "r0b8744039eb2e4029355af",
+      "sends": 3,
+      "well_formed": true,
+      "width": 364
+    },
+    {
+      "bound_lower": "13073903/162500",
+      "bound_upper": "13073903/162500",
+      "feasible": true,
+      "hits": 4,
+      "n": 4,
+      "pack": "N",
+      "profit": "13073903/162500",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 384,
+      "retailer": "ra513de6c0c2fb958293b36",
+      "sends": 3,
+      "well_formed": true,
+      "width": 384
+    },
+    {
+      "bound_lower": "1829637/25000",
+      "bound_upper": "1829637/25000",
+      "feasible": true,
+      "hits": 3,
+      "n": 4,
+      "pack": "N",
+      "profit": "1829637/25000",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 374,
+      "retailer": "r5ac04b44b3caef82ad0d56",
+      "sends": 3,
+      "well_formed": true,
+      "width": 374
+    },
+    {
+      "bound_lower": "81391/1080",
+      "bound_upper": "81391/1080",
+      "feasible": true,
+      "hits": 2,
+      "n": 4,
+      "pack": "N",
+      "profit": "81391/1080",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 308,
+      "retailer": "r2647addc8882bb0acfb70e",
+      "sends": 3,
+      "well_formed": true,
+      "width": 308
+    },
+    {
+      "bound_lower": "5187389/81250",
+      "bound_upper": "5187389/81250",
+      "feasible": true,
+      "hits": 4,
+      "n": 4,
+      "pack": "K",
+      "profit": "5187389/81250",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 358,
+      "retailer": "r208d5344db1e1af9c24c87",
+      "sends": 3,
+      "well_formed": true,
+      "width": 358
+    },
+    {
+      "bound_lower": "13228681/162500",
+      "bound_upper": "13228681/162500",
+      "feasible": true,
+      "hits": 3,
+      "n": 3,
+      "pack": "K",
+      "profit": "13228681/162500",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 324,
+      "retailer": "ra275c2799a60b980ccf4bc",
+      "sends": 3,
+      "well_formed": true,
+      "width": 324
+    },
+    {
+      "bound_lower": "19327/270",
+      "bound_upper": "19327/270",
+      "feasible": true,
+      "hits": 2,
+      "n": 4,
+      "pack": "K",
+      "profit": "19327/270",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 302,
+      "retailer": "r07c59f4c9962f007f95e8c",
+      "sends": 3,
+      "well_formed": true,
+      "width": 302
+    },
+    {
+      "bound_lower": "2495560331/50",
+      "bound_upper": "2495560331/50",
+      "feasible": true,
+      "hits": 7,
+      "n": 7,
+      "pack": "X",
+      "profit": "2495560331/50",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 219786424,
+      "retailer": "r3229e182e408a186db20b3",
+      "sends": 942996,
+      "well_formed": true,
+      "width": 219786424
+    },
+    {
+      "bound_lower": "2495088833/50",
+      "bound_upper": "2495088833/50",
+      "feasible": true,
+      "hits": 5,
+      "n": 7,
+      "pack": "X",
+      "profit": "2495088833/50",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 256432770,
+      "retailer": "r9ce189eff949e894d6fd2c",
+      "sends": 942996,
+      "well_formed": true,
+      "width": 256432770
+    },
+    {
+      "bound_lower": "1239411076/25",
+      "bound_upper": "1239411076/25",
+      "feasible": true,
+      "hits": 7,
+      "n": 7,
+      "pack": "X",
+      "profit": "1239411076/25",
+      "profit_pass": true,
+      "profit_ratio": "1",
+      "reference_width": 308896626,
+      "retailer": "r3921de7320c9fe768d61e2",
+      "sends": 942996,
+      "well_formed": true,
+      "width": 308896626
+    }
+  ],
+  "pooled_coverage": "91/101",
+  "rejection_witnesses": [
+    {
+      "case": "missing-retailer-file",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_LAYOUT\n",
+      "exit": 1,
+      "expected": "E_LAYOUT",
+      "passed": true
+    },
+    {
+      "case": "unexpected-entry",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_LAYOUT\n",
+      "exit": 1,
+      "expected": "E_LAYOUT",
+      "passed": true
+    },
+    {
+      "case": "retailer-file-is-directory",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_LAYOUT\n",
+      "exit": 1,
+      "expected": "E_LAYOUT",
+      "passed": true
+    },
+    {
+      "case": "retailer-file-symlink",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_LAYOUT\n",
+      "exit": 1,
+      "expected": "E_LAYOUT",
+      "passed": true
+    },
+    {
+      "case": "campaign-file-missing",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_LAYOUT\n",
+      "exit": 1,
+      "expected": "E_LAYOUT",
+      "passed": true
+    },
+    {
+      "case": "campaign-file-extra",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_LAYOUT\n",
+      "exit": 1,
+      "expected": "E_LAYOUT",
+      "passed": true
+    },
+    {
+      "case": "campaign-file-symlink",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_LAYOUT\n",
+      "exit": 1,
+      "expected": "E_LAYOUT",
+      "passed": true
+    },
+    {
+      "case": "no-campaigns",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_LAYOUT\n",
+      "exit": 1,
+      "expected": "E_LAYOUT",
+      "passed": true
+    },
+    {
+      "case": "campaign-directory-file",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_LAYOUT\n",
+      "exit": 1,
+      "expected": "E_LAYOUT",
+      "passed": true
+    },
+    {
+      "case": "invalid-utf8",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "unexpected-header",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "missing-header-field",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "duplicate-header-field",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "repeated-header",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "unbalanced-csv-quote",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "quote-in-bare-field",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "quoted-multiline",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "blank-csv-record",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "bad-csv-width",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "duplicate-json-key",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "missing-json-key",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "extra-json-key",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "trailing-json-content",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "nonfinite-json",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "nested-fixed-json-keys",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "duplicate-csv-json-key",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "invalid-csv-json",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "noncanonical-integer",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "noncanonical-decimal",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "required-empty",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "invalid-identifier",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "reserved-id",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "invalid-flag",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "invalid-date",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "invalid-utc-time",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "wrong-local-offset",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "invalid-offer-kind",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "bad-offer-form",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "negative-capacity",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "boolean-integer-limit",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "bad-fraction",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "assignment-zero-probability",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "assignment-odds-outside-bounds",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "oversize-campaign-catalog",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "oversize-offer-catalog",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "oversize-region-catalog",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "duplicate-offer-key",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_KEY\n",
+      "exit": 1,
+      "expected": "E_KEY",
+      "passed": true
+    },
+    {
+      "case": "duplicate-newlist-key",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_KEY\n",
+      "exit": 1,
+      "expected": "E_KEY",
+      "passed": true
+    },
+    {
+      "case": "duplicate-historical-snapshot",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_KEY\n",
+      "exit": 1,
+      "expected": "E_KEY",
+      "passed": true
+    },
+    {
+      "case": "duplicate-assignment-unit",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_KEY\n",
+      "exit": 1,
+      "expected": "E_KEY",
+      "passed": true
+    },
+    {
+      "case": "duplicate-send-key",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_KEY\n",
+      "exit": 1,
+      "expected": "E_KEY",
+      "passed": true
+    },
+    {
+      "case": "duplicate-order-export-key",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_KEY\n",
+      "exit": 1,
+      "expected": "E_KEY",
+      "passed": true
+    },
+    {
+      "case": "disagreeing-order-repeats",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_KEY\n",
+      "exit": 1,
+      "expected": "E_KEY",
+      "passed": true
+    },
+    {
+      "case": "merge-cycle",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_KEY\n",
+      "exit": 1,
+      "expected": "E_KEY",
+      "passed": true
+    },
+    {
+      "case": "merge-self-edge",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_KEY\n",
+      "exit": 1,
+      "expected": "E_KEY",
+      "passed": true
+    },
+    {
+      "case": "unknown-offer-exclusion",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_REFERENCE\n",
+      "exit": 1,
+      "expected": "E_REFERENCE",
+      "passed": true
+    },
+    {
+      "case": "unknown-customer-region",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_REFERENCE\n",
+      "exit": 1,
+      "expected": "E_REFERENCE",
+      "passed": true
+    },
+    {
+      "case": "missing-alias-terminal",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_REFERENCE\n",
+      "exit": 1,
+      "expected": "E_REFERENCE",
+      "passed": true
+    },
+    {
+      "case": "missing-assignment-snapshot",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_REFERENCE\n",
+      "exit": 1,
+      "expected": "E_REFERENCE",
+      "passed": true
+    },
+    {
+      "case": "missing-required-season",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_REFERENCE\n",
+      "exit": 1,
+      "expected": "E_REFERENCE",
+      "passed": true
+    },
+    {
+      "case": "no-effective-probability",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_REFERENCE\n",
+      "exit": 1,
+      "expected": "E_REFERENCE",
+      "passed": true
+    },
+    {
+      "case": "self-exclusion",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_CONSISTENCY\n",
+      "exit": 1,
+      "expected": "E_CONSISTENCY",
+      "passed": true
+    },
+    {
+      "case": "assignment-wrong-household",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_CONSISTENCY\n",
+      "exit": 1,
+      "expected": "E_CONSISTENCY",
+      "passed": true
+    },
+    {
+      "case": "zero-matching-treatment-dispatches",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_CONSISTENCY\n",
+      "exit": 1,
+      "expected": "E_CONSISTENCY",
+      "passed": true
+    },
+    {
+      "case": "nonconsecutive-revisions",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_CONSISTENCY\n",
+      "exit": 1,
+      "expected": "E_CONSISTENCY",
+      "passed": true
+    },
+    {
+      "case": "impossible-shares",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_CONSISTENCY\n",
+      "exit": 1,
+      "expected": "E_CONSISTENCY",
+      "passed": true
+    },
+    {
+      "case": "probability-sum",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_CONSISTENCY\n",
+      "exit": 1,
+      "expected": "E_CONSISTENCY",
+      "passed": true
+    },
+    {
+      "case": "duplicate-booked-id",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_KEY\n",
+      "exit": 1,
+      "expected": "E_KEY",
+      "passed": true
+    },
+    {
+      "case": "duplicate-suppression",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_KEY\n",
+      "exit": 1,
+      "expected": "E_KEY",
+      "passed": true
+    },
+    {
+      "case": "cross-export-dispatch-conflict",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_KEY\n",
+      "exit": 1,
+      "expected": "E_KEY",
+      "passed": true
+    },
+    {
+      "case": "unknown-store-in-order",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_REFERENCE\n",
+      "exit": 1,
+      "expected": "E_REFERENCE",
+      "passed": true
+    },
+    {
+      "case": "missing-exchange-month",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_REFERENCE\n",
+      "exit": 1,
+      "expected": "E_REFERENCE",
+      "passed": true
+    },
+    {
+      "case": "twice-matched-treated-send",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_CONSISTENCY\n",
+      "exit": 1,
+      "expected": "E_CONSISTENCY",
+      "passed": true
+    },
+    {
+      "case": "empty-assignment-records",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "observed-through-violation",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_CONSISTENCY\n",
+      "exit": 1,
+      "expected": "E_CONSISTENCY",
+      "passed": true
+    },
+    {
+      "case": "void-bearing-amount",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "invalid-local-calendar-date",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "tracking-gap-reversed",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_CONSISTENCY\n",
+      "exit": 1,
+      "expected": "E_CONSISTENCY",
+      "passed": true
+    },
+    {
+      "case": "missing-argument",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "too-many-arguments",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "relative-input",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "relative-output",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "identical-roots",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "output-under-input",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "input-under-output",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "double-leading-slash",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "double-interior-slash",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "dot-segment",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "dotdot-segment",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "trailing-slash",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "missing-input",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "missing-immediate-parent",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "output-is-file",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "output-path-symlink",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "input-path-symlink",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "output-ancestor-symlink",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_ROOT\n",
+      "exit": 1,
+      "expected": "E_ROOT",
+      "passed": true
+    },
+    {
+      "case": "layout-before-parse",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_LAYOUT\n",
+      "exit": 1,
+      "expected": "E_LAYOUT",
+      "passed": true
+    },
+    {
+      "case": "parse-before-value",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "value-before-key",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    },
+    {
+      "case": "key-before-reference",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_KEY\n",
+      "exit": 1,
+      "expected": "E_KEY",
+      "passed": true
+    },
+    {
+      "case": "reference-before-consistency",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_REFERENCE\n",
+      "exit": 1,
+      "expected": "E_REFERENCE",
+      "passed": true
+    },
+    {
+      "case": "empty-root",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_LAYOUT\n",
+      "exit": 1,
+      "expected": "E_LAYOUT",
+      "passed": true
+    },
+    {
+      "case": "unexpected-root-file",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_LAYOUT\n",
+      "exit": 1,
+      "expected": "E_LAYOUT",
+      "passed": true
+    },
+    {
+      "case": "invalid-root-retailer-name",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_LAYOUT\n",
+      "exit": 1,
+      "expected": "E_LAYOUT",
+      "passed": true
+    },
+    {
+      "case": "replace-reserved-file-symlink",
+      "passed": true
+    },
+    {
+      "case": "valid-invalid-valid-rejection",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "valid-invalid-valid-recovery",
+      "passed": true
+    },
+    {
+      "case": "reserved-file-directory-valid",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PUBLISH\n",
+      "exit": 1,
+      "expected": "E_PUBLISH",
+      "passed": true
+    },
+    {
+      "case": "publication-blocker-before-validation-result",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PUBLISH\n",
+      "exit": 1,
+      "expected": "E_PUBLISH",
+      "passed": true
+    },
+    {
+      "case": "retailer-output-directory-symlink",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PUBLISH\n",
+      "exit": 1,
+      "expected": "E_PUBLISH",
+      "passed": true
+    },
+    {
+      "case": "absent-result-root-success",
+      "passed": true
+    },
+    {
+      "case": "absent-result-root-on-rejection",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PARSE\n",
+      "exit": 1,
+      "expected": "E_PARSE",
+      "passed": true
+    },
+    {
+      "case": "os-publication-denied",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_PUBLISH\n",
+      "exit": 1,
+      "expected": "E_PUBLISH",
+      "passed": true
+    },
+    {
+      "case": "canonical-customer-maximum",
+      "clean_or_unchanged": true,
+      "diagnostic": "OFPR E_VALUE\n",
+      "exit": 1,
+      "expected": "E_VALUE",
+      "passed": true
+    }
+  ],
+  "same_plan_reference_width": 785681274,
+  "scoring_worker_limit": 2,
+  "timing": {
+    "candidate_execution_seconds": 310.5135287230005,
+    "candidate_staging_seconds": 0.0021700340003008023,
+    "cleanup_seconds": 0.13509108900325373,
+    "generation_seconds": 19.358545369999774,
+    "input_integrity_recheck_seconds": 0.7895036850022734,
+    "input_validation_seconds": 1.5193313320050947,
+    "launch_seconds": 0.02297716999601107,
+    "rejection_and_recovery_seconds": 67.13885584100353,
+    "scoring_seconds": 83.29496667000058
+  },
+  "verifier_elapsed_seconds": 482.7847002490016,
+  "width": 785681274,
+  "width_pass": true
+}

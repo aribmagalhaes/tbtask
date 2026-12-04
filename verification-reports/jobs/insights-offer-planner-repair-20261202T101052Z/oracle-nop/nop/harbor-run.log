@@ -1,0 +1,26 @@
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:05 0:00:00
+adhoc • nop
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      0 │          1 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Exception    ┃ Count ┃
+┡━━━━━━━━━━━━━━╇━━━━━━━┩
+│ RuntimeError │     1 │
+└──────────────┴───────┘
+
+Job Info
+Total runtime: 5s
+Results written to 
+verification-reports/jobs/insights-offer-planner-repair-20261202T101052Z/oracle-
+nop/nop/offer-planner-repair-nop/result.json
+Inspect results by running `harbor view 
+verification-reports/jobs/insights-offer-planner-repair-20261202T101052Z/oracle-
+nop/nop`
+Share results by running `harbor upload 
+verification-reports/jobs/insights-offer-planner-repair-20261202T101052Z/oracle-
+nop/nop/offer-planner-repair-nop`
+

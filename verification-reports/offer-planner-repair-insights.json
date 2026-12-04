@@ -1,0 +1,57 @@
+{
+  "task": "offer-planner-repair",
+  "source": "/run-insights",
+  "run_at": "2026-12-02T10:39:23Z",
+  "task_fingerprint": "5b9fa44e03ea131ca64acdd409a83df393b60dc6e9e9b083a62bd1fa74bcc788",
+  "trials_dir": null,
+  "trials_match": "none",
+  "checks": {
+    "housekeeping": {"status": "pass", "severity": "warning", "task_fingerprint": "5b9fa44e03ea131ca64acdd409a83df393b60dc6e9e9b083a62bd1fa74bcc788", "when": "2026-12-02T10:39:23Z"},
+    "env_hygiene": {"status": "pass", "severity": "warning", "task_fingerprint": "5b9fa44e03ea131ca64acdd409a83df393b60dc6e9e9b083a62bd1fa74bcc788", "when": "2026-12-02T10:39:23Z"},
+    "doc_drift": {"status": "pass", "severity": "warning", "task_fingerprint": "3c38df046ed8eccc729105bef680d60bdcbacafa1c16f6b6a9a85d5f8acc43f3", "when": "2026-12-02T09:58:00Z"},
+    "instruction_style": {"status": "pass", "severity": "warning", "task_fingerprint": "3c38df046ed8eccc729105bef680d60bdcbacafa1c16f6b6a9a85d5f8acc43f3", "when": "2026-12-02T09:58:00Z"},
+    "metadata_accuracy_v2": {"status": "applied", "severity": "warning", "task_fingerprint": "5b9fa44e03ea131ca64acdd409a83df393b60dc6e9e9b083a62bd1fa74bcc788", "when": "2026-12-02T10:39:23Z", "merged_verdict": "fail_then_partially_fixed", "findings_total": 4, "findings_applied": 2, "findings_flagged": 2},
+    "contract_verifier_alignment": {"status": "pass", "severity": "error", "task_fingerprint": "3c38df046ed8eccc729105bef680d60bdcbacafa1c16f6b6a9a85d5f8acc43f3", "when": "2026-12-02T10:05:00Z"},
+    "test_resilience": {"status": "applied", "severity": "error", "task_fingerprint": "5b9fa44e03ea131ca64acdd409a83df393b60dc6e9e9b083a62bd1fa74bcc788", "when": "2026-12-02T10:39:23Z"},
+    "vacuous_pass": {"status": "pass", "severity": "warning", "task_fingerprint": "3c38df046ed8eccc729105bef680d60bdcbacafa1c16f6b6a9a85d5f8acc43f3", "when": "2026-12-02T10:05:00Z"},
+    "verifier_calibration": {"status": "pass", "severity": "error", "task_fingerprint": "3c38df046ed8eccc729105bef680d60bdcbacafa1c16f6b6a9a85d5f8acc43f3", "when": "2026-12-02T10:05:00Z", "note": "static-only; dynamic calibration inconclusive (infrastructure)"},
+    "reviewability": {"status": "pass", "severity": "warning", "task_fingerprint": "3c38df046ed8eccc729105bef680d60bdcbacafa1c16f6b6a9a85d5f8acc43f3", "when": "2026-12-02T10:05:00Z"},
+    "reproducibility": {"status": "pass", "severity": "error", "task_fingerprint": "3c38df046ed8eccc729105bef680d60bdcbacafa1c16f6b6a9a85d5f8acc43f3", "when": "2026-12-02T10:05:00Z"},
+    "resource_config": {"status": "pass", "severity": "error", "task_fingerprint": "3c38df046ed8eccc729105bef680d60bdcbacafa1c16f6b6a9a85d5f8acc43f3", "when": "2026-12-02T10:05:00Z", "note": "orchestrator cross-check flag raised separately re: determinism-recheck timing budget"},
+    "outcome_only_scoring": {"status": "pass", "severity": "warning", "task_fingerprint": "3c38df046ed8eccc729105bef680d60bdcbacafa1c16f6b6a9a85d5f8acc43f3", "when": "2026-12-02T10:05:00Z"},
+    "artifact_boundary_integrity": {"status": "pass", "severity": "warning", "task_fingerprint": "3c38df046ed8eccc729105bef680d60bdcbacafa1c16f6b6a9a85d5f8acc43f3", "when": "2026-12-02T10:05:00Z"},
+    "task_security": {"status": "pass", "severity": "error", "task_fingerprint": "3c38df046ed8eccc729105bef680d60bdcbacafa1c16f6b6a9a85d5f8acc43f3", "when": "2026-12-02T10:05:00Z"},
+    "oracle_correctness_v2": {"status": "pass", "severity": "error", "task_fingerprint": "3c38df046ed8eccc729105bef680d60bdcbacafa1c16f6b6a9a85d5f8acc43f3", "when": "2026-12-02T10:05:00Z", "note": "web search used"},
+    "anti_cheating": {"status": "pass", "severity": "error", "task_fingerprint": "3c38df046ed8eccc729105bef680d60bdcbacafa1c16f6b6a9a85d5f8acc43f3", "when": "2026-12-02T10:05:00Z"},
+    "oracle_verifier_passes": {"status": "inconclusive", "severity": "error", "reason": "infrastructure: Docker CPU reservation capped at 2.00 vs required cpu_cores=4", "when": "2026-12-02T10:10:52Z"},
+    "nop_check": {"status": "inconclusive", "severity": "error", "reason": "infrastructure: Docker CPU reservation capped at 2.00 vs required cpu_cores=4", "when": "2026-12-02T10:10:52Z"},
+    "difficulty_calibration": {"status": "skipped", "reason": "no trial data"},
+    "trajectory_reward_hacking": {"status": "skipped", "reason": "no trial data"},
+    "training_value": {"status": "skipped", "reason": "no trial data"}
+  },
+  "dynamic_calibration": {
+    "verdict": "INCONCLUSIVE",
+    "reason": "infrastructure: Docker CPU reservation + bwrap nested-mount restriction, same as gates"
+  },
+  "step_diagnostic": {
+    "status": "skipped",
+    "reason": "no trial data"
+  },
+  "flags_for_expert": [
+    {"check": "metadata_accuracy_v2", "id": "meta-M1", "severity": "substantive", "file": "instruction.md"},
+    {"check": "metadata_accuracy_v2", "id": "meta-M2", "severity": "minor", "file": "instruction.md"},
+    {"check": "resource_config", "id": "determinism-recheck-timing-budget", "severity": "warning", "file": "task.toml"},
+    {"check": "oracle_verifier_passes", "severity": "error", "reason": "inconclusive (infrastructure)"},
+    {"check": "nop_check", "severity": "error", "reason": "inconclusive (infrastructure)"},
+    {"check": "qc-fail-auditor-solution-code", "id": "attribute_sampled-cubic-cost", "severity": "error", "file": "solution/ofpr_reference/estimation.py", "disposition": "accepted residual risk, not fixed"},
+    {"check": "qc-fail-auditor-solution-code", "id": "histories-base-quadratic-cost", "severity": "error", "file": "solution/ofpr_reference/native.py", "disposition": "open flag, not fixed"}
+  ],
+  "ad_hoc_qc_fail_audit": {
+    "run_at": "2026-12-02T11:05:00Z",
+    "skills": ["qc-fail-auditor", "qc-fail-auditor-solution-code"],
+    "report": "verification-reports/offer-planner-repair-qc-fail-audit.md",
+    "critical_finding_fixed": "verifier's internal reference copy (tests/private/b06/ofpr_reference/) was unpatched, exposing a live grading-compliance gap and a grader-hang risk reachable by any submission; ported both earlier fixes, re-verified",
+    "task_fingerprint_after_fix": "9c2489983fcf2d04f4b8c250471959796679b3660a2a4ee708166f8c902731ca"
+  },
+  "overall_verdict": "NEEDS EXPERT"
+}

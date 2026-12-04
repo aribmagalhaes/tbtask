@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "/home/sandbox/tasks/offer-planner-repair"
+    },
+    "trial_name": "offer-planner-repair__DwMmi7e",
+    "trials_dir": "verification-reports/jobs/insights-offer-planner-repair-20261202T101052Z/oracle-nop/oracle/offer-planner-repair-oracle",
+    "agent": {
+        "name": "oracle",
+        "model_name": ""
+    },
+    "job_id": "47be3d6a-7609-4904-87dd-959f430b8426"
+}

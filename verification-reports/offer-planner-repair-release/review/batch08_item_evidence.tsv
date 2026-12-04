@@ -1,0 +1,10 @@
+item	verbatim_requirement	evidence
+171	The prompt says what each output holds and how it is graded, never how to estimate or allocate.	Final prompt and public contract specify outputs and grading without offering methods.
+172	The prompt defines every profit rule, window, cost, eligibility rule, limit and file as a definition.	Batch 1 definitions in /app/docs are preserved and referenced by the instruction, with an added application staging rule in grading.md.
+173	"The terms ""inverse propensity"", ""uplift model"", ""causal forest"", ""doubly robust"", ""knapsack"", ""Lagrangian"", ""branch and bound"", ""bootstrap"" and ""shrinkage"" stay out of the prompt."	Automated banned-term audit of the canonical prompt and public rule documents passed.
+174	The prompt does not say how many defects the legacy planner has or what they are.	Canon and public documentation omit a defect count and defect catalog.
+175	No worked examples, sample plans, true values or answers in the prompt or prompt files.	Allowed public roster matches the audited Batch 4 files plus the canonical instruction.
+176	The prompt states that the tests cover every customer kind on the new list, so the task is fair.	Prompt and EX-04 state coverage of the relevant target profiles and treatments.
+177	Plain keyboard characters only.	Canonical prompt decodes as ASCII and uses only printable keyboard characters and LF.
+178	The final prompt states every output file's format explicitly.	Canonical prompt names all three outputs, their fields and required row order.
+179	Check the inventory's Counterfactual Slate Policy Audit and public Harbor tasks for overlap before the proposal. This task's goal is a constrained plan from randomized tests, not the value of a logged policy.	overlap.md records the inventory and public snapshot comparison.

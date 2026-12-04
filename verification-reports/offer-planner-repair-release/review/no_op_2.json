@@ -1,0 +1,30 @@
+{
+  "generation_workers": 2,
+  "input_manifest_sha256": "b0bc8f55096037cd34df288d127c00568ffe24178fa349bc527d6796219c0dcf",
+  "invocation": {
+    "cpus": [
+      0,
+      1
+    ],
+    "elapsed_seconds": 37.89462884800014,
+    "failure": null,
+    "namespace_start_seconds": 0.024527506000595167,
+    "post_namespace_execution_seconds": 37.87010134199954,
+    "returncode": 137,
+    "sampled_tree_rss_bytes": 2860105728,
+    "stderr": "",
+    "stdout": ""
+  },
+  "pass": false,
+  "reason": "candidate execution failed",
+  "scoring_worker_limit": 2,
+  "timing": {
+    "candidate_execution_seconds": 37.87010134199954,
+    "candidate_staging_seconds": 0.004317563994845841,
+    "cleanup_seconds": 0.10495414699835237,
+    "generation_seconds": 39.71429892400192,
+    "input_validation_seconds": 0.7659819709951989,
+    "launch_seconds": 0.024527506000595167
+  },
+  "verifier_elapsed_seconds": 78.4911299919986
+}

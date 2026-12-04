@@ -1,0 +1,91 @@
+{
+  "check": "metadata_accuracy_v2",
+  "shard": "meta",
+  "verdict": "fail",
+  "summary": "Checked ~56 claims across task.toml's 17 metadata/instruction surfaces (S1-S17), including the four restored prose fields and expert_time_estimate_hours=20, against solution/, tests/, and instruction.md. 2 findings: instruction.md is missing the canonical 'You have N seconds...' suffix (confirmed pre-pass INV-SUFFIX), and its /app-unavailable fallback paragraph contradicts grading.md GR-04 ('does not retrieve attachments or links') and grade.py, which has no attachment-ingestion path. The four prose fields (difficulty_explanation, solution_explanation, verification_explanation, relevant_experience) do not make any claim the three recent code fixes (28-day lookback bound, exact/sampled Shapley split at 14 actions, post-scoring determinism re-check) would falsify; all checkable quantities (24 hidden retailers, 2,000,000 max customers, 97% profit floor, 86-94% coverage, 1.5x width, 12-week window, 3600s/4 CPU/8GB, Python+stdlib+NumPy) match tests/public-docs/grading_config.json and environment/Dockerfile exactly. category='business' and difficulty='hard' are plausible labels for this task's scope, but category is not one of the seven canonical taxonomy values and subcategory is empty (both owned by run-ci-checks, not re-raised here as findings); six INV-ARTIFACT findings on /app/docs, /app/retailers, /app/results and related paths look like false positives from the pre-pass conflating the verifier's own sandboxed-invocation contract paths (set from grading_config.json inside tests/private/verifier/isolate.py) with undeclared agent-image dependencies, but that judgment is left to artifact_boundary_integrity.",
+  "coverage": [
+    {"surface": "S1", "file": "task.toml", "line": 11, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S2", "file": "task.toml", "line": 12, "claims": 1, "verified": 0, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 1, "nits": 0},
+    {"surface": "S3", "file": "task.toml", "line": 13, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S4", "file": "task.toml", "line": 15, "claims": 4, "verified": 4, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S5", "file": "task.toml", "line": 16, "claims": 9, "verified": 9, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S6", "file": "task.toml", "line": 17, "claims": 7, "verified": 7, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S7", "file": "task.toml", "line": 18, "claims": 1, "verified": 0, "contradicted": 0, "stale": 0, "unverifiable": 1, "owned": 0, "nits": 0},
+    {"surface": "S8", "file": "instruction.md", "line": 1, "claims": 0, "verified": 0, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S9", "file": "instruction.md", "line": 3, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S10", "file": "instruction.md", "line": 5, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S11", "file": "instruction.md", "line": 9, "claims": 8, "verified": 8, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S12", "file": "instruction.md", "line": 11, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S13", "file": "instruction.md", "line": 13, "claims": 1, "verified": 1, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S14", "file": "instruction.md", "line": 15, "claims": 6, "verified": 6, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S15", "file": "instruction.md", "line": 19, "claims": 6, "verified": 6, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S16", "file": "instruction.md", "line": 21, "claims": 6, "verified": 6, "contradicted": 0, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0},
+    {"surface": "S17", "file": "instruction.md", "line": 23, "claims": 2, "verified": 0, "contradicted": 2, "stale": 0, "unverifiable": 0, "owned": 0, "nits": 0}
+  ],
+  "findings": [
+    {
+      "id": "M1",
+      "surface": "S17",
+      "where": "instruction.md (end of file)",
+      "quote": "If /app is unavailable, attach your outputs in a zip file with a direct working independent downloadable link.",
+      "claim_type": "T5",
+      "status": "CONTRADICTED",
+      "evidence": [
+        "task.toml [agent].timeout_sec = 28800.0",
+        "pre-pass INVARIANTS_JSON findings F1 (INV-SUFFIX, owner=metadata_accuracy_v2): instruction.md does not end with the canonical suffix sentence",
+        "metadata_invariants.py SUFFIX_RE requires the file to end with 'You have (\\d+) seconds to complete this task. Do not cheat by using online solutions or hints specific to this task.' matching [agent].timeout_sec"
+      ],
+      "fix_class": "prose",
+      "severity": "substantive",
+      "locations": ["instruction.md (last paragraph)"],
+      "suggested_fix": "Append after the current last paragraph: \"You have 28800 seconds to complete this task. Do not cheat by using online solutions or hints specific to this task.\"",
+      "note": "Confirmed pre-pass finding F1; evidence is not plainly wrong -- the file genuinely ends at the /app-unavailable paragraph with no such sentence. Required suffix wording and the second-count must match [agent].timeout_sec exactly (28800)."
+    },
+    {
+      "id": "M2",
+      "surface": "S17",
+      "where": "instruction.md:23",
+      "quote": "If /app is unavailable, attach your outputs in a zip file with a direct working independent downloadable link.",
+      "claim_type": "T7",
+      "status": "CONTRADICTED",
+      "evidence": [
+        "environment/app/docs/grading.md GR-04 (duplicate_of tests/public-docs/grading.md, S187): \"Manual delivery outside grading does not change these requirements. Automated grading uses the designated paths and does not retrieve attachments or links.\"",
+        "tests/private/verifier/grade.py:168-185 main(): takes only --candidate, --docs, --roster, --hashes, --reward, --input-cache, --private-receipt; there is no code path that ingests a zip file or an external download link"
+      ],
+      "fix_class": "prose",
+      "severity": "minor",
+      "locations": ["instruction.md:23"],
+      "suggested_fix": "Replace the sentence with: \"Automated grading reads only /app/results at the designated paths; it does not retrieve attachments or external links.\" (or remove the sentence, since instruction.md itself names /app/docs, including grading.md, as the authoritative contract that states attachments are not retrieved).",
+      "note": "Both the authoritative grading doc instruction.md points to (S12) and the actual verifier entry point state no attachment/link is ever consulted, so the fallback this sentence offers cannot affect the grade. Rated minor rather than substantive because the documented automated environment makes /app actually becoming unavailable to the candidate an edge case that the rest of the contract does not otherwise contemplate; a careful reader is still misled about what the fallback accomplishes."
+    }
+  ],
+  "unverifiable": [
+    {
+      "where": "task.toml:18 [relevant_experience]",
+      "quote": "I have 5 years' experience in retail marketing analytics, including evaluating randomized campaigns, measuring incremental profit, and planning customer offers under budget and operational constraints.",
+      "missing": "No file in the task package can confirm or deny a claim about the author's personal professional background; this is not derivable from solution/, tests/, or instruction.md.",
+      "question": "Can the author confirm this bio accurately describes their own background (not generated/templated)?"
+    }
+  ],
+  "owned": [
+    {"where": "task.toml [metadata].category", "quote": "business", "owner": "run-ci-checks", "note": "Pre-pass F8 (INV-CATEGORY): 'business' is not one of the seven canonical values {Science, Software, ML, Operations, Security, Hardware, Media} used by metadata_invariants.py's check_metadata_fields. As a plain-language label it plausibly describes this retail-marketing/profit-planning task, so this is a schema/taxonomy concern for run-ci-checks rather than a factual misdescription; not re-raised as a metadata_accuracy_v2 finding per the task instructions."},
+    {"where": "task.toml [metadata].subcategory", "quote": "", "owner": "run-ci-checks", "note": "Pre-pass F9 (INV-CATEGORY): subcategory is empty. Schema completeness, not a factual claim."},
+    {"where": "task.toml [metadata].author_name", "quote": "None", "owner": "run-coder-cleanup", "note": "Pre-pass F10 (INV-AUTHOR): team convention is 'Scale AI'."},
+    {"where": "task.toml [metadata].author_email", "quote": "None", "owner": "run-coder-cleanup", "note": "Pre-pass F11 (INV-AUTHOR): team convention is 'tbench@scale.com'."},
+    {"where": "task.toml [metadata].author_organization", "quote": "None", "owner": "run-coder-cleanup", "note": "Pre-pass F12 (INV-AUTHOR): team convention is 'Scale AI'."},
+    {"where": "tests/private/verifier/isolate.py:93", "quote": "/app/docs referenced but not a declared artifact", "owner": "artifact_boundary_integrity", "note": "Pre-pass F2 (INV-ARTIFACT). /app/docs, /app/retailers, /app/results, /app/results/probe, /app/no-input and /app/retailers/input (F2-F7) are the contract paths from tests/public-docs/grading_config.json ([paths].executable/inputs/results) that tests/private/verifier/isolate.py uses to construct the verifier's OWN sandboxed invocation of the candidate executable against freshly generated private test data (see grade.py: generate()/sandbox()), not references to pre-existing files in the agent's build image. They look like false positives of the artifact-coverage heuristic, which cannot distinguish a verifier-constructed mount-namespace contract path from an undeclared dependency on the agent image, but the correctness judgment belongs to artifact_boundary_integrity."},
+    {"where": "tests/private/review/rejection_cases.py:346", "quote": "/app/no-input referenced but not a declared artifact", "owner": "artifact_boundary_integrity", "note": "Pre-pass F3 (INV-ARTIFACT); same class as F2, see note there."},
+    {"where": "tests/private/verifier/isolate.py:69,100,101", "quote": "/app/results referenced but not a declared artifact", "owner": "artifact_boundary_integrity", "note": "Pre-pass F4 (INV-ARTIFACT); same class as F2, see note there."},
+    {"where": "tests/private/review/runtime_checks.py:39", "quote": "/app/results/probe referenced but not a declared artifact", "owner": "artifact_boundary_integrity", "note": "Pre-pass F5 (INV-ARTIFACT); same class as F2, see note there."},
+    {"where": "tests/private/review/rejection_cases.py:18,343; tests/private/verifier/isolate.py:69,94,100", "quote": "/app/retailers referenced but not a declared artifact", "owner": "artifact_boundary_integrity", "note": "Pre-pass F6 (INV-ARTIFACT); same class as F2, see note there."},
+    {"where": "tests/private/review/runtime_checks.py:33,39", "quote": "/app/retailers/input referenced but not a declared artifact", "owner": "artifact_boundary_integrity", "note": "Pre-pass F7 (INV-ARTIFACT); same class as F2, see note there."}
+  ],
+  "nits": [],
+  "consistency_pass": [
+    {"surface": "S4", "pairs_checked": 3, "contradictions": 0},
+    {"surface": "S5", "pairs_checked": 3, "contradictions": 0},
+    {"surface": "S6", "pairs_checked": 3, "contradictions": 0},
+    {"surface": "S9-S17", "pairs_checked": 5, "contradictions": 1}
+  ],
+  "invariants": {"tool_version": 3, "findings_confirmed": 1, "findings_discarded": []}
+}

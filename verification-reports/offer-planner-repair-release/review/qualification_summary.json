@@ -1,0 +1,94 @@
+{
+  "local_gate_passed": true,
+  "measured": {
+    "no_op_2": {
+      "candidate_execution_seconds": 37.87010134199954,
+      "cleanup_seconds": 0.10495414699835237,
+      "cpu_count": 2,
+      "generation_seconds": 39.71429892400192,
+      "launch_seconds": 0.024527506000595167,
+      "lifecycle_seconds": null,
+      "peak_sampled_tree_rss_bytes": 2860105728,
+      "reason": "candidate execution failed",
+      "reward": "0.0",
+      "scoring_seconds": null,
+      "total_seconds": 78.4911299919986
+    },
+    "no_op_4": {
+      "candidate_execution_seconds": 20.26311990799877,
+      "cleanup_seconds": 0.22505112400540384,
+      "cpu_count": 4,
+      "generation_seconds": 44.16659926199645,
+      "launch_seconds": 0.023582809000799898,
+      "lifecycle_seconds": null,
+      "peak_sampled_tree_rss_bytes": 2479513600,
+      "reason": "candidate execution failed",
+      "reward": "0.0",
+      "scoring_seconds": null,
+      "total_seconds": 65.59796083000401
+    },
+    "reference_2": {
+      "candidate_execution_seconds": 304.0680291239987,
+      "cleanup_seconds": 0.08157361899793614,
+      "cpu_count": 2,
+      "generation_seconds": 72.40065526699618,
+      "launch_seconds": 0.023555708001367748,
+      "lifecycle_seconds": 53.2469927380007,
+      "peak_sampled_tree_rss_bytes": 1491787776,
+      "reason": null,
+      "reward": "1.0",
+      "scoring_seconds": 92.06425388999924,
+      "total_seconds": 523.8070043129992
+    },
+    "reference_4_first": {
+      "candidate_execution_seconds": 307.0520413769991,
+      "cleanup_seconds": 0.05811426899890648,
+      "cpu_count": 4,
+      "generation_seconds": 17.348887358995853,
+      "launch_seconds": 0.022555080002348404,
+      "lifecycle_seconds": 51.233235738000076,
+      "peak_sampled_tree_rss_bytes": 1491914752,
+      "reason": null,
+      "reward": "1.0",
+      "scoring_seconds": 77.71161978499731,
+      "total_seconds": 455.7794058090003
+    },
+    "reference_4_repeat": {
+      "candidate_execution_seconds": 310.5135287230005,
+      "cleanup_seconds": 0.13509108900325373,
+      "cpu_count": 4,
+      "generation_seconds": 19.358545369999774,
+      "launch_seconds": 0.02297716999601107,
+      "lifecycle_seconds": 67.13885584100353,
+      "peak_sampled_tree_rss_bytes": 1491853312,
+      "reason": null,
+      "reward": "1.0",
+      "scoring_seconds": 83.29496667000058,
+      "total_seconds": 482.7847002490016
+    }
+  },
+  "no_op_lifecycle_failures": 113,
+  "official_docker_harbor_run_available": false,
+  "public_audit": {
+    "explicit_formats": [
+      "plan.csv",
+      "forecast.json",
+      "cells.csv"
+    ],
+    "prompt_sha256": "525b2ef59a6d1feeb6de878a68a72691e38c7e3b6fe2a122f6c7d77aebedce88",
+    "prompt_word_count": 457,
+    "protected_paths_in_public": false,
+    "public_file_count": 538,
+    "public_scan_passed": true,
+    "public_zip_bytes": 9230992,
+    "public_zip_sha256": "98af77e88a7c0280ccf8b88d1e96a546ef87d30bf5730ba57760648002ce690a",
+    "published_prompt_copies_identical": true,
+    "separate_verifier_config": true,
+    "upstream_payload_count": 537
+  },
+  "reference_lifecycle_cases_per_run": 114,
+  "reference_repeats_byte_identical": true,
+  "repeated_managed_outputs": 72,
+  "same_input_manifest_sha256": "b0bc8f55096037cd34df288d127c00568ffe24178fa349bc527d6796219c0dcf",
+  "same_roster_all_runs": true
+}

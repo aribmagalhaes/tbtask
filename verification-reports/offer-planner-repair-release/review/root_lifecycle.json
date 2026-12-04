@@ -1,0 +1,894 @@
+[
+  {
+    "case": "missing-retailer-file",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_LAYOUT\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": true
+  },
+  {
+    "case": "unexpected-entry",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_LAYOUT\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": true
+  },
+  {
+    "case": "retailer-file-is-directory",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_LAYOUT\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": true
+  },
+  {
+    "case": "retailer-file-symlink",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_LAYOUT\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": true
+  },
+  {
+    "case": "campaign-file-missing",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_LAYOUT\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": true
+  },
+  {
+    "case": "campaign-file-extra",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_LAYOUT\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": true
+  },
+  {
+    "case": "campaign-file-symlink",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_LAYOUT\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": true
+  },
+  {
+    "case": "no-campaigns",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_LAYOUT\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": true
+  },
+  {
+    "case": "campaign-directory-file",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_LAYOUT\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": true
+  },
+  {
+    "case": "invalid-utf8",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "unexpected-header",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "missing-header-field",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "duplicate-header-field",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "repeated-header",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "unbalanced-csv-quote",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "quote-in-bare-field",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "quoted-multiline",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "blank-csv-record",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "bad-csv-width",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "duplicate-json-key",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "missing-json-key",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "extra-json-key",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "trailing-json-content",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "nonfinite-json",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "nested-fixed-json-keys",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "duplicate-csv-json-key",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "invalid-csv-json",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "noncanonical-integer",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "noncanonical-decimal",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "required-empty",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "invalid-identifier",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "reserved-id",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "invalid-flag",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "invalid-date",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "invalid-utc-time",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "wrong-local-offset",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "invalid-offer-kind",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "bad-offer-form",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "negative-capacity",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "boolean-integer-limit",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "bad-fraction",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "assignment-zero-probability",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "assignment-odds-outside-bounds",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "oversize-campaign-catalog",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "oversize-offer-catalog",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "oversize-region-catalog",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "duplicate-offer-key",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_KEY\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": true
+  },
+  {
+    "case": "duplicate-newlist-key",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_KEY\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": true
+  },
+  {
+    "case": "duplicate-historical-snapshot",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_KEY\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": true
+  },
+  {
+    "case": "duplicate-assignment-unit",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_KEY\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": true
+  },
+  {
+    "case": "duplicate-send-key",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_KEY\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": true
+  },
+  {
+    "case": "duplicate-order-export-key",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_KEY\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": true
+  },
+  {
+    "case": "disagreeing-order-repeats",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_KEY\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": true
+  },
+  {
+    "case": "merge-cycle",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_KEY\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": true
+  },
+  {
+    "case": "merge-self-edge",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_KEY\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": true
+  },
+  {
+    "case": "unknown-offer-exclusion",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_REFERENCE\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": true
+  },
+  {
+    "case": "unknown-customer-region",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_REFERENCE\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": true
+  },
+  {
+    "case": "missing-alias-terminal",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_REFERENCE\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": true
+  },
+  {
+    "case": "missing-assignment-snapshot",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_REFERENCE\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": true
+  },
+  {
+    "case": "missing-required-season",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_REFERENCE\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": true
+  },
+  {
+    "case": "no-effective-probability",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_REFERENCE\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": true
+  },
+  {
+    "case": "self-exclusion",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_CONSISTENCY\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": true
+  },
+  {
+    "case": "assignment-wrong-household",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_CONSISTENCY\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": true
+  },
+  {
+    "case": "zero-matching-treatment-dispatches",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_CONSISTENCY\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": true
+  },
+  {
+    "case": "nonconsecutive-revisions",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_CONSISTENCY\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": true
+  },
+  {
+    "case": "impossible-shares",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_CONSISTENCY\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": true
+  },
+  {
+    "case": "probability-sum",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_CONSISTENCY\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": true
+  },
+  {
+    "case": "duplicate-booked-id",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_KEY\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": true
+  },
+  {
+    "case": "duplicate-suppression",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_KEY\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": true
+  },
+  {
+    "case": "cross-export-dispatch-conflict",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_KEY\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": true
+  },
+  {
+    "case": "unknown-store-in-order",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_REFERENCE\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": true
+  },
+  {
+    "case": "missing-exchange-month",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_REFERENCE\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": true
+  },
+  {
+    "case": "twice-matched-treated-send",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_CONSISTENCY\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": true
+  },
+  {
+    "case": "empty-assignment-records",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "observed-through-violation",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_CONSISTENCY\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": true
+  },
+  {
+    "case": "void-bearing-amount",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "invalid-local-calendar-date",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "tracking-gap-reversed",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_CONSISTENCY\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": true
+  },
+  {
+    "case": "missing-argument",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "too-many-arguments",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "relative-input",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "relative-output",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "identical-roots",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "output-under-input",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "input-under-output",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "double-leading-slash",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "double-interior-slash",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "dot-segment",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "dotdot-segment",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "trailing-slash",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "missing-input",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "missing-immediate-parent",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "output-is-file",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "output-path-symlink",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "input-path-symlink",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "output-ancestor-symlink",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_ROOT\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": true
+  },
+  {
+    "case": "layout-before-parse",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_LAYOUT\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": true
+  },
+  {
+    "case": "parse-before-value",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "value-before-key",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_VALUE\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": true
+  },
+  {
+    "case": "key-before-reference",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_KEY\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": true
+  },
+  {
+    "case": "reference-before-consistency",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_REFERENCE\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": true
+  },
+  {
+    "case": "empty-root",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_LAYOUT\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": true
+  },
+  {
+    "case": "unexpected-root-file",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_LAYOUT\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": true
+  },
+  {
+    "case": "invalid-root-retailer-name",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_LAYOUT\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": true
+  },
+  {
+    "case": "replace-reserved-file-symlink",
+    "passed": true
+  },
+  {
+    "case": "valid-invalid-valid-rejection",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "valid-invalid-valid-recovery",
+    "passed": true
+  },
+  {
+    "case": "reserved-file-directory-valid",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PUBLISH\n",
+    "exit": 1,
+    "expected": "E_PUBLISH",
+    "passed": true
+  },
+  {
+    "case": "publication-blocker-before-validation-result",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PUBLISH\n",
+    "exit": 1,
+    "expected": "E_PUBLISH",
+    "passed": true
+  },
+  {
+    "case": "retailer-output-directory-symlink",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PUBLISH\n",
+    "exit": 1,
+    "expected": "E_PUBLISH",
+    "passed": true
+  },
+  {
+    "case": "absent-result-root-success",
+    "passed": true
+  },
+  {
+    "case": "absent-result-root-on-rejection",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PARSE\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": true
+  },
+  {
+    "case": "os-publication-denied",
+    "clean_or_unchanged": true,
+    "diagnostic": "OFPR E_PUBLISH\n",
+    "exit": 1,
+    "expected": "E_PUBLISH",
+    "passed": true
+  }
+]

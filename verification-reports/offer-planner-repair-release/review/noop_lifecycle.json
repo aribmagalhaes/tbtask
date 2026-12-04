@@ -1,0 +1,894 @@
+[
+  {
+    "case": "missing-retailer-file",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": false
+  },
+  {
+    "case": "unexpected-entry",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": false
+  },
+  {
+    "case": "retailer-file-is-directory",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": false
+  },
+  {
+    "case": "retailer-file-symlink",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": false
+  },
+  {
+    "case": "campaign-file-missing",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": false
+  },
+  {
+    "case": "campaign-file-extra",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": false
+  },
+  {
+    "case": "campaign-file-symlink",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": false
+  },
+  {
+    "case": "no-campaigns",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": false
+  },
+  {
+    "case": "campaign-directory-file",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": false
+  },
+  {
+    "case": "invalid-utf8",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "unexpected-header",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "missing-header-field",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "duplicate-header-field",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "repeated-header",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "unbalanced-csv-quote",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "quote-in-bare-field",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "quoted-multiline",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "blank-csv-record",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "bad-csv-width",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "duplicate-json-key",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "missing-json-key",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "extra-json-key",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "trailing-json-content",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "nonfinite-json",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "nested-fixed-json-keys",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "duplicate-csv-json-key",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "invalid-csv-json",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "noncanonical-integer",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "noncanonical-decimal",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "required-empty",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "invalid-identifier",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "reserved-id",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "invalid-flag",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "invalid-date",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "invalid-utc-time",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "wrong-local-offset",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "invalid-offer-kind",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "bad-offer-form",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "negative-capacity",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "boolean-integer-limit",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "bad-fraction",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "assignment-zero-probability",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "assignment-odds-outside-bounds",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "oversize-campaign-catalog",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "oversize-offer-catalog",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "oversize-region-catalog",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "duplicate-offer-key",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": false
+  },
+  {
+    "case": "duplicate-newlist-key",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": false
+  },
+  {
+    "case": "duplicate-historical-snapshot",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": false
+  },
+  {
+    "case": "duplicate-assignment-unit",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": false
+  },
+  {
+    "case": "duplicate-send-key",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": false
+  },
+  {
+    "case": "duplicate-order-export-key",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": false
+  },
+  {
+    "case": "disagreeing-order-repeats",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": false
+  },
+  {
+    "case": "merge-cycle",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": false
+  },
+  {
+    "case": "merge-self-edge",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": false
+  },
+  {
+    "case": "unknown-offer-exclusion",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": false
+  },
+  {
+    "case": "unknown-customer-region",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": false
+  },
+  {
+    "case": "missing-alias-terminal",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": false
+  },
+  {
+    "case": "missing-assignment-snapshot",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": false
+  },
+  {
+    "case": "missing-required-season",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": false
+  },
+  {
+    "case": "no-effective-probability",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": false
+  },
+  {
+    "case": "self-exclusion",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": false
+  },
+  {
+    "case": "assignment-wrong-household",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": false
+  },
+  {
+    "case": "zero-matching-treatment-dispatches",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": false
+  },
+  {
+    "case": "nonconsecutive-revisions",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": false
+  },
+  {
+    "case": "impossible-shares",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": false
+  },
+  {
+    "case": "probability-sum",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": false
+  },
+  {
+    "case": "duplicate-booked-id",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": false
+  },
+  {
+    "case": "duplicate-suppression",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": false
+  },
+  {
+    "case": "cross-export-dispatch-conflict",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": false
+  },
+  {
+    "case": "unknown-store-in-order",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": false
+  },
+  {
+    "case": "missing-exchange-month",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": false
+  },
+  {
+    "case": "twice-matched-treated-send",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": false
+  },
+  {
+    "case": "empty-assignment-records",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "observed-through-violation",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": false
+  },
+  {
+    "case": "void-bearing-amount",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "invalid-local-calendar-date",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "tracking-gap-reversed",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_CONSISTENCY",
+    "passed": false
+  },
+  {
+    "case": "missing-argument",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "too-many-arguments",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "relative-input",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "relative-output",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "identical-roots",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "output-under-input",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "input-under-output",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "double-leading-slash",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "double-interior-slash",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "dot-segment",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "dotdot-segment",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "trailing-slash",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "missing-input",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "missing-immediate-parent",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "output-is-file",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "output-path-symlink",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "input-path-symlink",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "output-ancestor-symlink",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_ROOT",
+    "passed": false
+  },
+  {
+    "case": "layout-before-parse",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": false
+  },
+  {
+    "case": "parse-before-value",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "value-before-key",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_VALUE",
+    "passed": false
+  },
+  {
+    "case": "key-before-reference",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_KEY",
+    "passed": false
+  },
+  {
+    "case": "reference-before-consistency",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_REFERENCE",
+    "passed": false
+  },
+  {
+    "case": "empty-root",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": false
+  },
+  {
+    "case": "unexpected-root-file",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": false
+  },
+  {
+    "case": "invalid-root-retailer-name",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_LAYOUT",
+    "passed": false
+  },
+  {
+    "case": "replace-reserved-file-symlink",
+    "passed": false
+  },
+  {
+    "case": "valid-invalid-valid-rejection",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "valid-invalid-valid-recovery",
+    "passed": false
+  },
+  {
+    "case": "reserved-file-directory-valid",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PUBLISH",
+    "passed": false
+  },
+  {
+    "case": "publication-blocker-before-validation-result",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PUBLISH",
+    "passed": false
+  },
+  {
+    "case": "retailer-output-directory-symlink",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PUBLISH",
+    "passed": false
+  },
+  {
+    "case": "absent-result-root-success",
+    "passed": false
+  },
+  {
+    "case": "absent-result-root-on-rejection",
+    "clean_or_unchanged": true,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PARSE",
+    "passed": false
+  },
+  {
+    "case": "os-publication-denied",
+    "clean_or_unchanged": false,
+    "diagnostic": "bwrap: Can't find source path /workspace/scratch/72a8f33a6de4/tmp/ofpr-b08-local.9JYaIs/noop/docs: No such file or directory\n",
+    "exit": 1,
+    "expected": "E_PUBLISH",
+    "passed": false
+  }
+]
