@@ -1,0 +1,114 @@
+{
+    "id": "d1b59914-ec4b-43f4-8cf3-50375dcfdebf",
+    "task_name": "analyze-offer-planner-repair__gM43Apy",
+    "trial_name": "analyze-offer-planner-repair__gM__a8gR9K3",
+    "trial_uri": "file:///home/sandbox/trials/offer-planner-repair-20261202-104553/analyze-results/2026-12-02__10-46-33/analyze-offer-planner-repair__gM__a8gR9K3",
+    "task_id": {
+        "path": "/tmp/harbor-analyze-pd8m2bb6/analyze-offer-planner-repair__gM43Apy"
+    },
+    "source": null,
+    "task_checksum": "aa8620da42f2fb6a4b6a3e21e411ae3a3439e575e3c7cf9276506f6f69c00e55",
+    "config": {
+        "task": {
+            "path": "/tmp/harbor-analyze-pd8m2bb6/analyze-offer-planner-repair__gM43Apy",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "s3_url": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "analyze-offer-planner-repair__gM__a8gR9K3",
+        "trials_dir": "trials/offer-planner-repair-20261202-104553/analyze-results/2026-12-02__10-46-33",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude-code",
+            "import_path": null,
+            "model_name": "sonnet",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "0695de0c-a4f8-493b-b905-865422268949"
+    },
+    "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.334",
+        "model_info": {
+            "name": "sonnet",
+            "provider": null
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 177054,
+        "n_cache_tokens": 141450,
+        "n_output_tokens": 2760,
+        "cost_usd": 0.36223249999999996,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-12-02T10:46:35.036150Z",
+    "finished_at": "2026-12-02T10:47:56.689250Z",
+    "environment_setup": {
+        "started_at": "2026-12-02T10:46:35.448633Z",
+        "finished_at": "2026-12-02T10:46:45.988344Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-02T10:46:45.988422Z",
+        "finished_at": "2026-12-02T10:47:13.839226Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-02T10:47:13.839867Z",
+        "finished_at": "2026-12-02T10:47:45.075276Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-02T10:47:45.504806Z",
+        "finished_at": "2026-12-02T10:47:45.832758Z"
+    },
+    "step_results": null
+}

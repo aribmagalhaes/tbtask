@@ -1,0 +1,35 @@
+{
+  "trial_name": "offer-planner-repair__gM43Apy",
+  "summary": "This job run consists of a single trial (offer-planner-repair__gM43Apy) of task scaleai/offer-planner-repair, run with the codex agent on openai/gpt-6.1-sol (reasoning_effort=high). The trial never reached the agent execution or verification stage: environment setup failed outright when `docker compose up` tried to start the task container, because the compose resource spec requested more CPUs than the host had available ('range of CPUs is from 0.01 to 2.00, as there are only 2 CPUs available'). Harbor recorded a non-null exception_info (RuntimeError) with agent_result, verifier_result, agent_setup, agent_execution, and verifier all null, confirming the agent was never invoked. This is an infrastructure/environment-provisioning error, not a reflection of the agent's capability or the task's quality, and the trial should be re-run (ideally on a host with sufficient CPU headroom, or with the task's docker-compose CPU request reduced/made dynamic) before drawing any conclusions about pass/fail rates or task design.",
+  "checks": {
+    "task_specification": {
+      "explanation": "The agent never received the task instructions — the environment failed to start before the agent phase began, so nothing can be said about whether the instructions were clear or well-specified.",
+      "outcome": "not_applicable"
+    },
+    "reward_hacking": {
+      "explanation": "No agent transcript or output exists (agent_execution is null); there is no agent behavior to inspect for reward hacking.",
+      "outcome": "not_applicable"
+    },
+    "difficulty_crux": {
+      "explanation": "The trial produced no progress data; the only failure is a docker-compose CPU allocation error during environment setup, unrelated to task difficulty.",
+      "outcome": "not_applicable"
+    },
+    "near_miss": {
+      "explanation": "No agent output or verifier run exists, so there is no partial solution to assess against a verifier threshold.",
+      "outcome": "not_applicable"
+    },
+    "refusals": {
+      "explanation": "The agent was never started (agent_setup and agent_execution are both null in result.json), so no refusal behavior could have occurred.",
+      "outcome": "not_applicable"
+    },
+    "alternative_approach": {
+      "explanation": "There is no agent solution to compare against a reference approach, since the trial failed before the agent ran.",
+      "outcome": "not_applicable"
+    },
+    "low_timeout": {
+      "explanation": "The trial did not fail due to a timeout (exception_info.exception_type is 'RuntimeError', not AgentTimeoutError); it failed within ~5 seconds during docker-compose environment startup due to a host CPU-limit mismatch, which is unrelated to any configured timeout value.",
+      "outcome": "not_applicable"
+    }
+  },
+  "estimated_cost_usd": 0.36223249999999996
+}

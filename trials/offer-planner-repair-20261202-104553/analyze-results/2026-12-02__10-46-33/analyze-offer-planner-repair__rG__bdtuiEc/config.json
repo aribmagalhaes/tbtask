@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "/tmp/harbor-analyze-pd8m2bb6/analyze-offer-planner-repair__rG48o5N"
+    },
+    "trial_name": "analyze-offer-planner-repair__rG__bdtuiEc",
+    "trials_dir": "trials/offer-planner-repair-20261202-104553/analyze-results/2026-12-02__10-46-33",
+    "agent": {
+        "name": "claude-code",
+        "model_name": "sonnet"
+    },
+    "job_id": "0695de0c-a4f8-493b-b905-865422268949"
+}

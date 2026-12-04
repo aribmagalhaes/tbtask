@@ -1,0 +1,25 @@
+{
+    "job_name": "offer-planner-repair-20261202-104553",
+    "jobs_dir": "trials/offer-planner-repair-20261202-104553",
+    "n_attempts": 3,
+    "agent_setup_timeout_multiplier": 2.0,
+    "n_concurrent_trials": 3,
+    "agents": [
+        {
+            "name": "codex",
+            "model_name": "openai/gpt-6.1-sol",
+            "kwargs": {
+                "reasoning_effort": "high"
+            },
+            "env": {
+                "OPENAI_API_KEY": "${OPENAI_API_KEY}",
+                "OPENAI_BASE_URL": "http://10.0.2.2:8090/v1"
+            }
+        }
+    ],
+    "tasks": [
+        {
+            "path": "/home/sandbox/tasks/offer-planner-repair"
+        }
+    ]
+}

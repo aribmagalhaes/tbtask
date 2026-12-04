@@ -1,0 +1,23 @@
+=== harbor analyze n-concurrent=5 base=http://10.0.2.2:8091 ===
+
+🔍 Analyzing trial(s)...
+  3/3 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:01:24 0:00:00                         Trial Analyses                         
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━┳━━━━━━┳━━━━━┳━━━━━━━━━━┓
+┃ Trial                         ┃ Pass ┃ Fail ┃ N/A ┃ Cost ($) ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━╇━━━━━━╇━━━━━╇━━━━━━━━━━┩
+│ offer-planner-repair__MZENvqt │ 0    │ 0    │ 7   │ 0.3379   │
+├───────────────────────────────┼──────┼──────┼─────┼──────────┤
+│ offer-planner-repair__gM43Apy │ 0    │ 0    │ 7   │ 0.3622   │
+├───────────────────────────────┼──────┼──────┼─────┼──────────┤
+│ offer-planner-repair__rG48o5N │ 0    │ 1    │ 6   │ 0.3451   │
+└───────────────────────────────┴──────┴──────┴─────┴──────────┘
+Total agent cost: $1.0453
+
+Report: 
+trials/offer-planner-repair-20261202-104553/analyze-results/2026-12-02__10-46-33
+/analysis.json
+Inspect with `harbor view 
+trials/offer-planner-repair-20261202-104553/analyze-results` — two ways to read 
+the analysis:
+  1. Open the analyzed job → a trial's Analysis tab.
+  2. Open this job → a trial's Artifacts tab (analysis.json).

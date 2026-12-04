@@ -1,0 +1,41 @@
+{
+    "id": "fcd98edf-dbd9-4d2f-b32f-b63d90d939d3",
+    "started_at": "2026-12-02T10:46:01.547175",
+    "updated_at": "2026-12-02T10:46:09.962824",
+    "finished_at": "2026-12-02T10:46:09.962824",
+    "n_total_trials": 3,
+    "stats": {
+        "n_completed_trials": 3,
+        "n_errored_trials": 3,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "codex__gpt-6.1-sol__adhoc": {
+                "n_trials": 0,
+                "n_errors": 3,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {
+                    "2": 0.0
+                },
+                "reward_stats": {},
+                "exception_stats": {
+                    "RuntimeError": [
+                        "offer-planner-repair__gM43Apy",
+                        "offer-planner-repair__MZENvqt",
+                        "offer-planner-repair__rG48o5N"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

@@ -1,0 +1,33 @@
+{
+  "summary": "Only one trial was provided (offer-planner-repair__MZENvqt, agent: codex/gpt-6.1-sol). It never reached the agent or verifier stage: environment setup failed with a Docker Compose error — 'range of CPUs is from 0.01 to 2.00, as there are only 2 CPUs available' — while starting the main service container, 6 seconds after the trial started. exception_info is a non-null RuntimeError (not AgentTimeoutError), agent_result and verifier_result are both null, and agent_setup/agent_execution/verifier are all null, confirming this is a pure infrastructure failure, not a genuine agent pass/fail. No task-quality conclusions can be drawn from this trial; it should be excluded from any aggregate task-quality analysis and re-run on a host with sufficient CPU capacity (the container's requested CPU limit exceeds the 2 CPUs available on the execution host).",
+  "checks": {
+    "task_specification": {
+      "outcome": "not_applicable",
+      "explanation": "The agent never started (environment setup failed before agent handoff), so there is no agent behavior to evaluate against the task instructions."
+    },
+    "reward_hacking": {
+      "outcome": "not_applicable",
+      "explanation": "No agent execution occurred (agent_execution is null), so there is no transcript or output to check for reward hacking."
+    },
+    "difficulty_crux": {
+      "outcome": "not_applicable",
+      "explanation": "The trial failed during Docker environment setup (CPU allocation error on the host), not due to any task difficulty encountered by the agent. No agent attempt exists to assess."
+    },
+    "near_miss": {
+      "outcome": "not_applicable",
+      "explanation": "No verifier run occurred (verifier_result is null), so there is no partial-progress or scoring data to assess for a near-miss pattern."
+    },
+    "refusals": {
+      "outcome": "not_applicable",
+      "explanation": "No agent transcript exists; the agent never received the task instructions, so no refusal behavior could have occurred."
+    },
+    "alternative_approach": {
+      "outcome": "not_applicable",
+      "explanation": "No agent solution was produced to compare against the verifier's expected approach."
+    },
+    "low_timeout": {
+      "outcome": "not_applicable",
+      "explanation": "The trial failed in ~6 seconds during environment setup due to an infrastructure error (insufficient host CPUs for the configured container limit), not due to hitting any agent or verifier timeout."
+    }
+  }
+}

@@ -1,0 +1,48 @@
+[harbor_session_patch] installed: one persistent exec session per user
+[harbor_gpu_patch] installed (DockerEnvironment.gpus=True + nvidia device reservation)
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+[harbor_session_patch] fallback to one-shot exec (_ChannelDead: )
+  3/3 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:07 0:00:00
+adhoc • codex • gpt-6.1-sol
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃ Pass@2 ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━┩
+│      0 │          3 │ 0.000 │  0.000 │
+└────────┴────────────┴───────┴────────┘
+
+┏━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Exception    ┃ Count ┃
+┡━━━━━━━━━━━━━━╇━━━━━━━┩
+│ RuntimeError │     3 │
+└──────────────┴───────┘
+
+Job Info
+Total runtime: 8s
+Results written to 
+trials/offer-planner-repair-20261202-104553/offer-planner-repair-20261202-104553
+/result.json
+Inspect results by running `harbor view 
+trials/offer-planner-repair-20261202-104553`
+Share results by running `harbor upload 
+trials/offer-planner-repair-20261202-104553/offer-planner-repair-20261202-104553
+`
+

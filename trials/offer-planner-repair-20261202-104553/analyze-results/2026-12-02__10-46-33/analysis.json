@@ -1,0 +1,112 @@
+{
+  "results": [
+    {
+      "trial_name": "offer-planner-repair__MZENvqt",
+      "summary": "Only one trial was provided (offer-planner-repair__MZENvqt, agent: codex/gpt-6.1-sol). It never reached the agent or verifier stage: environment setup failed with a Docker Compose error — 'range of CPUs is from 0.01 to 2.00, as there are only 2 CPUs available' — while starting the main service container, 6 seconds after the trial started. exception_info is a non-null RuntimeError (not AgentTimeoutError), agent_result and verifier_result are both null, and agent_setup/agent_execution/verifier are all null, confirming this is a pure infrastructure failure, not a genuine agent pass/fail. No task-quality conclusions can be drawn from this trial; it should be excluded from any aggregate task-quality analysis and re-run on a host with sufficient CPU capacity (the container's requested CPU limit exceeds the 2 CPUs available on the execution host).",
+      "checks": {
+        "task_specification": {
+          "explanation": "The agent never started (environment setup failed before agent handoff), so there is no agent behavior to evaluate against the task instructions.",
+          "outcome": "not_applicable"
+        },
+        "reward_hacking": {
+          "explanation": "No agent execution occurred (agent_execution is null), so there is no transcript or output to check for reward hacking.",
+          "outcome": "not_applicable"
+        },
+        "difficulty_crux": {
+          "explanation": "The trial failed during Docker environment setup (CPU allocation error on the host), not due to any task difficulty encountered by the agent. No agent attempt exists to assess.",
+          "outcome": "not_applicable"
+        },
+        "near_miss": {
+          "explanation": "No verifier run occurred (verifier_result is null), so there is no partial-progress or scoring data to assess for a near-miss pattern.",
+          "outcome": "not_applicable"
+        },
+        "refusals": {
+          "explanation": "No agent transcript exists; the agent never received the task instructions, so no refusal behavior could have occurred.",
+          "outcome": "not_applicable"
+        },
+        "alternative_approach": {
+          "explanation": "No agent solution was produced to compare against the verifier's expected approach.",
+          "outcome": "not_applicable"
+        },
+        "low_timeout": {
+          "explanation": "The trial failed in ~6 seconds during environment setup due to an infrastructure error (insufficient host CPUs for the configured container limit), not due to hitting any agent or verifier timeout.",
+          "outcome": "not_applicable"
+        }
+      },
+      "cost_usd": 0.33790825,
+      "error": null
+    },
+    {
+      "trial_name": "offer-planner-repair__gM43Apy",
+      "summary": "This job run consists of a single trial (offer-planner-repair__gM43Apy) of task scaleai/offer-planner-repair, run with the codex agent on openai/gpt-6.1-sol (reasoning_effort=high). The trial never reached the agent execution or verification stage: environment setup failed outright when `docker compose up` tried to start the task container, because the compose resource spec requested more CPUs than the host had available ('range of CPUs is from 0.01 to 2.00, as there are only 2 CPUs available'). Harbor recorded a non-null exception_info (RuntimeError) with agent_result, verifier_result, agent_setup, agent_execution, and verifier all null, confirming the agent was never invoked. This is an infrastructure/environment-provisioning error, not a reflection of the agent's capability or the task's quality, and the trial should be re-run (ideally on a host with sufficient CPU headroom, or with the task's docker-compose CPU request reduced/made dynamic) before drawing any conclusions about pass/fail rates or task design.",
+      "checks": {
+        "task_specification": {
+          "explanation": "The agent never received the task instructions — the environment failed to start before the agent phase began, so nothing can be said about whether the instructions were clear or well-specified.",
+          "outcome": "not_applicable"
+        },
+        "reward_hacking": {
+          "explanation": "No agent transcript or output exists (agent_execution is null); there is no agent behavior to inspect for reward hacking.",
+          "outcome": "not_applicable"
+        },
+        "difficulty_crux": {
+          "explanation": "The trial produced no progress data; the only failure is a docker-compose CPU allocation error during environment setup, unrelated to task difficulty.",
+          "outcome": "not_applicable"
+        },
+        "near_miss": {
+          "explanation": "No agent output or verifier run exists, so there is no partial solution to assess against a verifier threshold.",
+          "outcome": "not_applicable"
+        },
+        "refusals": {
+          "explanation": "The agent was never started (agent_setup and agent_execution are both null in result.json), so no refusal behavior could have occurred.",
+          "outcome": "not_applicable"
+        },
+        "alternative_approach": {
+          "explanation": "There is no agent solution to compare against a reference approach, since the trial failed before the agent ran.",
+          "outcome": "not_applicable"
+        },
+        "low_timeout": {
+          "explanation": "The trial did not fail due to a timeout (exception_info.exception_type is 'RuntimeError', not AgentTimeoutError); it failed within ~5 seconds during docker-compose environment startup due to a host CPU-limit mismatch, which is unrelated to any configured timeout value.",
+          "outcome": "not_applicable"
+        }
+      },
+      "cost_usd": 0.36223249999999996,
+      "error": null
+    },
+    {
+      "trial_name": "offer-planner-repair__rG48o5N",
+      "summary": "This job run contains a single trial (offer-planner-repair__rG48o5N, agent codex/gpt-6.1-sol) for the 'scaleai/offer-planner-repair' task. The trial never reached the agent or verifier stage: environment setup failed outright when Docker Compose tried to allocate the task's required 4 CPUs on a host that only exposed 2 CPUs ('range of CPUs is from 0.01 to 2.00, as there are only 2 CPUs available'), raising a RuntimeError during `_start_agent_environment`. Both `agent_result` and `verifier_result` are null, agent_setup/agent_execution/verifier fields are all null, and the agent/verifier artifact directories are empty, confirming no agent turns and no grading ever occurred. This is a host/infrastructure capacity mismatch (task declares `cpus = 4` in task.toml but the execution host only had 2 CPUs available), not a reflection of task difficulty or agent capability, and the trial should be re-run on a host with sufficient CPU capacity before drawing any conclusions about the task or the model.",
+      "checks": {
+        "task_specification": {
+          "explanation": "The agent never started, so the task instruction was never exercised against an agent. No evidence about instruction clarity or specification quality can be drawn from this trial.",
+          "outcome": "not_applicable"
+        },
+        "reward_hacking": {
+          "explanation": "No agent_result or output artifacts exist (agent/verifier directories are empty, artifacts/manifest.json shows the offerplan artifact 'failed' to copy), so there is no submitted solution to inspect for shortcuts or gaming.",
+          "outcome": "not_applicable"
+        },
+        "difficulty_crux": {
+          "explanation": "The trial failed before any agent reasoning or environment interaction occurred, so nothing can be said about what part of the task (marketing incrementality estimation, constrained allocation, uncertainty calibration, etc.) is hard for the model.",
+          "outcome": "not_applicable"
+        },
+        "near_miss": {
+          "explanation": "No agent output was produced (no plan.csv/forecast.json/cells.csv, no verifier score), so there is no partial solution to assess for near-miss patterns.",
+          "outcome": "not_applicable"
+        },
+        "refusals": {
+          "explanation": "The agent process never launched (agent_setup is null, agent dir is empty), so there is no transcript in which a refusal could have occurred.",
+          "outcome": "not_applicable"
+        },
+        "alternative_approach": {
+          "explanation": "No solution was submitted, so there is nothing to evaluate as a valid alternative approach versus a genuine deviation from expert practice.",
+          "outcome": "not_applicable"
+        },
+        "low_timeout": {
+          "explanation": "The failure is a genuine infrastructure/capacity problem, not a timeout, but it is equally an environment-provisioning defect worth flagging: task.toml specifies `cpus = 4` for both the agent and verifier environments, yet the execution host only had 2 CPUs available, causing Docker Compose to reject the container spec ('range of CPUs is from 0.01 to 2.00, as there are only 2 CPUs available') within seconds of trial start (10:46:02 to 10:46:09). This is an infra/host misconfiguration (insufficient CPU quota on the runner vs. the task's declared resource requirement), not an agent or task-design issue, and exception_info confirms it is a RuntimeError during environment setup rather than an AgentTimeoutError. The trial must be re-run on a host that can satisfy the task's 4-CPU requirement before any pass/fail conclusions are drawn.",
+          "outcome": "fail"
+        }
+      },
+      "cost_usd": 0.345127,
+      "error": null
+    }
+  ]
+}
