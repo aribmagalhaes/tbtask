@@ -1,0 +1,34 @@
+{
+  "contract_version": 1,
+  "paths": {
+    "executable": "/app/offerplan/bin/offerplan",
+    "inputs": "/app/retailers",
+    "results": "/app/results"
+  },
+  "limits": {
+    "agent_seconds": 28800,
+    "graded_valid_invocation_seconds": 3600,
+    "grader_seconds": 9000,
+    "cpu_cores": 4,
+    "memory_bytes": 8000000000
+  },
+  "retailers": {
+    "hidden_count": 24,
+    "maximum_customers": 2000000,
+    "maximum_campaigns": 60,
+    "maximum_offers": 40,
+    "maximum_regions": 6
+  },
+  "profit": {
+    "window_weeks": 12,
+    "maximum_return_lag_days": 60,
+    "plan_floor": [97, 100],
+    "benchmark_gap_ceiling": [1, 200]
+  },
+  "forecast": {
+    "nominal_coverage": [9, 10],
+    "coverage_floor": [43, 50],
+    "coverage_ceiling": [47, 50],
+    "width_multiplier_ceiling": [3, 2]
+  }
+}

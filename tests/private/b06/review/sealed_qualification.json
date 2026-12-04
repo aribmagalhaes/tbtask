@@ -1,0 +1,1366 @@
+{
+  "checks": {
+    "case_count": true,
+    "certificates": true,
+    "determinism": true,
+    "launcher_resource": true,
+    "reference_analytical_width": true,
+    "reference_interval_coverage": true,
+    "reference_profit": true
+  },
+  "coverage": "91/101",
+  "coverage_hit_count": 91,
+  "cpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "elapsed_seconds": 333.8538453950023,
+  "files": 2424,
+  "intervals": 101,
+  "launch_seconds": 224.77025806500023,
+  "pack_k_witnesses": {
+    "affected_customers": [
+      "c0000001",
+      "c0000002"
+    ],
+    "best_values": [
+      "5187389/81250",
+      "13228681/162500",
+      "19327/270"
+    ],
+    "budget_first_ratio": "162629/193270",
+    "budgets": [
+      294,
+      295,
+      363
+    ],
+    "only_input_difference": "limits.json",
+    "postal_binding": true,
+    "push_binding": true,
+    "quota_binding": true,
+    "risk_binding": true,
+    "slack_used_cents": 342
+  },
+  "peak_child_rss_kib": 1456068,
+  "retailers": [
+    {
+      "analytical_width": 234320,
+      "forecasts": {
+        "r01/o005": {
+          "high_cents": 1382732,
+          "hit": true,
+          "low_cents": 1323734,
+          "point_cents": 1353233,
+          "profit": "13554"
+        },
+        "r02/o003": {
+          "high_cents": 1609932,
+          "hit": true,
+          "low_cents": 1552934,
+          "point_cents": 1581433,
+          "profit": "15729"
+        },
+        "total": {
+          "high_cents": 2971001,
+          "hit": true,
+          "low_cents": 2898331,
+          "point_cents": 2934666,
+          "profit": "29283"
+        }
+      },
+      "id": "r4b515c184dd1aaba5cede5",
+      "lower": "29283",
+      "pack": "V",
+      "profit_ratio": "1",
+      "reference_profit": "29283",
+      "seed": 312200,
+      "shape": {
+        "budgets": {
+          "limit": 60900,
+          "used": 60900
+        },
+        "campaigns": 8,
+        "cap_usage": {
+          "email": 300,
+          "post": 0,
+          "push": 300
+        },
+        "customers": 3504,
+        "offers": 5,
+        "regions": 2,
+        "sends": 600,
+        "targets": 1200
+      },
+      "upper": "29283",
+      "width": 188666
+    },
+    {
+      "analytical_width": 201046,
+      "forecasts": {
+        "r01/o002": {
+          "high_cents": 1635321,
+          "hit": true,
+          "low_cents": 1591141,
+          "point_cents": 1613231,
+          "profit": "16071"
+        },
+        "r02/o001": {
+          "high_cents": 1404007,
+          "hit": true,
+          "low_cents": 1343603,
+          "point_cents": 1373805,
+          "profit": "13716"
+        },
+        "total": {
+          "high_cents": 3026825,
+          "hit": true,
+          "low_cents": 2947247,
+          "point_cents": 2987036,
+          "profit": "29787"
+        }
+      },
+      "id": "r40773734ff64625806dbe0",
+      "lower": "29787",
+      "pack": "V",
+      "profit_ratio": "1",
+      "reference_profit": "29787",
+      "seed": 312208,
+      "shape": {
+        "budgets": {
+          "limit": 42000,
+          "used": 42000
+        },
+        "campaigns": 8,
+        "cap_usage": {
+          "email": 300,
+          "post": 0,
+          "push": 300
+        },
+        "customers": 3504,
+        "offers": 5,
+        "regions": 2,
+        "sends": 600,
+        "targets": 1200
+      },
+      "upper": "29787",
+      "width": 184162
+    },
+    {
+      "analytical_width": 195362,
+      "forecasts": {
+        "r01/o003": {
+          "high_cents": 1627474,
+          "hit": true,
+          "low_cents": 1563220,
+          "point_cents": 1595347,
+          "profit": "16128"
+        },
+        "r02/o002": {
+          "high_cents": 1409797,
+          "hit": true,
+          "low_cents": 1371021,
+          "point_cents": 1390409,
+          "profit": "13893"
+        },
+        "total": {
+          "high_cents": 3027367,
+          "hit": true,
+          "low_cents": 2944145,
+          "point_cents": 2985756,
+          "profit": "30021"
+        }
+      },
+      "id": "r0ee82d5545c258e3a5dfbb",
+      "lower": "30021",
+      "pack": "V",
+      "profit_ratio": "1",
+      "reference_profit": "30021",
+      "seed": 312216,
+      "shape": {
+        "budgets": {
+          "limit": 49800,
+          "used": 49800
+        },
+        "campaigns": 8,
+        "cap_usage": {
+          "email": 300,
+          "post": 0,
+          "push": 300
+        },
+        "customers": 3504,
+        "offers": 5,
+        "regions": 2,
+        "sends": 600,
+        "targets": 1200
+      },
+      "upper": "30021",
+      "width": 186252
+    },
+    {
+      "analytical_width": 258,
+      "forecasts": {
+        "r01/o002": {
+          "high_cents": 2290,
+          "hit": true,
+          "low_cents": 2262,
+          "point_cents": 2276,
+          "profit": "2279/100"
+        },
+        "r01/o004": {
+          "high_cents": 3112,
+          "hit": true,
+          "low_cents": 3052,
+          "point_cents": 3082,
+          "profit": "613/20"
+        },
+        "r02/o004": {
+          "high_cents": 2312,
+          "hit": true,
+          "low_cents": 2258,
+          "point_cents": 2285,
+          "profit": "2889/125"
+        },
+        "total": {
+          "high_cents": 7679,
+          "hit": true,
+          "low_cents": 7607,
+          "point_cents": 7643,
+          "profit": "9569/125"
+        }
+      },
+      "id": "r1e99ee470eb15fe94cd514",
+      "lower": "9569/125",
+      "pack": "A",
+      "profit_ratio": "1",
+      "reference_profit": "9569/125",
+      "seed": 312201,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {
+          "arms": 3,
+          "campaign": "k020",
+          "probability_blocks": {
+            "g1": 2,
+            "g2": 2
+          },
+          "unadjusted": -86.91028681541576,
+          "within_stratum": {
+            "g1": 22.705910973084883,
+            "g2": 22.872651256206154
+          }
+        },
+        "sends": 3
+      },
+      "upper": "9569/125",
+      "width": 214
+    },
+    {
+      "analytical_width": 262,
+      "forecasts": {
+        "r01/o003": {
+          "high_cents": 2951,
+          "hit": true,
+          "low_cents": 2911,
+          "point_cents": 2931,
+          "profit": "733187/25000"
+        },
+        "r01/o004": {
+          "high_cents": 1518,
+          "hit": true,
+          "low_cents": 1474,
+          "point_cents": 1496,
+          "profit": "372/25"
+        },
+        "r02/o001": {
+          "high_cents": 2433,
+          "hit": true,
+          "low_cents": 2377,
+          "point_cents": 2405,
+          "profit": "32509/1350"
+        },
+        "total": {
+          "high_cents": 6881,
+          "hit": true,
+          "low_cents": 6783,
+          "point_cents": 6832,
+          "profit": "46094549/675000"
+        }
+      },
+      "id": "r66b3077b90fd0e6c1811cb",
+      "lower": "46094549/675000",
+      "pack": "A",
+      "profit_ratio": "1",
+      "reference_profit": "46094549/675000",
+      "seed": 312209,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {
+          "arms": 3,
+          "campaign": "k020",
+          "probability_blocks": {
+            "g1": 2,
+            "g2": 2
+          },
+          "unadjusted": -84.50020061601168,
+          "within_stratum": {
+            "g1": 27.672358070500934,
+            "g2": 27.710458082513583
+          }
+        },
+        "sends": 3
+      },
+      "upper": "46094549/675000",
+      "width": 238
+    },
+    {
+      "analytical_width": 184,
+      "forecasts": {
+        "r01/o001": {
+          "high_cents": 3105,
+          "hit": true,
+          "low_cents": 3059,
+          "point_cents": 3082,
+          "profit": "1227/40"
+        },
+        "r01/o002": {
+          "high_cents": 1457,
+          "hit": true,
+          "low_cents": 1435,
+          "point_cents": 1446,
+          "profit": "361/25"
+        },
+        "r02/o001": {
+          "high_cents": 3210,
+          "hit": true,
+          "low_cents": 3172,
+          "point_cents": 3191,
+          "profit": "20679/650"
+        },
+        "total": {
+          "high_cents": 7748,
+          "hit": true,
+          "low_cents": 7690,
+          "point_cents": 7719,
+          "profit": "40003/520"
+        }
+      },
+      "id": "r87a6367642df2982b36503",
+      "lower": "40003/520",
+      "pack": "A",
+      "profit_ratio": "1",
+      "reference_profit": "40003/520",
+      "seed": 312217,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {
+          "arms": 3,
+          "campaign": "k020",
+          "probability_blocks": {
+            "g1": 2,
+            "g2": 2
+          },
+          "unadjusted": -95.2960687159524,
+          "within_stratum": {
+            "g1": 14.378256013745727,
+            "g2": 14.570836004363628
+          }
+        },
+        "sends": 3
+      },
+      "upper": "40003/520",
+      "width": 164
+    },
+    {
+      "analytical_width": 472,
+      "forecasts": {
+        "r01/o002": {
+          "high_cents": 2713,
+          "hit": true,
+          "low_cents": 2627,
+          "point_cents": 2670,
+          "profit": "5327/200"
+        },
+        "r01/o004": {
+          "high_cents": 2181,
+          "hit": false,
+          "low_cents": 2113,
+          "point_cents": 2147,
+          "profit": "873/40"
+        },
+        "r02/o001": {
+          "high_cents": 2004,
+          "hit": true,
+          "low_cents": 1902,
+          "point_cents": 1953,
+          "profit": "6284/325"
+        },
+        "total": {
+          "high_cents": 6854,
+          "hit": true,
+          "low_cents": 6686,
+          "point_cents": 6770,
+          "profit": "44067/650"
+        }
+      },
+      "id": "rf570bc9c4817a293122e2a",
+      "lower": "44067/650",
+      "pack": "H",
+      "profit_ratio": "1",
+      "reference_profit": "44067/650",
+      "seed": 312202,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {
+          "shared_post_capacity_households": 1,
+          "spillover_and_joint_penalty": "-306/25",
+          "two_hop_merge_chains": 2134
+        },
+        "sends": 4
+      },
+      "upper": "44067/650",
+      "width": 424
+    },
+    {
+      "analytical_width": 560,
+      "forecasts": {
+        "r01/o003": {
+          "high_cents": 1429,
+          "hit": true,
+          "low_cents": 1309,
+          "point_cents": 1369,
+          "profit": "172531/12500"
+        },
+        "r01/o004": {
+          "high_cents": 1886,
+          "hit": true,
+          "low_cents": 1814,
+          "point_cents": 1850,
+          "profit": "93/5"
+        },
+        "r02/o004": {
+          "high_cents": 3149,
+          "hit": true,
+          "low_cents": 3025,
+          "point_cents": 3087,
+          "profit": "30943/1000"
+        },
+        "total": {
+          "high_cents": 6396,
+          "hit": true,
+          "low_cents": 6216,
+          "point_cents": 6306,
+          "profit": "1583637/25000"
+        }
+      },
+      "id": "r7100b43704795a727d7401",
+      "lower": "1583637/25000",
+      "pack": "H",
+      "profit_ratio": "1",
+      "reference_profit": "1583637/25000",
+      "seed": 312210,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {
+          "shared_post_capacity_households": 1,
+          "spillover_and_joint_penalty": "-39/4",
+          "two_hop_merge_chains": 2134
+        },
+        "sends": 3
+      },
+      "upper": "1583637/25000",
+      "width": 496
+    },
+    {
+      "analytical_width": 574,
+      "forecasts": {
+        "r01/o003": {
+          "high_cents": 2264,
+          "hit": true,
+          "low_cents": 2170,
+          "point_cents": 2217,
+          "profit": "552437/25000"
+        },
+        "r01/o004": {
+          "high_cents": 3020,
+          "hit": true,
+          "low_cents": 2942,
+          "point_cents": 2981,
+          "profit": "2981/100"
+        },
+        "r02/o001": {
+          "high_cents": 2800,
+          "hit": true,
+          "low_cents": 2662,
+          "point_cents": 2731,
+          "profit": "18469/675"
+        },
+        "total": {
+          "high_cents": 8024,
+          "hit": true,
+          "low_cents": 7834,
+          "point_cents": 7929,
+          "profit": "53506549/675000"
+        }
+      },
+      "id": "rbf3586d40319d1d933f25e",
+      "lower": "53506549/675000",
+      "pack": "H",
+      "profit_ratio": "1",
+      "reference_profit": "53506549/675000",
+      "seed": 312218,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {
+          "shared_post_capacity_households": 1,
+          "spillover_and_joint_penalty": "-741/50",
+          "two_hop_merge_chains": 2134
+        },
+        "sends": 3
+      },
+      "upper": "53506549/675000",
+      "width": 500
+    },
+    {
+      "analytical_width": 422,
+      "forecasts": {
+        "r01/o002": {
+          "high_cents": 3072,
+          "hit": true,
+          "low_cents": 3002,
+          "point_cents": 3037,
+          "profit": "3041/100"
+        },
+        "r01/o004": {
+          "high_cents": 3468,
+          "hit": true,
+          "low_cents": 3362,
+          "point_cents": 3415,
+          "profit": "3367/100"
+        },
+        "r02/o001": {
+          "high_cents": 3548,
+          "hit": true,
+          "low_cents": 3492,
+          "point_cents": 3520,
+          "profit": "47629/1350"
+        },
+        "total": {
+          "high_cents": 10047,
+          "hit": true,
+          "low_cents": 9897,
+          "point_cents": 9972,
+          "profit": "134137/1350"
+        }
+      },
+      "id": "r49c3e80f47f284c976f4ff",
+      "lower": "134137/1350",
+      "pack": "W",
+      "profit_ratio": "1",
+      "reference_profit": "134137/1350",
+      "seed": 312203,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {
+          "early_uplift_cents": 600,
+          "fold_utc_offsets": [
+            "-240",
+            "-300"
+          ],
+          "late_returns": 648,
+          "negative_long_window": "-55067/2700"
+        },
+        "sends": 3
+      },
+      "upper": "134137/1350",
+      "width": 382
+    },
+    {
+      "analytical_width": 528,
+      "forecasts": {
+        "r01/o003": {
+          "high_cents": 1758,
+          "hit": true,
+          "low_cents": 1660,
+          "point_cents": 1709,
+          "profit": "434937/25000"
+        },
+        "r01/o004": {
+          "high_cents": 3260,
+          "hit": false,
+          "low_cents": 3144,
+          "point_cents": 3202,
+          "profit": "1633/50"
+        },
+        "r02/o004": {
+          "high_cents": 2319,
+          "hit": true,
+          "low_cents": 2237,
+          "point_cents": 2278,
+          "profit": "30129/1300"
+        },
+        "total": {
+          "high_cents": 7283,
+          "hit": false,
+          "low_cents": 7095,
+          "point_cents": 7189,
+          "profit": "23800931/325000"
+        }
+      },
+      "id": "r21255a1f5c22194512d67a",
+      "lower": "23800931/325000",
+      "pack": "W",
+      "profit_ratio": "1",
+      "reference_profit": "23800931/325000",
+      "seed": 312211,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {
+          "early_uplift_cents": 600,
+          "fold_utc_offsets": [
+            "-240",
+            "-300"
+          ],
+          "late_returns": 648,
+          "negative_long_window": "-7764/325"
+        },
+        "sends": 3
+      },
+      "upper": "23800931/325000",
+      "width": 484
+    },
+    {
+      "analytical_width": 438,
+      "forecasts": {
+        "r01/o002": {
+          "high_cents": 3037,
+          "hit": true,
+          "low_cents": 2961,
+          "point_cents": 2999,
+          "profit": "2987/100"
+        },
+        "r01/o004": {
+          "high_cents": 3215,
+          "hit": true,
+          "low_cents": 3087,
+          "point_cents": 3151,
+          "profit": "619/20"
+        },
+        "r02/o001": {
+          "high_cents": 3184,
+          "hit": true,
+          "low_cents": 3126,
+          "point_cents": 3155,
+          "profit": "15827/500"
+        },
+        "total": {
+          "high_cents": 9378,
+          "hit": true,
+          "low_cents": 9232,
+          "point_cents": 9305,
+          "profit": "46237/500"
+        }
+      },
+      "id": "r0f52619cbcd27f88805585",
+      "lower": "46237/500",
+      "pack": "W",
+      "profit_ratio": "1",
+      "reference_profit": "46237/500",
+      "seed": 312219,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {
+          "early_uplift_cents": 600,
+          "fold_utc_offsets": [
+            "-240",
+            "-300"
+          ],
+          "late_returns": 648,
+          "negative_long_window": "-532/25"
+        },
+        "sends": 3
+      },
+      "upper": "46237/500",
+      "width": 408
+    },
+    {
+      "analytical_width": 422,
+      "forecasts": {
+        "r01/o001": {
+          "high_cents": 3011,
+          "hit": true,
+          "low_cents": 2951,
+          "point_cents": 2981,
+          "profit": "5997/200"
+        },
+        "r01/o003": {
+          "high_cents": 3040,
+          "hit": true,
+          "low_cents": 2952,
+          "point_cents": 2996,
+          "profit": "739937/25000"
+        },
+        "r02/o004": {
+          "high_cents": 2081,
+          "hit": true,
+          "low_cents": 2005,
+          "point_cents": 2043,
+          "profit": "2549/125"
+        },
+        "total": {
+          "high_cents": 8087,
+          "hit": true,
+          "low_cents": 7953,
+          "point_cents": 8020,
+          "profit": "999681/12500"
+        }
+      },
+      "id": "r08a45e9a3afb5908e01e9e",
+      "lower": "999681/12500",
+      "pack": "C",
+      "profit_ratio": "1",
+      "reference_profit": "999681/12500",
+      "seed": 312204,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {
+          "abuse_snapshots": 54,
+          "common_sale_weeks": 1,
+          "extra_channel_dispatches": 49,
+          "leaked": 49,
+          "staff": 1271
+        },
+        "sends": 3
+      },
+      "upper": "999681/12500",
+      "width": 358
+    },
+    {
+      "analytical_width": 342,
+      "forecasts": {
+        "r01/o001": {
+          "high_cents": 1801,
+          "hit": true,
+          "low_cents": 1739,
+          "point_cents": 1770,
+          "profit": "141/8"
+        },
+        "r01/o002": {
+          "high_cents": 2572,
+          "hit": true,
+          "low_cents": 2524,
+          "point_cents": 2548,
+          "profit": "631/25"
+        },
+        "r02/o004": {
+          "high_cents": 3451,
+          "hit": true,
+          "low_cents": 3377,
+          "point_cents": 3414,
+          "profit": "9287/270"
+        },
+        "total": {
+          "high_cents": 7786,
+          "hit": true,
+          "low_cents": 7678,
+          "point_cents": 7732,
+          "profit": "417211/5400"
+        }
+      },
+      "id": "r3dcce23d3d187505541f18",
+      "lower": "417211/5400",
+      "pack": "C",
+      "profit_ratio": "1",
+      "reference_profit": "417211/5400",
+      "seed": 312212,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {
+          "abuse_snapshots": 54,
+          "common_sale_weeks": 1,
+          "extra_channel_dispatches": 49,
+          "leaked": 49,
+          "staff": 1271
+        },
+        "sends": 3
+      },
+      "upper": "417211/5400",
+      "width": 292
+    },
+    {
+      "analytical_width": 404,
+      "forecasts": {
+        "r01/o002": {
+          "high_cents": 2557,
+          "hit": true,
+          "low_cents": 2509,
+          "point_cents": 2533,
+          "profit": "511/20"
+        },
+        "r01/o004": {
+          "high_cents": 3285,
+          "hit": true,
+          "low_cents": 3179,
+          "point_cents": 3232,
+          "profit": "3231/100"
+        },
+        "r02/o001": {
+          "high_cents": 3168,
+          "hit": true,
+          "low_cents": 3104,
+          "point_cents": 3136,
+          "profit": "8087/260"
+        },
+        "total": {
+          "high_cents": 8974,
+          "hit": true,
+          "low_cents": 8828,
+          "point_cents": 8901,
+          "profit": "115653/1300"
+        }
+      },
+      "id": "r0b8744039eb2e4029355af",
+      "lower": "115653/1300",
+      "pack": "C",
+      "profit_ratio": "1",
+      "reference_profit": "115653/1300",
+      "seed": 312220,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {
+          "abuse_snapshots": 54,
+          "common_sale_weeks": 1,
+          "extra_channel_dispatches": 53,
+          "leaked": 53,
+          "staff": 1271
+        },
+        "sends": 3
+      },
+      "upper": "115653/1300",
+      "width": 364
+    },
+    {
+      "analytical_width": 430,
+      "forecasts": {
+        "r01/o001": {
+          "high_cents": 2806,
+          "hit": true,
+          "low_cents": 2740,
+          "point_cents": 2773,
+          "profit": "5561/200"
+        },
+        "r01/o003": {
+          "high_cents": 2774,
+          "hit": true,
+          "low_cents": 2682,
+          "point_cents": 2728,
+          "profit": "672437/25000"
+        },
+        "r02/o001": {
+          "high_cents": 2598,
+          "hit": true,
+          "low_cents": 2516,
+          "point_cents": 2557,
+          "profit": "16739/650"
+        },
+        "total": {
+          "high_cents": 8130,
+          "hit": true,
+          "low_cents": 7986,
+          "point_cents": 8058,
+          "profit": "13073903/162500"
+        }
+      },
+      "id": "ra513de6c0c2fb958293b36",
+      "lower": "13073903/162500",
+      "pack": "N",
+      "profit_ratio": "1",
+      "reference_profit": "13073903/162500",
+      "seed": 312205,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {
+          "known_repeat_and_fatigue_contexts": 4,
+          "maximum_offer_effect": "5561/200",
+          "minimum_offer_effect": "-2963/200",
+          "most_negative_fatigue_interaction": "-627/50"
+        },
+        "sends": 3
+      },
+      "upper": "13073903/162500",
+      "width": 384
+    },
+    {
+      "analytical_width": 440,
+      "forecasts": {
+        "r01/o003": {
+          "high_cents": 2844,
+          "hit": false,
+          "low_cents": 2754,
+          "point_cents": 2799,
+          "profit": "712687/25000"
+        },
+        "r01/o004": {
+          "high_cents": 2628,
+          "hit": true,
+          "low_cents": 2550,
+          "point_cents": 2589,
+          "profit": "1309/50"
+        },
+        "r02/o004": {
+          "high_cents": 1892,
+          "hit": true,
+          "low_cents": 1828,
+          "point_cents": 1860,
+          "profit": "9249/500"
+        },
+        "total": {
+          "high_cents": 7319,
+          "hit": true,
+          "low_cents": 7177,
+          "point_cents": 7248,
+          "profit": "1829637/25000"
+        }
+      },
+      "id": "r5ac04b44b3caef82ad0d56",
+      "lower": "1829637/25000",
+      "pack": "N",
+      "profit_ratio": "1",
+      "reference_profit": "1829637/25000",
+      "seed": 312213,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {
+          "known_repeat_and_fatigue_contexts": 4,
+          "maximum_offer_effect": "712687/25000",
+          "minimum_offer_effect": "-2509/125",
+          "most_negative_fatigue_interaction": "-202/25"
+        },
+        "sends": 3
+      },
+      "upper": "1829637/25000",
+      "width": 374
+    },
+    {
+      "analytical_width": 340,
+      "forecasts": {
+        "r01/o001": {
+          "high_cents": 3253,
+          "hit": true,
+          "low_cents": 3181,
+          "point_cents": 3217,
+          "profit": "255/8"
+        },
+        "r01/o002": {
+          "high_cents": 1854,
+          "hit": true,
+          "low_cents": 1794,
+          "point_cents": 1824,
+          "profit": "91/5"
+        },
+        "r02/o004": {
+          "high_cents": 2600,
+          "hit": false,
+          "low_cents": 2544,
+          "point_cents": 2572,
+          "profit": "2731/108"
+        },
+        "total": {
+          "high_cents": 7673,
+          "hit": false,
+          "low_cents": 7553,
+          "point_cents": 7613,
+          "profit": "81391/1080"
+        }
+      },
+      "id": "r2647addc8882bb0acfb70e",
+      "lower": "81391/1080",
+      "pack": "N",
+      "profit_ratio": "1",
+      "reference_profit": "81391/1080",
+      "seed": 312221,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {
+          "known_repeat_and_fatigue_contexts": 4,
+          "maximum_offer_effect": "255/8",
+          "minimum_offer_effect": "-2247/100",
+          "most_negative_fatigue_interaction": "-117/20"
+        },
+        "sends": 3
+      },
+      "upper": "81391/1080",
+      "width": 308
+    },
+    {
+      "analytical_width": 396,
+      "forecasts": {
+        "r01/o001": {
+          "high_cents": 1577,
+          "hit": true,
+          "low_cents": 1519,
+          "point_cents": 1548,
+          "profit": "3041/200"
+        },
+        "r01/o003": {
+          "high_cents": 2814,
+          "hit": true,
+          "low_cents": 2708,
+          "point_cents": 2761,
+          "profit": "697687/25000"
+        },
+        "r02/o001": {
+          "high_cents": 2118,
+          "hit": true,
+          "low_cents": 2060,
+          "point_cents": 2089,
+          "profit": "6738/325"
+        },
+        "total": {
+          "high_cents": 6466,
+          "hit": true,
+          "low_cents": 6330,
+          "point_cents": 6398,
+          "profit": "5187389/81250"
+        }
+      },
+      "id": "r208d5344db1e1af9c24c87",
+      "lower": "5187389/81250",
+      "pack": "K",
+      "profit_ratio": "1",
+      "reference_profit": "5187389/81250",
+      "seed": 307201,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {},
+        "sends": 3
+      },
+      "upper": "5187389/81250",
+      "width": 358
+    },
+    {
+      "analytical_width": 374,
+      "forecasts": {
+        "r01/o003": {
+          "high_cents": 6080,
+          "hit": true,
+          "low_cents": 5948,
+          "point_cents": 6014,
+          "profit": "758437/12500"
+        },
+        "r02/o001": {
+          "high_cents": 2118,
+          "hit": true,
+          "low_cents": 2060,
+          "point_cents": 2089,
+          "profit": "6738/325"
+        },
+        "total": {
+          "high_cents": 8170,
+          "hit": true,
+          "low_cents": 8036,
+          "point_cents": 8103,
+          "profit": "13228681/162500"
+        }
+      },
+      "id": "ra275c2799a60b980ccf4bc",
+      "lower": "13228681/162500",
+      "pack": "K",
+      "profit_ratio": "1",
+      "reference_profit": "13228681/162500",
+      "seed": 307201,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {},
+        "sends": 3
+      },
+      "upper": "13228681/162500",
+      "width": 324
+    },
+    {
+      "analytical_width": 342,
+      "forecasts": {
+        "r01/o002": {
+          "high_cents": 2212,
+          "hit": true,
+          "low_cents": 2140,
+          "point_cents": 2176,
+          "profit": "552/25"
+        },
+        "r01/o004": {
+          "high_cents": 2135,
+          "hit": false,
+          "low_cents": 2075,
+          "point_cents": 2105,
+          "profit": "2159/100"
+        },
+        "r02/o001": {
+          "high_cents": 2832,
+          "hit": true,
+          "low_cents": 2766,
+          "point_cents": 2799,
+          "profit": "75361/2700"
+        },
+        "total": {
+          "high_cents": 7132,
+          "hit": false,
+          "low_cents": 7028,
+          "point_cents": 7080,
+          "profit": "19327/270"
+        }
+      },
+      "id": "r07c59f4c9962f007f95e8c",
+      "lower": "19327/270",
+      "pack": "K",
+      "profit_ratio": "1",
+      "reference_profit": "19327/270",
+      "seed": 307232,
+      "shape": {
+        "campaigns": 6,
+        "pack_witness": {},
+        "sends": 3
+      },
+      "upper": "19327/270",
+      "width": 302
+    },
+    {
+      "analytical_width": 242797706,
+      "forecasts": {
+        "r01/o009": {
+          "high_cents": 855275286,
+          "hit": true,
+          "low_cents": 828902314,
+          "point_cents": 842088800,
+          "profit": "212095517/25"
+        },
+        "r02/o010": {
+          "high_cents": 944683191,
+          "hit": true,
+          "low_cents": 921576387,
+          "point_cents": 933129789,
+          "profit": "233863008/25"
+        },
+        "r03/o007": {
+          "high_cents": 738711182,
+          "hit": true,
+          "low_cents": 701337384,
+          "point_cents": 720024283,
+          "profit": "180033653/25"
+        },
+        "r04/o033": {
+          "high_cents": 856649518,
+          "hit": true,
+          "low_cents": 837525952,
+          "point_cents": 847087735,
+          "profit": "420969131/50"
+        },
+        "r05/o030": {
+          "high_cents": 724216657,
+          "hit": true,
+          "low_cents": 702718409,
+          "point_cents": 713467533,
+          "profit": "177911912/25"
+        },
+        "r06/o029": {
+          "high_cents": 952607716,
+          "hit": true,
+          "low_cents": 918373154,
+          "point_cents": 935490435,
+          "profit": "46678302/5"
+        },
+        "total": {
+          "high_cents": 5020326812,
+          "hit": true,
+          "low_cents": 4962250338,
+          "point_cents": 4991288575,
+          "profit": "2495560331/50"
+        }
+      },
+      "id": "r3229e182e408a186db20b3",
+      "lower": "2495560331/50",
+      "pack": "X",
+      "profit_ratio": "1",
+      "reference_profit": "2495560331/50",
+      "seed": 309007,
+      "shape": {
+        "budgets": {
+          "limit": 230405356,
+          "used": 230405356
+        },
+        "campaigns": 60,
+        "cap_usage": {
+          "email": 314332,
+          "post": 314332,
+          "push": 314332
+        },
+        "customers": 2000000,
+        "offers": 40,
+        "regions": 6,
+        "sends": 942996,
+        "targets": 1885992
+      },
+      "upper": "2495560331/50",
+      "width": 219786424
+    },
+    {
+      "analytical_width": 268584072,
+      "forecasts": {
+        "r01/o002": {
+          "high_cents": 740873107,
+          "hit": true,
+          "low_cents": 718660565,
+          "point_cents": 729766836,
+          "profit": "363760707/50"
+        },
+        "r02/o015": {
+          "high_cents": 853631950,
+          "hit": true,
+          "low_cents": 816278456,
+          "point_cents": 834955203,
+          "profit": "208716448/25"
+        },
+        "r03/o023": {
+          "high_cents": 849376117,
+          "hit": true,
+          "low_cents": 815607805,
+          "point_cents": 832491961,
+          "profit": "41098909/5"
+        },
+        "r04/o006": {
+          "high_cents": 968921339,
+          "hit": false,
+          "low_cents": 940076789,
+          "point_cents": 954499064,
+          "profit": "232841429/25"
+        },
+        "r05/o007": {
+          "high_cents": 758497438,
+          "hit": true,
+          "low_cents": 726966980,
+          "point_cents": 742732209,
+          "profit": "183412722/25"
+        },
+        "r06/o034": {
+          "high_cents": 950250236,
+          "hit": true,
+          "low_cents": 917773652,
+          "point_cents": 934011944,
+          "profit": "235198919/25"
+        },
+        "total": {
+          "high_cents": 5063580632,
+          "hit": false,
+          "low_cents": 4993333802,
+          "point_cents": 5028457217,
+          "profit": "2495088833/50"
+        }
+      },
+      "id": "r9ce189eff949e894d6fd2c",
+      "lower": "2495088833/50",
+      "pack": "X",
+      "profit_ratio": "1",
+      "reference_profit": "2495088833/50",
+      "seed": 309015,
+      "shape": {
+        "budgets": {
+          "limit": 148050372,
+          "used": 148050372
+        },
+        "campaigns": 60,
+        "cap_usage": {
+          "email": 314332,
+          "post": 314332,
+          "push": 314332
+        },
+        "customers": 2000000,
+        "offers": 40,
+        "regions": 6,
+        "sends": 942996,
+        "targets": 1885992
+      },
+      "upper": "2495088833/50",
+      "width": 256432770
+    },
+    {
+      "analytical_width": 329832318,
+      "forecasts": {
+        "r01/o005": {
+          "high_cents": 945432418,
+          "hit": true,
+          "low_cents": 914349190,
+          "point_cents": 929890804,
+          "profit": "231191186/25"
+        },
+        "r02/o014": {
+          "high_cents": 959639388,
+          "hit": true,
+          "low_cents": 924530496,
+          "point_cents": 942084942,
+          "profit": "93435187/10"
+        },
+        "r03/o009": {
+          "high_cents": 743452532,
+          "hit": true,
+          "low_cents": 693741190,
+          "point_cents": 718596861,
+          "profit": "355116577/50"
+        },
+        "r04/o034": {
+          "high_cents": 728400706,
+          "hit": true,
+          "low_cents": 703342964,
+          "point_cents": 715871835,
+          "profit": "180269402/25"
+        },
+        "r05/o013": {
+          "high_cents": 842717035,
+          "hit": true,
+          "low_cents": 806698597,
+          "point_cents": 824707816,
+          "profit": "411853503/50"
+        },
+        "r06/o005": {
+          "high_cents": 851182732,
+          "hit": true,
+          "low_cents": 810536126,
+          "point_cents": 830859429,
+          "profit": "421754961/50"
+        },
+        "total": {
+          "high_cents": 5007646876,
+          "hit": true,
+          "low_cents": 4916376498,
+          "point_cents": 4962011687,
+          "profit": "1239411076/25"
+        }
+      },
+      "id": "r3921de7320c9fe768d61e2",
+      "lower": "1239411076/25",
+      "pack": "X",
+      "profit_ratio": "1",
+      "reference_profit": "1239411076/25",
+      "seed": 309023,
+      "shape": {
+        "budgets": {
+          "limit": 151822356,
+          "used": 151822356
+        },
+        "campaigns": 60,
+        "cap_usage": {
+          "email": 314332,
+          "post": 314332,
+          "push": 314332
+        },
+        "customers": 2000000,
+        "offers": 40,
+        "regions": 6,
+        "sends": 942996,
+        "targets": 1885992
+      },
+      "upper": "1239411076/25",
+      "width": 308896626
+    }
+  ],
+  "width_ratio": "392840637/420926006"
+}

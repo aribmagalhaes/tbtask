@@ -1,0 +1,101 @@
+[
+  {
+    "caught": true,
+    "reason": "bad CSV header",
+    "test": "wrong-plan-header"
+  },
+  {
+    "caught": true,
+    "reason": "missing, repeated or unordered customer",
+    "test": "missing-row"
+  },
+  {
+    "caught": true,
+    "reason": "missing, repeated or unordered customer",
+    "test": "duplicate-row"
+  },
+  {
+    "caught": true,
+    "reason": "missing, repeated or unordered customer",
+    "test": "wrong-row-order"
+  },
+  {
+    "caught": true,
+    "reason": "missing, repeated or unordered customer",
+    "test": "wrong-id"
+  },
+  {
+    "caught": true,
+    "reason": "ineligible choice",
+    "test": "bad-channel"
+  },
+  {
+    "caught": true,
+    "reason": "bad CSV header",
+    "test": "crlf"
+  },
+  {
+    "caught": true,
+    "reason": "bad CSV header",
+    "test": "bom"
+  },
+  {
+    "caught": true,
+    "reason": "incorrect used cells",
+    "test": "unexpected-cell"
+  },
+  {
+    "caught": true,
+    "reason": "cell reconciliation",
+    "test": "missing-cell"
+  },
+  {
+    "caught": true,
+    "reason": "monetary information must be a numeric JSON token",
+    "test": "quoted-forecast-number"
+  },
+  {
+    "caught": true,
+    "reason": "noncanonical monetary token",
+    "test": "forecast-exponent"
+  },
+  {
+    "caught": true,
+    "reason": "noncanonical monetary token",
+    "test": "negative-zero"
+  },
+  {
+    "caught": true,
+    "reason": "duplicate JSON member",
+    "test": "duplicate-forecast-key"
+  },
+  {
+    "caught": true,
+    "reason": "nonfinite JSON constant",
+    "test": "nonfinite"
+  },
+  {
+    "caught": true,
+    "reason": "incorrect planned cost",
+    "test": "inconsistent-cost"
+  },
+  {
+    "caught": true,
+    "reason": "channel integer counts",
+    "test": "noninteger-channel-count"
+  },
+  {
+    "caught": true,
+    "reason": "unsafe or oversized result file",
+    "test": "reserved-file-symlink"
+  },
+  {
+    "caught": true,
+    "reason": "unsafe or oversized result file",
+    "test": "reserved-file-directory"
+  },
+  {
+    "caught": true,
+    "test": "retailer-result-symlink"
+  }
+]

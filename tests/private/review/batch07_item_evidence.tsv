@@ -1,0 +1,4 @@
+item	verbatim_requirement	evidence
+159	The legacy planner must fail at least seven of the eight packs.	qualified_matrix.json records native isolated launches on all packs and independently scored failures on V,A,H,W,C,N,K. X terminated during its own isolated run.
+160	Twenty wrong planners, each falling for one habit or trap from sections C to M, must each fail at least one pack, and every pack outside V must fail at least two of them.	qualified_matrix.json records all twenty wrong planners, their exact results, pack attribution, and feasible underfloor witnesses.
+161	The reference with any one module removed must fail at least two packs.	qualified_matrix.json records six isolated stage-ablation executables and the scoped pack failures, each at least two.

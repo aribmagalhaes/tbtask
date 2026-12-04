@@ -1,0 +1,239 @@
+{
+  "r07c59f4c9962f007f95e8c": {
+    "local_modes": 17,
+    "pack": "K"
+  },
+  "r08a45e9a3afb5908e01e9e": {
+    "local_modes": 23,
+    "pack": "C"
+  },
+  "r0b8744039eb2e4029355af": {
+    "local_modes": 23,
+    "pack": "C"
+  },
+  "r0ee82d5545c258e3a5dfbb": {
+    "alias_links": 0,
+    "campaigns": 8,
+    "distinct_customers": 3504,
+    "extra_channel_contacts": 0,
+    "fold_offsets": [],
+    "jointly_randomized_historical_units": 0,
+    "late_returns": 0,
+    "offer_channel_support": 15,
+    "pack": "V",
+    "randomization_units": {
+      "customer": 8
+    },
+    "redemption_records_by_kind": {
+      "marketing": 832
+    },
+    "regional_target_counts": {
+      "r01": 600,
+      "r02": 600
+    },
+    "repeated_order_batches": 0,
+    "target_households": 1200
+  },
+  "r0f52619cbcd27f88805585": {
+    "local_modes": 28,
+    "pack": "W"
+  },
+  "r1e99ee470eb15fe94cd514": {
+    "local_modes": 23,
+    "pack": "A"
+  },
+  "r208d5344db1e1af9c24c87": {
+    "local_modes": 17,
+    "pack": "K"
+  },
+  "r21255a1f5c22194512d67a": {
+    "local_modes": 28,
+    "pack": "W"
+  },
+  "r2647addc8882bb0acfb70e": {
+    "local_modes": 17,
+    "pack": "N"
+  },
+  "r3229e182e408a186db20b3": {
+    "alias_links": 1680,
+    "campaigns": 60,
+    "distinct_customers": 2000000,
+    "extra_channel_contacts": 161,
+    "fold_offsets": [
+      "-240",
+      "-300"
+    ],
+    "jointly_randomized_historical_units": 3360,
+    "late_returns": 840,
+    "offer_channel_support": 120,
+    "pack": "X",
+    "randomization_units": {
+      "household": 60
+    },
+    "redemption_records_by_kind": {
+      "leaked": 3977,
+      "marketing": 15854,
+      "staff": 540
+    },
+    "regional_target_counts": {
+      "r01": 314332,
+      "r02": 314332,
+      "r03": 314332,
+      "r04": 314332,
+      "r05": 314332,
+      "r06": 314332
+    },
+    "repeated_order_batches": 1088,
+    "target_households": 942996
+  },
+  "r3921de7320c9fe768d61e2": {
+    "alias_links": 1680,
+    "campaigns": 60,
+    "distinct_customers": 2000000,
+    "extra_channel_contacts": 155,
+    "fold_offsets": [
+      "-240",
+      "-300"
+    ],
+    "jointly_randomized_historical_units": 3360,
+    "late_returns": 840,
+    "offer_channel_support": 120,
+    "pack": "X",
+    "randomization_units": {
+      "household": 60
+    },
+    "redemption_records_by_kind": {
+      "leaked": 3957,
+      "marketing": 15726,
+      "staff": 540
+    },
+    "regional_target_counts": {
+      "r01": 314332,
+      "r02": 314332,
+      "r03": 314332,
+      "r04": 314332,
+      "r05": 314332,
+      "r06": 314332
+    },
+    "repeated_order_batches": 1088,
+    "target_households": 942996
+  },
+  "r3dcce23d3d187505541f18": {
+    "local_modes": 23,
+    "pack": "C"
+  },
+  "r40773734ff64625806dbe0": {
+    "alias_links": 0,
+    "campaigns": 8,
+    "distinct_customers": 3504,
+    "extra_channel_contacts": 0,
+    "fold_offsets": [],
+    "jointly_randomized_historical_units": 0,
+    "late_returns": 0,
+    "offer_channel_support": 15,
+    "pack": "V",
+    "randomization_units": {
+      "customer": 8
+    },
+    "redemption_records_by_kind": {
+      "marketing": 789
+    },
+    "regional_target_counts": {
+      "r01": 600,
+      "r02": 600
+    },
+    "repeated_order_batches": 0,
+    "target_households": 1200
+  },
+  "r49c3e80f47f284c976f4ff": {
+    "local_modes": 28,
+    "pack": "W"
+  },
+  "r4b515c184dd1aaba5cede5": {
+    "alias_links": 0,
+    "campaigns": 8,
+    "distinct_customers": 3504,
+    "extra_channel_contacts": 0,
+    "fold_offsets": [],
+    "jointly_randomized_historical_units": 0,
+    "late_returns": 0,
+    "offer_channel_support": 15,
+    "pack": "V",
+    "randomization_units": {
+      "customer": 8
+    },
+    "redemption_records_by_kind": {
+      "marketing": 838
+    },
+    "regional_target_counts": {
+      "r01": 600,
+      "r02": 600
+    },
+    "repeated_order_batches": 0,
+    "target_households": 1200
+  },
+  "r5ac04b44b3caef82ad0d56": {
+    "local_modes": 17,
+    "pack": "N"
+  },
+  "r66b3077b90fd0e6c1811cb": {
+    "local_modes": 23,
+    "pack": "A"
+  },
+  "r7100b43704795a727d7401": {
+    "local_modes": 21,
+    "pack": "H"
+  },
+  "r87a6367642df2982b36503": {
+    "local_modes": 23,
+    "pack": "A"
+  },
+  "r9ce189eff949e894d6fd2c": {
+    "alias_links": 1680,
+    "campaigns": 60,
+    "distinct_customers": 2000000,
+    "extra_channel_contacts": 178,
+    "fold_offsets": [
+      "-240",
+      "-300"
+    ],
+    "jointly_randomized_historical_units": 3360,
+    "late_returns": 840,
+    "offer_channel_support": 120,
+    "pack": "X",
+    "randomization_units": {
+      "household": 60
+    },
+    "redemption_records_by_kind": {
+      "leaked": 3974,
+      "marketing": 15708,
+      "staff": 540
+    },
+    "regional_target_counts": {
+      "r01": 314332,
+      "r02": 314332,
+      "r03": 314332,
+      "r04": 314332,
+      "r05": 314332,
+      "r06": 314332
+    },
+    "repeated_order_batches": 1088,
+    "target_households": 942996
+  },
+  "ra275c2799a60b980ccf4bc": {
+    "local_modes": 17,
+    "pack": "K"
+  },
+  "ra513de6c0c2fb958293b36": {
+    "local_modes": 17,
+    "pack": "N"
+  },
+  "rbf3586d40319d1d933f25e": {
+    "local_modes": 21,
+    "pack": "H"
+  },
+  "rf570bc9c4817a293122e2a": {
+    "local_modes": 21,
+    "pack": "H"
+  }
+}

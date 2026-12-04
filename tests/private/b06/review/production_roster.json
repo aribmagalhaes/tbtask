@@ -1,0 +1,139 @@
+[
+  {
+    "pack": "V",
+    "seed": 312200
+  },
+  {
+    "pack": "V",
+    "seed": 312208
+  },
+  {
+    "pack": "V",
+    "seed": 312216
+  },
+  {
+    "pack": "A",
+    "seed": 312201
+  },
+  {
+    "pack": "A",
+    "seed": 312209
+  },
+  {
+    "pack": "A",
+    "seed": 312217
+  },
+  {
+    "pack": "H",
+    "seed": 312202
+  },
+  {
+    "pack": "H",
+    "seed": 312210
+  },
+  {
+    "pack": "H",
+    "seed": 312218
+  },
+  {
+    "pack": "W",
+    "seed": 312203
+  },
+  {
+    "pack": "W",
+    "seed": 312211
+  },
+  {
+    "pack": "W",
+    "seed": 312219
+  },
+  {
+    "pack": "C",
+    "seed": 312204
+  },
+  {
+    "pack": "C",
+    "seed": 312212
+  },
+  {
+    "pack": "C",
+    "seed": 312220
+  },
+  {
+    "pack": "N",
+    "seed": 312205
+  },
+  {
+    "pack": "N",
+    "seed": 312213
+  },
+  {
+    "pack": "N",
+    "seed": 312221
+  },
+  {
+    "limits": {
+      "budget": 294,
+      "contact_cap": 2,
+      "contact_days": 10,
+      "minima": {
+        "r01": "2/3",
+        "r02": "1/3"
+      },
+      "post": 1,
+      "push_daily": 1,
+      "push_days": 1,
+      "risk": "1/3"
+    },
+    "pack": "K",
+    "seed": 307201,
+    "suffix": "-1"
+  },
+  {
+    "limits": {
+      "budget": 295,
+      "contact_cap": 2,
+      "contact_days": 10,
+      "minima": {
+        "r01": "2/3",
+        "r02": "1/3"
+      },
+      "post": 1,
+      "push_daily": 1,
+      "push_days": 1,
+      "risk": "1/3"
+    },
+    "pack": "K",
+    "seed": 307201,
+    "suffix": "-2"
+  },
+  {
+    "limits": {
+      "budget": 363,
+      "contact_cap": 2,
+      "contact_days": 10,
+      "minima": {
+        "r01": "1/4",
+        "r02": "1/3"
+      },
+      "post": 1,
+      "push_daily": 2,
+      "push_days": 1,
+      "risk": "2/5"
+    },
+    "pack": "K",
+    "seed": 307232
+  },
+  {
+    "pack": "X",
+    "seed": 309007
+  },
+  {
+    "pack": "X",
+    "seed": 309015
+  },
+  {
+    "pack": "X",
+    "seed": 309023
+  }
+]

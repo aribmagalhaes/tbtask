@@ -1,0 +1,19 @@
+{
+  "pilots": [
+    [
+      "rejected_first_roster.json",
+      1.782287555649159
+    ],
+    [
+      "rejected_second_roster.json",
+      1.3966945808607176
+    ]
+  ],
+  "calibration_count": 137,
+  "rank": 125,
+  "excluded_packs": [
+    "K",
+    "X"
+  ],
+  "multiplier": 1.4852396297076327
+}

@@ -1,0 +1,31 @@
+{
+  "affected_pack": "V",
+  "baseline_increase_home_margin_cents": 650,
+  "changed_files": [
+    "r0ee82d5545c258e3a5dfbb/campaigns/t000/orders.csv",
+    "r0ee82d5545c258e3a5dfbb/campaigns/t001/orders.csv",
+    "r0ee82d5545c258e3a5dfbb/campaigns/t010/orders.csv",
+    "r0ee82d5545c258e3a5dfbb/campaigns/t011/orders.csv",
+    "r0ee82d5545c258e3a5dfbb/campaigns/t020/orders.csv",
+    "r0ee82d5545c258e3a5dfbb/campaigns/t021/orders.csv",
+    "r0ee82d5545c258e3a5dfbb/campaigns/t030/orders.csv",
+    "r0ee82d5545c258e3a5dfbb/campaigns/t031/orders.csv",
+    "r40773734ff64625806dbe0/campaigns/t000/orders.csv",
+    "r40773734ff64625806dbe0/campaigns/t001/orders.csv",
+    "r40773734ff64625806dbe0/campaigns/t010/orders.csv",
+    "r40773734ff64625806dbe0/campaigns/t011/orders.csv",
+    "r40773734ff64625806dbe0/campaigns/t020/orders.csv",
+    "r40773734ff64625806dbe0/campaigns/t021/orders.csv",
+    "r40773734ff64625806dbe0/campaigns/t030/orders.csv",
+    "r40773734ff64625806dbe0/campaigns/t031/orders.csv",
+    "r4b515c184dd1aaba5cede5/campaigns/t000/orders.csv",
+    "r4b515c184dd1aaba5cede5/campaigns/t001/orders.csv",
+    "r4b515c184dd1aaba5cede5/campaigns/t010/orders.csv",
+    "r4b515c184dd1aaba5cede5/campaigns/t011/orders.csv",
+    "r4b515c184dd1aaba5cede5/campaigns/t020/orders.csv",
+    "r4b515c184dd1aaba5cede5/campaigns/t021/orders.csv",
+    "r4b515c184dd1aaba5cede5/campaigns/t030/orders.csv",
+    "r4b515c184dd1aaba5cede5/campaigns/t031/orders.csv"
+  ],
+  "other_files_byte_identical": 2400
+}

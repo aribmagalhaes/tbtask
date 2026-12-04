@@ -1,0 +1,36 @@
+{
+  "atomic_reward": true,
+  "isolated_boundary": {
+    "cpus": [
+      8
+    ],
+    "elapsed_seconds": 0.2563381500003743,
+    "failure": null,
+    "returncode": 0,
+    "sampled_tree_rss_bytes": 10354688,
+    "stderr": "",
+    "stdout": ""
+  },
+  "timeout": {
+    "cpus": [
+      8
+    ],
+    "elapsed_seconds": 0.25568784599454375,
+    "failure": "timeout",
+    "returncode": -9,
+    "sampled_tree_rss_bytes": 7864320,
+    "stderr": "",
+    "stdout": ""
+  },
+  "tree_memory": {
+    "cpus": [
+      8
+    ],
+    "elapsed_seconds": 0.09293113299645483,
+    "failure": "memory",
+    "returncode": -9,
+    "sampled_tree_rss_bytes": 126484480,
+    "stderr": "",
+    "stdout": ""
+  }
+}

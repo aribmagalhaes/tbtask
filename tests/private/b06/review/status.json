@@ -1,0 +1,21 @@
+{
+  "certificates_with_zero_gap": 24,
+  "checks": {
+    "case_count": true,
+    "certificates": true,
+    "determinism": true,
+    "launcher_resource": true,
+    "reference_analytical_width": true,
+    "reference_interval_coverage": true,
+    "reference_profit": true
+  },
+  "coverage": "91/101",
+  "independent_pack_checks": 24,
+  "launch_seconds": 224.77025806500023,
+  "minimum_profit_ratio": "1",
+  "peak_child_rss_kib": 1456068,
+  "public_zip_sha256": "be7125d8e307c9a5b5024198a2a24893ab5a9a8ece2cc69f765b93e6951cedfe",
+  "regenerated_files": 2424,
+  "retailers": 24,
+  "width_ratio": "392840637/420926006"
+}

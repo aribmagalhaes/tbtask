@@ -1,0 +1,11 @@
+item	verbatim_requirement	evidence
+93	Twenty-four hidden retailers in eight packs of three, generated at grading time from seeds the agent never sees.	production_roster.json and sealed_qualification.json each record 24 retailers, three per pack
+94	Pack V: retailers of the visible kind with new customers, offers and limits, at visible sizes.	production_audit.json and sealed_qualification.json confirm three 1,200-recipient native new lists
+95	Pack A: assignment traps: probabilities by stratum, mid-test reallocation, the Simpson's paradox build and multi-arm tests.	sealed_qualification.json pack witnesses report the observed stratified reversals and dated multiarm probabilities
+96	Pack H: households: household randomization, spillover, household caps, merged ids and exclusive offers.	sealed_qualification.json pack witnesses and production_audit.json confirm merges, spillover and lawful joint actions
+97	Pack W: windows: pull-forward, late returns, postal lead times, time zones, daylight saving and day-first dates.	sealed_qualification.json pack witnesses report postal windows, ordinary and day-first inputs, late returns and both DST offsets
+98	Pack C: contamination: other-channel contacts, a sitewide sale, a leaked code, staff codes, abuse accounts and the reversed arm labels.	sealed_qualification.json pack witnesses report other-channel dispatches, common sale, leaks, staff charges, abuse and reversed control
+99	Pack N: behaviour: negative responders, fatigue from overlapping tests, novelty decay and discount conditioning.	sealed_qualification.json pack witnesses record conditioning, known exposure, negative effects and joint nonadditivity
+100	Pack K: constraints: every limit binding, small capacities, regional quotas, a high at- risk share and scheduled contacts.	sealed_qualification.json records the tight one-cent pair and the separate slack-budget witness
+101	Pack X: everything at full size: 2 million customers, 60 past tests, 40 offers, 3 channels and 6 regions.	production_audit.json records all three full-size cases, six regions, households and all 120 offer-channel pairs
+103	The grader regenerates each retailer from its seed, so no truth exists on disk during the agent's session.	sealed_input_hashes.json and the determinism gate record identical clean generation with a finite roster
